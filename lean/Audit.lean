@@ -51,3 +51,12 @@ import Packing
 #print axioms Packing.Cert.ballData_of_check
 #print axioms Packing.Cert.hasBallPackingInCube_of_check
 #print axioms Packing.Cert.cubeData_of_check
+#print axioms Packing.le_of_hasSphericalCode_simplex
+#print axioms Packing.nonneg_of_hasSphericalCode_orthoplex
+#print axioms Packing.pos_of_hasSphericalCode_orthoplex_strict
+#print axioms Packing.le_of_hasPacking_simplex
+#print axioms Packing.le_of_hasPacking_orthoplex
+#print axioms Packing.lt_of_hasPacking_orthoplex_strict
+#print axioms Packing.grassOpt_mem_of_bracket
+#print axioms Packing.grassBracket_orthoplex
+#print axioms Packing.grassBracket_simplex
