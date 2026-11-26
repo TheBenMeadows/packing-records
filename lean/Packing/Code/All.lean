@@ -1,0 +1,8 @@
+-- The seven code certificates written by gen/gen_codes.py (see lean/codes_manifest.tsv).
+import Packing.Code.Cells.A3_15_10_31
+import Packing.Code.Cells.A3_16_11_21
+import Packing.Code.Cells.A4_12_7_320
+import Packing.Code.Cells.A4_12_8_145
+import Packing.Code.Cells.A5_9_5_905
+import Packing.Code.Cells.A5_9_6_166
+import Packing.Code.Cells.N_4_10_7_86
