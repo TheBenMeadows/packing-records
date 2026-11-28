@@ -1,0 +1,18 @@
+# Facts extracted from A. E. Brouwer's code tables (https://aeb.win.tue.nl/codes/), read 2026-11-28T17:27:22Z: ternary-1.html, quaternary-1.html, 5ary-1.html and 23codes.html (unrestricted codes A_q(n,d) and mixed binary/ternary codes N(m,n,d)), Andw.html (binary constant-weight codes A(n,d,w)).
+# Columns: table, cell, lower bound the table printed before our email (before), where that number comes from (before_source), upper bound read 2026-11-28 (upper), lower bound read 2026-11-28 (lower_2026-11-28), and the table's credit for the cell read 2026-11-28 (credit_2026-11-28).
+# before_source: "page <UTC time>" is our own read of the page before the email; "email <date>" is the value our email to the keeper quoted from the table that day (no copy of the page was kept).
+table	cell	before	before_source	upper	lower_2026-11-28	credit_2026-11-28
+brouwer-codes	A3-15-10	27	page 2026-11-20T14:01:14Z	39	31	Ben Meadows, emails, 2026-11-20,22
+brouwer-codes	A3-16-11	18	email 2026-11-22	29	21	Ben Meadows, emails, 2026-11-20,22
+brouwer-codes	A4-12-7	256	page 2026-11-20T14:01:15Z	1167	320	Ben Meadows, email, 2026-11-20
+brouwer-codes	A4-12-8	128	page 2026-11-20T14:01:15Z	240	145	Ben Meadows, email, 2026-11-20
+brouwer-codes	A5-9-5	893	email 2026-11-22	2152	905	Ben Meadows, emails 2026-11-22,23
+brouwer-codes	A5-9-6	157	email 2026-11-23	325	166	Ben Meadows, emails 2026-11-22,23
+brouwer-codes	N-4-10-7	84	email 2026-11-22	224	86	due to Ben Meadows, 2026-11-22
+brouwer-cw	25-10-12	141	page 2026-11-27T18:39:11Z	433	142	Mea
+brouwer-cw	26-10-12	213	page 2026-11-27T18:39:11Z	691	214	Mea
+brouwer-cw	27-8-8	777	page 2026-11-27T18:39:11Z	1252	778	Mea
+brouwer-cw	27-8-12	3374	page 2026-11-27T18:39:11Z	10460	3387	Mea
+brouwer-cw	29-6-6	1205	page 2026-11-27T18:39:11Z	1459	1207	Mea
+brouwer-cw	29-10-8	96	page 2026-11-27T18:39:11Z	203	98	Mea
+brouwer-cw	30-12-9	44	page 2026-11-26T19:58Z	74	45	Mea
