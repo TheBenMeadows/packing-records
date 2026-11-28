@@ -1,6 +1,6 @@
 # Lean formalization
 
-Proofs checked by Lean 4 with Mathlib (both at v4.35.0) for three things in this repository: the simplex and orthoplex bounds that the Grassmannian and spherical-code tables print as upper bounds, a certificate for 2,489 of the 6,829 cells of the seven distance tables in `cells.csv`, and the best arrangement of 2, 3, 4, 5, 6, 8, 9 and 10 points in a cube, with its uniqueness for each of those N except 10. Every theorem named below depends only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). No file of the library uses `sorry` or `native_decide`. The statements in `Challenge/` end in `sorry` on purpose (see "Statements checked with `lake comparator`").
+Proofs checked by Lean 4 with Mathlib (both at v4.35.0) for four things in this repository: the simplex and orthoplex bounds that the Grassmannian and spherical-code tables print as upper bounds, with the best value of three Grassmannian cells placed within 2e-9 of a bound; a certificate for 2,489 of the 6,829 cells of the seven distance tables in `cells.csv`; a certificate for each of the seven codes in `brouwer-codes/`; and the best arrangement of 2, 3, 4, 5, 6, 8, 9 and 10 points in a cube, with its uniqueness for each of those N except 10. Every theorem named below depends only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). No file of the library uses `sorry` or `native_decide`. The statements in `Challenge/` end in `sorry` on purpose (see "Statements checked with `lake comparator`").
 
 ## Coverage of the tables
 
@@ -16,6 +16,8 @@ The cell certificates were generated and checked for the files of version 1.4 of
 
 The other 4,340 cells, all spherical codes, have no Lean certificate yet. To add cells, list them in `cells_scope.txt` and run the generators and the checks of "Build" again.
 
+Versions 1.6 and 1.7 of the data replaced the files of 1,408 of the 2,489 certified cells (1,407 Grassmannian cells and the spherical code 7-479). Their certificates are for the earlier file, which stays in the git history; the certificates of the other 1,081 cells hold for the files of version 1.7. The files that those versions added or replaced have no certificate in this tree.
+
 ## Theorems
 
 | File | Theorem | Statement |
@@ -28,6 +30,10 @@ The other 4,340 cells, all spherical codes, have no Lean certificate yet. To add
 | `Packing/Grassmannian.lean` | `chs_simplex` | Among N >= 2 projectors of rank n on R^m, two are at squared chordal distance at most n(m-n)/m * N/(N-1). |
 | | `chs_orthoplex` | Among more than m(m+1)/2 projectors of rank n on R^m, two are at squared chordal distance at most n(m-n)/m. |
 | `Packing/Subspace.lean` | `chs_simplex_subspace`, `chs_orthoplex_subspace` | The same two bounds for subspaces of R^m of dimension n. |
+| `Packing/Optimal.lean` | `le_of_hasSphericalCode_simplex`, `nonneg_of_hasSphericalCode_orthoplex`, `pos_of_hasSphericalCode_orthoplex_strict` | If `HasSphericalCode d N t` holds, then t >= -1/(N-1) for N >= 2, t >= 0 for N > d + 1, and t > 0 for N > 2d. |
+| | `le_of_hasPacking_simplex`, `le_of_hasPacking_orthoplex`, `lt_of_hasPacking_orthoplex_strict` | If `HasPacking m n N t` holds, then t <= n(m-n)/m * N/(N-1) for N >= 2, t <= n(m-n)/m for N > m(m+1)/2, and t < n(m-n)/m for N > (m-1)(m+2) with 0 < n < m. |
+| | `grassOpt_mem_of_bracket`, `grassBracket_simplex`, `grassBracket_orthoplex` | A bracket puts `grassOpt m n N` between its two ends; a certified value and the simplex or orthoplex bound make a bracket. |
+| `Packing/Code/Sound.lean` | `hasMixedCode_of_check`, `hasCode_of_check`, `hasBinTerCode_of_check` | If the Boolean code checker accepts a list of words, the words form a code with that minimum distance: `HasMixedCode`, `HasCode q n d M` (A_q(n,d) >= M) or `HasBinTerCode m n d M` (N(m,n,d) >= M). |
 | `Packing/Cube.lean` | `isMaxMinDist_two`, `_three`, `_four`, `_eight`, `_nine` | The largest minimum distance among N points of the unit cube is sqrt(3), sqrt(2), sqrt(2), 1 and sqrt(3)/2 for N = 2, 3, 4, 8 and 9. |
 | `Packing/Cube5.lean` | `isMaxMinDist_five` | The largest minimum distance among 5 points of the unit cube is sqrt(5)/2. |
 | | `isMaxRadius_five` | The largest radius of 5 equal balls packed in the unit cube is (5 - 2 sqrt(5))/2. |
@@ -60,6 +66,9 @@ The generated files hold two instances of these theorems per cell.
 | | 52 Game of Sloanes | `gos_<d>_<N> : HasCoherence d N (t / 10^12)` and `gos_file_<d>_<N>` |
 | | 511 Packomania hsp4, hsp5, hsp6 | `hsp4_<N> : HasBallPackingInBall 4 N (t / 10^12)` and `hsp4_file_<N>`; the same for hsp5 and hsp6 |
 | | 239 Packomania scu | `scu_<N> : HasBallPackingInCube N (t / 10^12)` and `scu_file_<N>` |
+| `Packing/Cert/OptimalCells.lean` | Grassmannian 10-5-56, 12-3-79 | `bracket_10_5_56 : GrassBracket 10 5 56 (24999999999 / 10^10) (5/2)` and `grassOpt_10_5_56`: the best value is within 10^-10 of 5/2; the same for 12-3-79 with 22499999999 and 9/4 |
+| `Packing/Cert/Optimal_6_3_17.lean` | Grassmannian 6-3-17 | `bracket_6_3_17 : GrassBracket 6 3 17 (15937499980 / 10^10) (51/32)` and `grassOpt_6_3_17`: the best value is within 2 * 10^-9 of 51/32 |
+| `Packing/Code/All.lean` | 7 codes | `code_A3_15_10_31 : HasCode 3 15 10 31` and so on, `code_N_4_10_7_86 : HasBinTerCode 4 10 7 86` (see "Codes") |
 
 A `_file_` theorem states the property for the data of the cell, which are the numbers of the data file multiplied by one power of ten. It includes the number of vectors and the number of entries of each vector. The other theorem states that a configuration with the property exists.
 
@@ -78,6 +87,8 @@ A `_file_` theorem states the property for the data of the cell, which are the n
 - `HasBallPackingInBall d N r`: r is nonnegative and there are N centres in `EuclideanSpace ℝ (Fin d)`, each of norm at most `1 - r`, pairwise at distance at least 2r.
 - `HasBallPackingInCube N r`: r is nonnegative and there are N centres whose coordinates lie in `[r, 1 - r]`, pairwise at distance at least 2r.
 - `SphericalData d N t c`, `CoherenceData d N t c`, `BallData d N S r c`, `CubeData N S r c`: the data c hold N vectors with d entries each (3 for the cube), and those vectors have the property after normalization (the two code tables), after division by the positive scale S (the two ball tables) and after the move to `[0, 1]^3` (the cube).
+- `grassOpt m n N`: the supremum of the t for which `HasPacking m n N t` holds. `GrassBracket m n N vlo vhi`: `HasPacking m n N vlo` holds and no t with `HasPacking m n N t` exceeds vhi.
+- `HasMixedCode a d M`, `HasCode q n d M`, `HasBinTerCode m n d M`: see "Codes".
 - `IsMaxMinDist N d`: some N points of `[0,1]^3` are pairwise at distance at least d, and any N points of `[0,1]^3` include two at distance at most d.
 - `IsMaxRadius N r`: `HasBallPackingInCube N r` holds and no larger radius has that property.
 - `cubeSymm v σ`: the map of `[0,1]^3` to itself that permutes the coordinates by σ and then replaces x by 1 - x in the coordinates where v is true. These are the 48 symmetries of the cube.
@@ -93,6 +104,8 @@ The families in these definitions are indexed, so two members can coincide. They
 - The Lean data of a cell are written by a generator from the data file. Lean does not read the data file. Each generator stops unless the file has the sha256 recorded in `cells.csv`, and the manifests record that sha256.
 - `HasBallPackingInBall` and `HasBallPackingInCube` describe a packing by its centres. They are not derived from `Metric.ball`.
 - The harmonic-energy and Thomson tables have no Lean certificates. Their values need square roots and real powers.
+- A bracket bounds the best value of a cell from both sides. It does not prove that the bound is attained, and the brackets cover three cells only: 10-5-56, 12-3-79 and 6-3-17.
+- A code certificate states a lower bound: the words exist. The seven binary constant-weight codes of `brouwer-cw/` have no certificate; the checker has no weight condition.
 - For points in a cube, N = 14 is solved in the literature and is not formalized here. Uniqueness of the configuration is proved for N = 2, 3, 4, 5, 6, 8 and 9. For N = 10 only the value is proved; Schaer's paper also proves that the arrangement is unique.
 - The proof for N = 10 is a case analysis found by a search and checked by the kernel. It is not a formalization of Schaer's proof, which we have not read. `isMaxMinDist_ten` is not among the theorems of `comparator.json`, and `Audit.lean` does not print its axioms; `AuditCube10.lean` does. It has its own statement file and comparator configuration, `ChallengeCube10.lean` and `comparator_cube10.json`, which have been run with Lean's kernel only and not with `--paranoid`.
 
@@ -187,6 +200,30 @@ For the spherical codes and the Game of Sloanes t is the smallest integer the ch
 ### Tests
 
 `Packing/Cert/Test.lean`, `TestPoints.lean`, `TestLink.lean` and `TestBlocks.lean` hold 103 cases with known answers. Each checker is run at the last threshold it must accept and at the next one, which it must reject, and on data that break one condition at a time: the count, the length of a vector, a stored sum, a stored norm, a zero vector, orthogonality, the container, the separation, a coefficient. For the block check the failing pair is placed at the end of either block, between two blocks that each pass, and between the first and the third of three blocks.
+
+## Codes
+
+The lower bounds below, from A. E. Brouwer's tables of unrestricted codes, are checked by the Lean kernel. Each one is a finite statement: the listed words are distinct, every symbol lies in its coordinate's alphabet, and every two words differ in at least d places.
+
+| Theorem | Statement | Words |
+|---|---|---|
+| `Packing.Code.Cells.code_A3_15_10_31` | A_3(15,10) >= 31 | 31 |
+| `Packing.Code.Cells.code_A3_16_11_21` | A_3(16,11) >= 21 | 21 |
+| `Packing.Code.Cells.code_A4_12_7_320` | A_4(12,7) >= 320 | 320 |
+| `Packing.Code.Cells.code_A4_12_8_145` | A_4(12,8) >= 145 | 145 |
+| `Packing.Code.Cells.code_A5_9_5_905` | A_5(9,5) >= 905 | 905 |
+| `Packing.Code.Cells.code_A5_9_6_166` | A_5(9,6) >= 166 | 166 |
+| `Packing.Code.Cells.code_N_4_10_7_86` | N(4,10,7) >= 86 | 86 |
+
+The definitions are in `Packing/Code/Sound.lean`:
+
+- `HasMixedCode a d M`: there are M distinct words of length n, the symbol at coordinate i taken from `Fin (a i)`, every two at Hamming distance (Mathlib's `hammingDist`) at least d.
+- `HasCode q n d M` is `HasMixedCode` with every alphabet of size q, so it reads A_q(n,d) >= M.
+- `HasBinTerCode m n d M` is `HasMixedCode` over m + n coordinates, the first m binary and the last n ternary. This is N(m,n,d) >= M as defined by Brouwer, Hämäläinen, Östergård and Sloane (IEEE Trans. Inf. Theory 44 (1998), 140-161) and used on https://aeb.win.tue.nl/codes/23codes.html. Their definition does not fix an order of the coordinates; putting the binary ones first loses nothing, because permuting coordinates preserves Hamming distance.
+
+`Packing/Code/Check.lean` is a Boolean checker with no Mathlib import, in the same style as the Grassmannian checker: natural-number arithmetic and `List.rec` only. `checkCode qs d M c` tests the number of words, `1 <= d`, each word's length and symbols against the alphabet sizes `qs`, and the distance of every pair. `hasMixedCode_of_check` proves that `true` implies `HasMixedCode`, and `hasCode_of_check` and `hasBinTerCode_of_check` specialize it to the two tables. Distinctness follows from `d >= 1`. The three soundness theorems are in `Audit.lean` and `comparator.json`.
+
+`gen/gen_codes.py SPEC WORDS` writes `Packing/Code/Cells/<SPEC>.lean` from a words file of `brouwer-codes/`. It records the sha256 of the words file in the header and checks the words in exact integer arithmetic before writing, so a file that does not meet SPEC stops the run. Each certificate closes `checkCode ... = true` with `decide +kernel`. `native_decide` is not used. The seven generated files are in the repository (`codes_manifest.tsv` lists each words file with its sha256), and `lake build Packing.Code.All` checks them; `lake env lean AuditCodes.lean` prints their axioms.
 
 ## Build
 
@@ -283,6 +320,8 @@ The files that the cells import, the three lists and the three manifests are the
 **Ten points, one theorem for each tree** (2026-11-20). The files of the record above held the trees of a data file in one theorem, and the largest file needed 28.1 GB. Checked as seven theorems in one Lean process, the seven trees of that file needed 14.4 GB. The emitter now writes one theorem for each tree, and nine patterns are searched with other settings: for each of the 14 patterns with the largest trees, the trees of several settings were checked one per Lean process, and the setting whose tree needed the least memory was kept (24.8 GB to 8.5 GB for the largest; for three patterns a tree with fewer bytes needed 21 to 26 GB where the tree in use needs about 15). On the 12-core machine, from a clean checkout of `10bb9a0` with the two changed generators laid over it, the nine patterns were searched again and `gen_n10_emit.py` wrote the 52 files that are in this tree. Built one at a time, the 40 data files took 5,050 s and between 7.0 and 15.8 GB each; `lake build PackingCube10` then succeeded and `isMaxMinDist_ten` depends on the three standard axioms. From a clean clone at `10bb9a0` with the generated `Cube10` files of that commit removed and this tree laid over it (Kaggle CPU kernel `packing-lean-gate-cube10`, 4 cores, 31 GB, summary in `gate/summaries/cube10.json`), `gate/build_cube10.sh` built `PackingCube10` in 88 minutes: the 40 data files in 4,655 s, the slowest in 409 s. `AuditCube10.lean` printed the three standard axioms, and `gen_challenge.py --check` found `Challenge/` unchanged.
 
 **Comparator for ten points** (2026-11-20, Kaggle CPU kernel `packing-lean-comparator-cube10`, 4 cores, 31 GB, `gate/comparator_cube10_run.py`, summary in `gate/summaries/comparator_cube10.json`). After the same build, `lake comparator --config comparator_cube10.json` judged `PackingCube10` against `ChallengeCube10.lean`, which imports only Mathlib, copies `Pt`, `InCube` and `IsMaxMinDist` from `Packing/Cube.lean` and states `isMaxMinDist_ten` with `sorry`. Lean's kernel accepted in 4,284 s with 8.9 GB. With `3 / 4` changed to `2 / 3` in the challenge it was rejected: `Challenge and solution theorem statement do not match`. As in the comparator record above, `bwrap` cannot create a namespace in a Kaggle container, so both runs used `--inadvisably-no-sandbox`. `--paranoid` was not run. The build step of this kernel also compiled the `Cube10D40.lean` of `10bb9a0`, which no file of this tree imports; `gate/comparator_cube10_run.py` now removes it first.
+
+**Version 1.7** (2026-11-28, a 16-core x86-64 machine, four Lean processes at most, summary in `gate/summaries/comparator_1.7.json`). On the version 1.7 tree, `lake build Packing` and `lake build Challenge` succeed; `lake env lean Audit.lean` prints 58 lines, each on `propext`, `Classical.choice` and `Quot.sound`; `gen/gen_challenge.py --check` reports that `Challenge/` matches a fresh run. `gen/gen_cert.py 10-5-56 12-3-79 6-3-17` writes the three bracket cells from the files of this version, and `Packing.Cert.OptimalCells` and `Packing.Cert.Optimal_6_3_17` build; their six theorems depend on the three standard axioms. `lake build Packing.Code.All` builds the seven code certificates (125 s with the library already built) and `AuditCodes.lean` shows all ten of its theorems on the three standard axioms. `lake comparator` judged the 65 theorems of `comparator.json`: Lean's kernel accepted (201 s), and `--paranoid` accepted with Lean's paranoid and default kernels, lean4lean (35,882 declarations), nanoda, con-leche and con-ron (35,885 declarations, `--verified`), 500 s. `bwrap` was not installed on that machine, so every run used `--inadvisably-no-sandbox`. Two controls were rejected: `d ≤ dist` changed to `d < dist` in the challenge's `IsMaxMinDist` (`Const does not match between challenge and target 'Packing.Cube.IsMaxMinDist'`), and `d ≤ hammingDist` changed to `d < hammingDist` in the challenge's `HasMixedCode` (`Const does not match ... 'Packing.Code.HasMixedCode'`). The code certificates were first built on 2026-11-26 on an x86-64 Linux host limited to 6 CPUs and 20 GB, one module at a time; `codes_manifest.tsv` records the build time and peak memory of each (7 to 64 s; 7.0 to 17.9 GB, of which about 7 GB is the loaded Mathlib). Planted failures from `gen/gen_codes.py SPEC WORDS --plant dup|close` (a repeated word in A5_9_5_905 and in A3_15_10_31, one symbol changed so that the minimum distance is d-1 in A5_9_5_905 and in N_4_10_7_86) were rejected by the kernel.
 
 ## Notes on kernel speed
 

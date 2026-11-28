@@ -1,0 +1,8 @@
+module	statement	words_file	sha256	build_sec	peak_rss_gb
+A3_15_10_31	A_3(15,10) >= 31	brouwer-codes/A3-15-10.txt	86da3f818e06cbe15a35aabf63c8849ee96e1ccf3dd36c9964113732876d9555	7	7.1
+A3_16_11_21	A_3(16,11) >= 21	brouwer-codes/A3-16-11.txt	795563d3df893b88cd74137c1841252baa3554d89305bcc2a0c492d2090c9303	7	7.0
+A4_12_7_320	A_4(12,7) >= 320	brouwer-codes/A4-12-7.txt	7a882f805e40e7ef6a9565684cc1c36d616b91f2d3081be69aef2d00dfe69d82	19	9.1
+A4_12_8_145	A_4(12,8) >= 145	brouwer-codes/A4-12-8.txt	c2fd2cd5a942d6381693303c92e3f4ad107ad0a2f5565239dc443a55a6e24d6b	10	7.5
+A5_9_5_905	A_5(9,5) >= 905	brouwer-codes/A5-9-5.txt	6e02ab8ea3263f05fe3138b6ccaa747b071c8f0387c337cdcea563db58ed3dea	64	17.9
+A5_9_6_166	A_5(9,6) >= 166	brouwer-codes/A5-9-6.txt	4d2e57f990e020cdca30e8889240f50d627e5aac9bffad9fcdb0d6508ba19819	9	7.4
+N_4_10_7_86	N(4,10,7) >= 86	brouwer-codes/N-4-10-7.txt	f8ff7a659d57aa66673cfe4feff34368ba691c6e148f64d4c78f83961c6c8d80	9	7.2

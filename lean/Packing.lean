@@ -32,6 +32,9 @@ import Packing.Cert.Sound
 import Packing.Cert.SoundPoints
 import Packing.Cert.SoundCoh
 import Packing.Cert.SoundLink
+import Packing.Optimal
+import Packing.Code.Check
+import Packing.Code.Sound
 import Packing.Cert.Test
 import Packing.Cert.TestPoints
 import Packing.Cert.TestLink

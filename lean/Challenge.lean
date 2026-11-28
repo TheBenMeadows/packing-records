@@ -32,6 +32,9 @@ import Challenge.Cert.Sound
 import Challenge.Cert.SoundPoints
 import Challenge.Cert.SoundCoh
 import Challenge.Cert.SoundLink
+import Challenge.Optimal
+import Challenge.Code.Check
+import Challenge.Code.Sound
 import Challenge.Cert.Test
 import Challenge.Cert.TestPoints
 import Challenge.Cert.TestLink

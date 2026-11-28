@@ -446,3 +446,40 @@ def thomson_norm_defect(rows):
     """max_i | |x_i|^2 - 1 | over the stored (unnormalised) coordinates, exactly."""
     P, sc = scale_rows(rows)
     return max(abs(Fraction(sum(x * x for x in p), sc * sc) - 1) for p in P)
+
+
+# ---------------------------------------------------------------- codes (from version 1.7)
+
+def read_code(path):
+    """One word per line, one digit per coordinate ('#' lines allowed) -> list of digit strings."""
+    words = []
+    for line in open(path):
+        s = line.strip()
+        if not s or s.startswith('#'):
+            continue
+        if not s.isdigit():
+            raise ValueError('word %r is not a string of digits' % s)
+        words.append(s)
+    return words
+
+
+def code_min_distance(words):
+    """Smallest Hamming distance between two of the words (all of one length), by comparing every pair.
+    Binary words are compared as integers (popcount of the XOR), other words symbol by symbol."""
+    best = None
+    if all(set(w) <= set('01') for w in words):
+        ints = [int(w, 2) for w in words]
+        for i in range(len(ints)):
+            a = ints[i]
+            for j in range(i):
+                k = bin(a ^ ints[j]).count('1')
+                if best is None or k < best:
+                    best = k
+        return best
+    for i in range(len(words)):
+        a = words[i]
+        for j in range(i):
+            k = sum(x != y for x, y in zip(a, words[j]))
+            if best is None or k < best:
+                best = k
+    return best

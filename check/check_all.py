@@ -32,11 +32,19 @@ the keep rules hold on exact rationals:
                    harmonic comparison carries a 1e-40 safety margin. A row with
                    a table_read date is checked against
                    tables/cohn_harmonic_<date>.tsv; blank means the 2026-11-03 read
+  brouwer-codes    (from version 1.7) A_q(n,d) (cell Aq-n-d) or N(m,n,d) (cell
+                   N-m-n-d: m binary coordinates, then n ternary); brouwer-cw:
+                   binary constant-weight A(n,d,w) (cell n-d-w). Every word has
+                   the cell's length and alphabet (and weight w), every two words
+                   are at Hamming distance >= d (so they are distinct), the word
+                   count is the recorded value, it exceeds the lower bound the
+                   table printed before our email and is at most the listed upper
+                   bound (tables/brouwer_codes_2026-11-28.tsv)
 Every row's status is accepted, pending or not listed (at the table's keeper).
 Rows are checked in parallel, one process per CPU; CHECK_WORKERS=<n> sets the
 number of processes (1 = no subprocesses).
 Table facts are read from tables/ and must equal the cells.csv columns. Each
-(table, cell) appears once, every file in the five output folders is listed,
+(table, cell) appears once, every file in the output folders is listed,
 and the per-table counts match EXPECTED. The polish floor is a recorded number:
 this script checks the margin over it, and floor/polish.py recomputes it from
 the posted Packomania files. The last line printed is PASS or FAIL.
@@ -55,10 +63,12 @@ E7, E8, E10 = Fraction(1, 10 ** 7), Fraction(1, 10 ** 8), Fraction(1, 10 ** 10)
 TOL = Decimal('1e-35')
 HSAFE = Decimal('1e-40')
 EXPECTED = {'grassmannian': 1666, 'game-of-sloanes': 52, 'packomania-hsp4': 152, 'packomania-hsp5': 198,
-            'packomania-hsp6': 161, 'packomania-scu': 239, 'cohn-harmonic': 44, 'spherical-codes': 5107, 'thomson': 1}
+            'packomania-hsp6': 161, 'packomania-scu': 239, 'cohn-harmonic': 44, 'spherical-codes': 5107, 'thomson': 1,
+            'brouwer-codes': 7, 'brouwer-cw': 7}
 FOLDERS = ('grassmannian', 'game-of-sloanes', 'packomania-hsp4', 'packomania-hsp5', 'packomania-hsp6',
            'packomania-scu', 'cohn-harmonic',
-           'spherical-codes', 'thomson')
+           'spherical-codes', 'thomson', 'brouwer-codes', 'brouwer-cw')
+CODE_TABLES = ('brouwer-codes', 'brouwer-cw')
 E11, E6 = Fraction(1, 10 ** 11), Fraction(1, 10 ** 6)
 BALL_DIM = {'hsp4': 4, 'hsp5': 5, 'hsp6': 6}
 PACKOMANIA = ('packomania-hsp4', 'packomania-hsp5', 'packomania-hsp6', 'packomania-scu')
@@ -105,6 +115,47 @@ def harmonic_table(read=''):
     if not os.path.exists(os.path.join(DATA, fn)):
         return {}
     return {(int(r['N']), int(r['n'])): r for r in tsv(fn)}
+
+
+def codes_table(read=''):
+    """Brouwer's code tables: one row per (table, cell) of brouwer-codes and brouwer-cw."""
+    return {(r['table'], r['cell']): r for r in tsv('brouwer_codes_2026-11-28.tsv')}
+
+
+def code_shape(tab, cell):
+    """(alphabet size of each coordinate, minimum distance d, weight w or None) from the cell name."""
+    if tab == 'brouwer-cw':
+        n, d, w = map(int, cell.split('-'))
+        return [2] * n, d, w
+    if cell.startswith('N-'):
+        m, n, d = map(int, cell[2:].split('-'))
+        return [2] * m + [3] * n, d, None
+    q, n, d = map(int, cell[1:].split('-'))
+    return [q] * n, d, None
+
+
+def check_code(r, full, T):
+    msg = []
+    tab, cell = r['table'], r['cell']
+    if r['file'] != '%s/%s.txt' % (tab, cell):
+        msg.append('file name does not match the cell')
+    row = T[(tab, cell)]
+    if row['before'] != r['table_value'] or row['upper'] != r['bound']:
+        msg.append('table value or upper bound differs from tables/')
+    alph, d, w = code_shape(tab, cell)
+    words = exact.read_code(full)
+    if any(len(x) != len(alph) or any(int(c) >= a for c, a in zip(x, alph)) for x in words):
+        msg.append('a word has the wrong length or a symbol outside its alphabet')
+    elif w is not None and any(x.count('1') != w for x in words):
+        msg.append('a word does not have weight %d' % w)
+    elif d < 1 or len(words) < 2 or exact.code_min_distance(words) < d:
+        msg.append('two words are at distance below %d' % d)
+    M = len(words)
+    if not M > int(row['before']):
+        msg.append('does not exceed the lower bound the table printed before')
+    if row['upper'] and not M <= int(row['upper']):
+        msg.append('above the listed upper bound')
+    return msg, Decimal(M)
 
 
 def radius_table(fn):
@@ -279,7 +330,8 @@ _SNAP = {}  # (table, table_read) -> table snapshot, loaded on first use in each
 def table_for(tab, read):
     if (tab, read) not in _SNAP:
         _SNAP[(tab, read)] = {'grassmannian': cohn, 'spherical-codes': spherical_table, 'thomson': thomson_table,
-                              'cohn-harmonic': harmonic_table, 'game-of-sloanes': lambda _: sloanes()}[tab](read)
+                              'cohn-harmonic': harmonic_table, 'game-of-sloanes': lambda _: sloanes(),
+                              'brouwer-codes': codes_table, 'brouwer-cw': codes_table}[tab](read)
     return _SNAP[(tab, read)]
 
 
@@ -314,6 +366,8 @@ def check_row(r):
             m2, vd = check_packomania(r, full, tab, tables)
         elif tab == 'cohn-harmonic':
             m2, vd = check_harmonic(r, full, table_for(tab, read))
+        elif tab in CODE_TABLES:
+            m2, vd = check_code(r, full, table_for(tab, ''))
         else:
             raise ValueError('unknown table %r' % tab)
         msg += m2
