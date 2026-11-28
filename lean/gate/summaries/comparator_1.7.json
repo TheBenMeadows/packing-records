@@ -1,0 +1,17 @@
+{
+ "date": "2026-11-28",
+ "host": "x86-64 Linux, AMD EPYC 9J14, 16 cores (6 used), 62 GB",
+ "lean": "4.35.0 (commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+ "tree": "the version 1.7 tree, built in place (no clone); bwrap not installed, so every run used --inadvisably-no-sandbox",
+ "theorems": 65,
+ "steps": {
+  "gen_cert 3-1-43, gen_points (six sampled cells)": "rc 0",
+  "lake build Challenge": "rc 0",
+  "lake build Solution": "rc 0",
+  "lake comparator": {"rc": 0, "seconds": 201, "result": "Lean default kernel accepts the solution"},
+  "lake comparator --paranoid": {"rc": 0, "seconds": 500, "result": "accepted by Lean's paranoid and default kernels, lean4lean (35,882 declarations), nanoda, con-leche and con-ron (35,885 declarations, --verified)"},
+  "control: Challenge/Cube.lean IsMaxMinDist with d < dist": {"rc": 1, "seconds": 127, "result": "Const does not match between challenge and target 'Packing.Cube.IsMaxMinDist'"},
+  "control: Challenge/Code/Sound.lean HasMixedCode with d < hammingDist": {"rc": 1, "seconds": 201, "result": "Const does not match between challenge and target 'Packing.Code.HasMixedCode'"},
+  "gen_challenge.py --check": "Challenge/ matches a fresh run"
+ }
+}

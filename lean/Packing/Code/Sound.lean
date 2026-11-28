@@ -11,8 +11,7 @@ open Finset
 
 namespace Packing.Code
 
-open Packing.Cert (andB allB pairwiseB sumMap andB_eq_true allB_eq_true pairwiseB_eq_true
-  beq_iff sumMap_one)
+open Packing.Cert (andB allB pairwiseB sumMap)
 
 /-- There are `M` distinct words of length `n`, with the symbol at coordinate `i` taken from
 `Fin (a i)`, every two of which are at Hamming distance at least `d`. -/
@@ -66,7 +65,7 @@ theorem okWord_iff : ∀ (qs w : List ℕ),
     exact ⟨fun h => Bool.noConfusion (h : false = true), fun h => by omega⟩
   | q :: qs, b :: w => by
     have e : okWord (q :: qs) (b :: w) = andB (Nat.ble (Nat.succ b) q) (okWord qs w) := rfl
-    rw [e, andB_eq_true, okWord_iff qs w, Nat.ble_eq]
+    rw [e, Packing.Cert.andB_eq_true, okWord_iff qs w, Nat.ble_eq]
     constructor
     · rintro ⟨h1, h2, h3⟩
       refine ⟨by simp [h2], fun k hk => ?_⟩
@@ -81,7 +80,8 @@ theorem checkCode_iff {qs : List ℕ} {d M : ℕ} {c : List (List ℕ)} :
     checkCode qs d M c = true ↔ c.length = M ∧ 1 ≤ d ∧ (∀ w ∈ c, okWord qs w = true) ∧
       c.Pairwise (fun u v => d ≤ diffN u v) := by
   unfold checkCode
-  simp only [andB_eq_true, beq_iff, sumMap_one, allB_eq_true, pairwiseB_eq_true, Nat.ble_eq]
+  simp only [Packing.Cert.andB_eq_true, Packing.Cert.beq_iff, Packing.Cert.sumMap_one,
+    Packing.Cert.allB_eq_true, Packing.Cert.pairwiseB_eq_true, Nat.ble_eq]
 
 /-! ### Soundness -/
 

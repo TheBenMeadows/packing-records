@@ -60,3 +60,6 @@ import Packing
 #print axioms Packing.grassOpt_mem_of_bracket
 #print axioms Packing.grassBracket_orthoplex
 #print axioms Packing.grassBracket_simplex
+#print axioms Packing.Code.hasMixedCode_of_check
+#print axioms Packing.Code.hasCode_of_check
+#print axioms Packing.Code.hasBinTerCode_of_check
