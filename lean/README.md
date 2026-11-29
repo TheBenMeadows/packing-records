@@ -1,22 +1,33 @@
 # Lean formalization
 
-Proofs checked by Lean 4 with Mathlib (both at v4.35.0) for four things in this repository: the simplex and orthoplex bounds that the Grassmannian and spherical-code tables print as upper bounds, with the best value of three Grassmannian cells placed within 2e-9 of a bound; a certificate for 2,489 of the 6,829 cells of the seven distance tables in `cells.csv`; a certificate for each of the seven codes in `brouwer-codes/`; and the best arrangement of 2, 3, 4, 5, 6, 8, 9 and 10 points in a cube, with its uniqueness for each of those N except 10. Every theorem named below depends only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). No file of the library uses `sorry` or `native_decide`. The statements in `Challenge/` end in `sorry` on purpose (see "Statements checked with `lake comparator`").
+Proofs checked by Lean 4 with Mathlib (both at v4.35.0) for four things in this repository: the simplex and orthoplex bounds that the Grassmannian and spherical-code tables print as upper bounds, with the best value of seven Grassmannian cells placed within 2e-9 of a bound; certificates for 2,489 cells of the seven distance tables in `cells.csv`, of which 1,081 match the data files of this version (see "Coverage of the tables"); a certificate for each of the seven codes in `brouwer-codes/`; and the best arrangement of 2, 3, 4, 5, 6, 8, 9 and 10 points in a cube, with its uniqueness for each of those N except 10. Every theorem named below depends only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). No file of the library uses `sorry` or `native_decide`. The statements in `Challenge/` end in `sorry` on purpose (see "Statements checked with `lake comparator`").
 
 ## Coverage of the tables
 
-The cell certificates were generated and checked for the files of version 1.4 of this repository: all 2,817 cells of its seven distance tables. Version 1.5 replaced 1,837 of those files, removed 63 cells and added 4,075. A certificate is tied to its data file through the sha256 in `cells.csv`, so only the certificates of the 917 cells whose file is the same in both versions carried over. The 1,572 other Grassmannian cells of version 1.5 were generated and checked again on 2026-11-15. `cells_scope.txt` lists the 2,489 cells with a certificate, and the generators, the three lists, the manifests and the result files cover these cells only.
+A certificate is tied to its data file through the sha256 in `cells.csv`. When a version of the data replaces a file, the certificate of the earlier file stays in the git history and holds for that file only. `gate/count_certified.py` counts the cells whose certificate matches the file of this tree: the cell is listed in `cells_scope.txt`, its manifest row records the sha256 that `cells.csv` gives for its file (`links_manifest.tsv` for a Grassmannian cell, `points_manifest.tsv` for the others), and the result files hold an `ok` line for each of its modules. Its output for version 1.7, run on 2026-11-28:
 
-| Table | Cells in version 1.5 | With a certificate |
-|---|---|---|
-| Grassmannian | 1,658 | 1,658 |
-| Spherical codes | 4,369 | 29 |
-| Game of Sloanes | 52 | 52 |
-| Packomania hsp4, hsp5, hsp6 | 511 | 511 |
-| Packomania scu | 239 | 239 |
+| Table | Cells in version 1.7 | In `cells_scope.txt` | Certificate matches the version 1.7 file |
+|---|---|---|---|
+| Grassmannian | 1,666 | 1,658 | 251 |
+| Spherical codes | 5,107 | 29 | 28 |
+| Game of Sloanes | 52 | 52 | 52 |
+| Packomania hsp4, hsp5, hsp6 | 511 | 511 | 511 |
+| Packomania scu | 239 | 239 | 239 |
+| All seven tables | 7,575 | 2,489 | 1,081 |
 
-The other 4,340 cells, all spherical codes, have no Lean certificate yet. To add cells, list them in `cells_scope.txt` and run the generators and the checks of "Build" again.
+The 2,489 cells of `cells_scope.txt` date from these runs and replacements:
 
-Versions 1.6 and 1.7 of the data replaced the files of 1,408 of the 2,489 certified cells (1,407 Grassmannian cells and the spherical code 7-479). Their certificates are for the earlier file, which stays in the git history; the certificates of the other 1,081 cells hold for the files of version 1.7. The files that those versions added or replaced have no certificate in this tree.
+- 2026-11-12 to 2026-11-14: certificates for all 2,817 cells of the seven distance tables of version 1.4.
+- 2026-11-15: version 1.5 replaced 1,837 of those files, removed 63 cells and added 4,075. The certificates of the 917 cells whose file was the same in both versions carried over, and the 1,572 other Grassmannian cells of version 1.5 were generated and checked again. That gave the 2,489 cells of `cells_scope.txt`, each matching its version 1.5 file. The other 4,340 cells of version 1.5, all spherical codes, had no certificate in this tree.
+- Versions 1.6 (2026-11-19) and 1.7 (2026-11-28) replaced the files of 1,408 of the 2,489 cells: 1,407 Grassmannian cells and the spherical code 7-479. The generators, the three lists, the manifests and the result files in this tree are still those of the 2,489 cells and the earlier files, so 1,081 cells have a certificate in this tree that holds for the version 1.7 file.
+
+A run from 2026-11-18 to 2026-11-26 on three machines checked certificates for all 7,575 cells of the seven distance tables of version 1.6. It checked the cell and link modules of the 1,394 Grassmannian cells whose file version 1.6 added or replaced, the 2,705 point cells with no earlier passing check of the same certificate file, and, in a run over the version 1.5 point files, 2,374 point cells whose certificate files version 1.6 left unchanged; the other 1,102 cells (272 Grassmannian, 830 point cells) kept the results of the runs in this tree. Every module passed. Its `cells_scope.txt`, manifests and result tables are kept outside this repository, and `All.lean` and `AllPoints.lean` for its scope were not compiled, so the table above counts none of its cells. Against the files of version 1.7, its certificates match for 878 of the 1,666 Grassmannian cells and all 5,909 point cells. Adding them to this tree takes the scope, the three manifests and the result tables of that run, a new check of both modules of the 788 Grassmannian cells whose file version 1.7 replaced, and a compile of `All.lean`, `AllLinks.lean` and `AllPoints.lean` for the full scope. That has not been done.
+
+The cells with an optimality bracket (see the second table under "Theorems") are generated from the version 1.7 files when `Packing.Cert.OptimalCells` and `Packing.Cert.Optimal_6_3_17` are built; for those cells the cell module is checked against the current file, without a link module. Of the seven, 6-3-17 and 10-5-56 are among the 1,081 above. The files of the other five were replaced in version 1.7.
+
+Each code certificate matches its words file in `brouwer-codes/` (sha256 in `codes_manifest.tsv`, also checked by `gate/count_certified.py`).
+
+To add cells, list them in `cells_scope.txt` and run the generators and the checks of "Build" again.
 
 ## Theorems
 
@@ -66,13 +77,13 @@ The generated files hold two instances of these theorems per cell.
 | | 52 Game of Sloanes | `gos_<d>_<N> : HasCoherence d N (t / 10^12)` and `gos_file_<d>_<N>` |
 | | 511 Packomania hsp4, hsp5, hsp6 | `hsp4_<N> : HasBallPackingInBall 4 N (t / 10^12)` and `hsp4_file_<N>`; the same for hsp5 and hsp6 |
 | | 239 Packomania scu | `scu_<N> : HasBallPackingInCube N (t / 10^12)` and `scu_file_<N>` |
-| `Packing/Cert/OptimalCells.lean` | Grassmannian 10-5-56, 12-3-79 | `bracket_10_5_56 : GrassBracket 10 5 56 (24999999999 / 10^10) (5/2)` and `grassOpt_10_5_56`: the best value is within 10^-10 of 5/2; the same for 12-3-79 with 22499999999 and 9/4 |
+| `Packing/Cert/OptimalCells.lean` | Grassmannian 10-4-60, 10-5-56, 10-5-88, 11-4-69, 12-3-79, 13-5-92 | `bracket_<m>_<n>_<N> : GrassBracket m n N (k / 10^10) b` with b the orthoplex bound n(m-n)/m, and `grassOpt_<m>_<n>_<N>`: the best value lies between k/10^10 and b. k = 23999999999, 24999999999, 24999999999, 25454545454, 22499999999, 30769230769 and b = 12/5, 5/2, 5/2, 28/11, 9/4, 40/13, so the interval has width 10^-10 for 10-4-60, 10-5-56, 10-5-88 and 12-3-79, 6/(11 * 10^10) (about 5.5e-11) for 11-4-69 and 3/(13 * 10^10) (about 2.3e-11) for 13-5-92 |
 | `Packing/Cert/Optimal_6_3_17.lean` | Grassmannian 6-3-17 | `bracket_6_3_17 : GrassBracket 6 3 17 (15937499980 / 10^10) (51/32)` and `grassOpt_6_3_17`: the best value is within 2 * 10^-9 of 51/32 |
 | `Packing/Code/All.lean` | 7 codes | `code_A3_15_10_31 : HasCode 3 15 10 31` and so on, `code_N_4_10_7_86 : HasBinTerCode 4 10 7 86` (see "Codes") |
 
 A `_file_` theorem states the property for the data of the cell, which are the numbers of the data file multiplied by one power of ten. It includes the number of vectors and the number of entries of each vector. The other theorem states that a configuration with the property exists.
 
-`Audit.lean` prints the axioms behind the theorems of the first table.
+`Audit.lean` prints the axioms behind the theorems of the first table, `AuditOptimal.lean` those of the 14 bracket theorems and `AuditCodes.lean` those of the code certificates.
 
 ## Definitions behind the statements
 
@@ -104,7 +115,7 @@ The families in these definitions are indexed, so two members can coincide. They
 - The Lean data of a cell are written by a generator from the data file. Lean does not read the data file. Each generator stops unless the file has the sha256 recorded in `cells.csv`, and the manifests record that sha256.
 - `HasBallPackingInBall` and `HasBallPackingInCube` describe a packing by its centres. They are not derived from `Metric.ball`.
 - The harmonic-energy and Thomson tables have no Lean certificates. Their values need square roots and real powers.
-- A bracket bounds the best value of a cell from both sides. It does not prove that the bound is attained, and the brackets cover three cells only: 10-5-56, 12-3-79 and 6-3-17.
+- A bracket bounds the best value of a cell from both sides. It does not prove that the bound is attained, and the brackets cover seven cells only: 6-3-17 (simplex bound) and 10-4-60, 10-5-56, 10-5-88, 11-4-69, 12-3-79, 13-5-92 (orthoplex bound).
 - A code certificate states a lower bound: the words exist. The seven binary constant-weight codes of `brouwer-cw/` have no certificate; the checker has no weight condition.
 - For points in a cube, N = 14 is solved in the literature and is not formalized here. Uniqueness of the configuration is proved for N = 2, 3, 4, 5, 6, 8 and 9. For N = 10 only the value is proved; Schaer's paper also proves that the arrangement is unique.
 - The proof for N = 10 is a case analysis found by a search and checked by the kernel. It is not a formalization of Schaer's proof, which we have not read. `isMaxMinDist_ten` is not among the theorems of `comparator.json`, and `Audit.lean` does not print its axioms; `AuditCube10.lean` does. It has its own statement file and comparator configuration, `ChallengeCube10.lean` and `comparator_cube10.json`, which have been run with Lean's kernel only and not with `--paranoid`.
@@ -260,6 +271,14 @@ lake build PackingCells
 
 The generators write 4,147 files under `Packing/Cert/Cells/` (ignored by git), the three generated lists and three manifests. `lake build PackingCells` starts one Lean process per core. To check one cell, run `python3 gen/gen_cert.py 6-2-15` and then `lake build Packing.Cert.Cells.C_6_2_15`.
 
+To check the seven brackets:
+
+```
+python3 gen/gen_cert.py 6-3-17 10-4-60 10-5-56 10-5-88 11-4-69 12-3-79 13-5-92
+lake build Packing.Cert.OptimalCells Packing.Cert.Optimal_6_3_17
+lake env lean AuditOptimal.lean
+```
+
 ## Statements checked with `lake comparator`
 
 `Audit.lean` shows which axioms the theorems use, but the theorems and the definitions they mention sit in the same library as the proofs. `Challenge.lean` and `Challenge/` separate them. They import only Mathlib, copy every definition that a statement mentions from `Packing/` (the structures, the checkers, the points such as `five` and `nine`), and state the 46 theorems of `Audit.lean` and one cell of each of the seven tables (`Challenge/Cert/Cells.lean`) with `sorry` in place of the proof. They are about 900 lines. To check what is proved, read these files next to the tables under "Theorems" and "Definitions behind the statements". The proofs do not need to be read.
@@ -322,6 +341,10 @@ The files that the cells import, the three lists and the three manifests are the
 **Comparator for ten points** (2026-11-20, Kaggle CPU kernel `packing-lean-comparator-cube10`, 4 cores, 31 GB, `gate/comparator_cube10_run.py`, summary in `gate/summaries/comparator_cube10.json`). After the same build, `lake comparator --config comparator_cube10.json` judged `PackingCube10` against `ChallengeCube10.lean`, which imports only Mathlib, copies `Pt`, `InCube` and `IsMaxMinDist` from `Packing/Cube.lean` and states `isMaxMinDist_ten` with `sorry`. Lean's kernel accepted in 4,284 s with 8.9 GB. With `3 / 4` changed to `2 / 3` in the challenge it was rejected: `Challenge and solution theorem statement do not match`. As in the comparator record above, `bwrap` cannot create a namespace in a Kaggle container, so both runs used `--inadvisably-no-sandbox`. `--paranoid` was not run. The build step of this kernel also compiled the `Cube10D40.lean` of `10bb9a0`, which no file of this tree imports; `gate/comparator_cube10_run.py` now removes it first.
 
 **Version 1.7** (2026-11-28, a 16-core x86-64 machine, four Lean processes at most, summary in `gate/summaries/comparator_1.7.json`). On the version 1.7 tree, `lake build Packing` and `lake build Challenge` succeed; `lake env lean Audit.lean` prints 58 lines, each on `propext`, `Classical.choice` and `Quot.sound`; `gen/gen_challenge.py --check` reports that `Challenge/` matches a fresh run. `gen/gen_cert.py 10-5-56 12-3-79 6-3-17` writes the three bracket cells from the files of this version, and `Packing.Cert.OptimalCells` and `Packing.Cert.Optimal_6_3_17` build; their six theorems depend on the three standard axioms. `lake build Packing.Code.All` builds the seven code certificates (125 s with the library already built) and `AuditCodes.lean` shows all ten of its theorems on the three standard axioms. `lake comparator` judged the 65 theorems of `comparator.json`: Lean's kernel accepted (201 s), and `--paranoid` accepted with Lean's paranoid and default kernels, lean4lean (35,882 declarations), nanoda, con-leche and con-ron (35,885 declarations, `--verified`), 500 s. `bwrap` was not installed on that machine, so every run used `--inadvisably-no-sandbox`. Two controls were rejected: `d ≤ dist` changed to `d < dist` in the challenge's `IsMaxMinDist` (`Const does not match between challenge and target 'Packing.Cube.IsMaxMinDist'`), and `d ≤ hammingDist` changed to `d < hammingDist` in the challenge's `HasMixedCode` (`Const does not match ... 'Packing.Code.HasMixedCode'`). The code certificates were first built on 2026-11-26 on an x86-64 Linux host limited to 6 CPUs and 20 GB, one module at a time; `codes_manifest.tsv` records the build time and peak memory of each (7 to 64 s; 7.0 to 17.9 GB, of which about 7 GB is the loaded Mathlib). Planted failures from `gen/gen_codes.py SPEC WORDS --plant dup|close` (a repeated word in A5_9_5_905 and in A3_15_10_31, one symbol changed so that the minimum distance is d-1 in A5_9_5_905 and in N_4_10_7_86) were rejected by the kernel.
+
+**Brackets for four more cells** (2026-11-28, the 16-core machine of the version 1.7 record, two cores and one Lean process at a time, summary in `gate/summaries/brackets_1.7.json`). On the version 1.7 tree with this `OptimalCells.lean`, `gen/gen_cert.py` wrote the seven bracket cells from the files of this version; `C_12_3_79` has the sha256 of the earlier record. `Packing.Cert.Cells.C_10_4_60`, `C_10_5_88`, `C_11_4_69` and `C_13_5_92` built in 14, 41, 19 and 59 s with at most 2.1, 5.8, 2.8 and 8.0 GB, then `Packing.Cert.OptimalCells` and `Packing.Cert.Optimal_6_3_17` built, and `AuditOptimal.lean` printed 14 lines, each on the three standard axioms. Two planted failures per new cell were rejected: `grassOpt` with the lower end (k+1)/10^10, one unit above the certified value, did not compile, and the cell file with k+1 in place of k was rejected by the kernel (`decide` proved the proposition false); the same file with k unchanged passed. The library under `Packing.lean` is unchanged, and `lake comparator` was run again on the 65 theorems of `comparator.json`: Lean's kernel accepted (217 s), `--paranoid` accepted with the same six kernels as in the version 1.7 record (638 s), and the two controls of that record were rejected with the same messages. `gen/gen_challenge.py --check` reported that `Challenge/` matches a fresh run, and `Audit.lean` printed 58 lines on the three standard axioms.
+
+**Certificate count** (2026-11-28). `python3 -I gate/count_certified.py` on the version 1.7 tree gave the table under "Coverage of the tables": 1,081 of the 2,489 cells of `cells_scope.txt` have a certificate whose manifest sha256 matches the version 1.7 file and an `ok` line for each module, all seven code certificates match their words files, and the seven brackets have widths 2 * 10^-9 (6-3-17), 10^-10 (10-4-60, 10-5-56, 10-5-88, 12-3-79), 6/(11 * 10^10) (11-4-69) and 3/(13 * 10^10) (13-5-92).
 
 ## Notes on kernel speed
 
