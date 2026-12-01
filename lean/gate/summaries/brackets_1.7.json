@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-28",
+ "host": "x86-64 Linux, AMD EPYC 9J14, 16 cores (2 used: taskset 0-1, nice 10, one Lean process at a time), 62 GB",
+ "lean": "4.35.0 (commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+ "tree": "the version 1.7 tree with OptimalCells.lean and AuditOptimal.lean of this change, built in place (no clone); bwrap not installed, so comparator runs used --inadvisably-no-sandbox",
+ "cell_files_sha256": {
+  "C_6_3_17": "106be334bafa383fadb3594402b4041cb5757d9a6e7ab539c9e147f3440d1d91",
+  "C_10_4_60": "b05c9d553d596ce343e27dc61b8c8b7046a1597d7ee6675fc749f9b2b25bbc17",
+  "C_10_5_56": "12893268933a6174006de35e0cfedebbb0b07a93182a503fc5a878d36fc18959",
+  "C_10_5_88": "262a20033bcec34804e1ad3b0afd5ddca6350b11ba402e08260a5098f0aa9178",
+  "C_11_4_69": "6b8343fca78d982d7905e61edde8d23a7e2e0da973d0530df9dbcc1f7f35902e",
+  "C_12_3_79": "d9f5496909c86f23a254abf6cb42bafd001117d0d5912b201f24629f6ecb6c96",
+  "C_13_5_92": "8b21f004ea12de9ee08421497aa79b23cd7e3750faabe698f1364da839f551f8"
+ },
+ "steps": {
+  "gen_cert 6-3-17 10-4-60 10-5-56 10-5-88 11-4-69 12-3-79 13-5-92": "rc 0",
+  "lake build Packing.Cert.Cells.C_10_4_60": {"rc": 0, "seconds": 14, "max_rss_gb": 2.1},
+  "lake build Packing.Cert.Cells.C_10_5_88": {"rc": 0, "seconds": 41, "max_rss_gb": 5.8},
+  "lake build Packing.Cert.Cells.C_11_4_69": {"rc": 0, "seconds": 19, "max_rss_gb": 2.8},
+  "lake build Packing.Cert.Cells.C_13_5_92": {"rc": 0, "seconds": 59, "max_rss_gb": 8.0},
+  "lake build Packing.Cert.OptimalCells Packing.Cert.Optimal_6_3_17": "rc 0",
+  "lake env lean AuditOptimal.lean": "14 lines, each on propext, Classical.choice, Quot.sound",
+  "planted lower end (k+1)/10^10 in grassOpt, four cells": "all four fail to compile (linarith failed)",
+  "planted certificate with k+1, four cells": "all four rejected: Tactic `decide` proved that the proposition is false",
+  "control: certificate of 10-4-60 with k unchanged, renamed": "rc 0",
+  "gen_challenge.py --check": "Challenge/ matches a fresh run",
+  "lake build Packing": "rc 0",
+  "lake env lean Audit.lean": "58 lines, each on propext, Classical.choice, Quot.sound",
+  "lake build Challenge, lake build Solution": "rc 0",
+  "lake comparator": {"rc": 0, "seconds": 217, "result": "Lean default kernel accepts the solution"},
+  "lake comparator --paranoid": {"rc": 0, "seconds": 638, "result": "accepted by Lean's paranoid and default kernels, lean4lean (35,882 declarations), nanoda, con-leche and con-ron (35,885 declarations, --verified)"},
+  "control: Challenge/Cube.lean IsMaxMinDist with d < dist": {"rc": 1, "seconds": 155, "result": "Const does not match between challenge and target 'Packing.Cube.IsMaxMinDist'"},
+  "control: Challenge/Code/Sound.lean HasMixedCode with d < hammingDist": {"rc": 1, "seconds": 154, "result": "Const does not match between challenge and target 'Packing.Code.HasMixedCode'"}
+ }
+}
