@@ -1,0 +1,804 @@
+# formalization.yaml for the packing-records Lean development, following the field names of the mathlib-initiative schema v0.4 where they fit.
+# Schema: https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# Lean file paths (declarations, comparator_config) are relative to lean/. stated_in paths are relative to the repository root.
+# The per-claim catalogue is under alignment.claims, the field the schema leaves free for the map from prose statements to declarations.
+# Entry status: formalized (the declarations state the claim as the prose gives it), partially (part of the claim is stated, or part of it rests on a step outside Lean), not formalized (the prose says there is no Lean proof), unverified (this catalogue could not tell; reason gives why).
+# Written against origin/main ef9e818 (2026-11-30). Checked by lean/check_formalization.py, which searches the text of the listed files and does not run Lean.
+# YAML subset: block mappings and sequences, double-quoted strings, JSON-style flow lists. Keep to it; the checker's parser reads nothing else.
+version: "v0.4"
+
+project:
+  name: "packing-records Lean formalization"
+  description: "Lean 4 and Mathlib proofs for the packing-records data set: the simplex and orthoplex bounds for spherical codes and Grassmannian packings, kernel-checked certificates for cells of seven distance tables, optimality brackets for seven Grassmannian cells, certificates for seven codes on Brouwer's tables, and the best arrangement of 2, 3, 4, 5, 6, 8, 9 and 10 points in the unit cube with uniqueness for each N except 10."
+  authors: ["Benjamin Meadows"]
+  license: "CC0-1.0"
+  license_note: "LICENSE at the repository root is CC0 1.0. The license paragraph of README.md names the coordinate and code files, the checker, the floor code and cells.csv; it does not name lean/."
+
+sources:
+  - title: "The closest packing of spherical caps in n dimensions"
+    authors: ["R. A. Rankin"]
+    id: "Proc. Glasgow Math. Assoc. 2 (1955), 139-144"
+    type: "article"
+    relationship: "formalizes"
+    note: "Simplex and orthoplex bounds (Packing/Rankin.lean, Packing/Obtuse.lean)."
+
+  - title: "Packing lines, planes, etc.: packings in Grassmannian spaces"
+    authors: ["J. H. Conway", "R. H. Hardin", "N. J. A. Sloane"]
+    id: "Experimental Mathematics 5 (1996), 139-159"
+    type: "article"
+    location: "Corollary 5.2"
+    relationship: "formalizes"
+    note: "Simplex and orthoplex bounds for Grassmannian packings (Packing/Grassmannian.lean, Packing/Subspace.lean, Packing/Obtuse.lean)."
+
+  - title: "On the densest packing of spheres in a cube"
+    authors: ["J. Schaer"]
+    id: "Canad. Math. Bull. 9 (1966), 265-270"
+    type: "article"
+    relationship: "background"
+    note: "Listed under References in lean/README.md. The README does not say which of the theorems for 2, 3, 4, 8 and 9 points follow it."
+
+  - title: "The densest packing of five spheres in a cube"
+    authors: ["J. Schaer"]
+    id: "Canad. Math. Bull. 9 (1966), 271-274"
+    type: "article"
+    relationship: "adapts"
+    note: "Packing/Cube5.lean follows the proof with strict inequalities; Packing/Cube5Unique.lean treats a = 1/2 separately (lean/README.md, Five points in a cube)."
+
+  - title: "The densest packing of six spheres in a cube"
+    authors: ["J. Schaer"]
+    id: "Canad. Math. Bull. 9 (1966), 275-280"
+    type: "article"
+    relationship: "formalizes"
+    note: "Packing/Cube6.lean follows the proof with strict inequalities (lean/README.md, Six points in a cube)."
+
+  - title: "The densest packing of ten congruent spheres in a cube"
+    authors: ["J. Schaer"]
+    id: "Intuitive Geometry (Szeged, 1991), Colloq. Math. Soc. János Bolyai 63, North-Holland (1994), 403-424"
+    type: "article"
+    relationship: "independently-proves"
+    note: "The value 3/4 is proved by a kernel-checked case analysis found by a search, not by Schaer's argument. Uniqueness, which the paper also proves, is not formalized."
+
+  - title: "Brouwer, Hämäläinen, Östergård and Sloane, IEEE Trans. Inf. Theory 44 (1998), 140-161"
+    authors: ["A. E. Brouwer", "Hämäläinen", "Östergård", "N. J. A. Sloane"]
+    id: "IEEE Trans. Inf. Theory 44 (1998), 140-161"
+    type: "article"
+    relationship: "background"
+    note: "Definition of N(m,n,d) used by HasBinTerCode (lean/README.md, Codes). lean/README.md cites the paper by authors and journal without its title, and so does this entry."
+
+  - title: "packing-records data set and its certificates"
+    authors: ["Benjamin Meadows"]
+    id: "README.md"
+    type: "original-proof"
+    relationship: "formalizes"
+    note: "Cell certificates, code certificates, optimality brackets and the case analysis for ten points are first presented in this repository."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+    note: "rev v4.35.0 (lean/lakefile.toml)"
+
+  - id: "https://github.com/leanprover/lean4"
+    relationship: "builds-on"
+    note: "leanprover/lean4:v4.35.0 (lean/lean-toolchain)"
+
+status:
+  scope: "Bounds, cell certificates for the cells of lean/cells_scope.txt, seven brackets, seven code certificates and points in a cube for N = 2, 3, 4, 5, 6, 8, 9, 10. Not covered: harmonic-energy and Thomson tables, constant-weight codes, uniqueness for 10 points, N = 14 points, equality cases of the bounds."
+  sorry_count: 0
+  sorry_note: "Text search of lean/ on ef9e818: no sorry and no native_decide outside Challenge.lean, Challenge/ and ChallengeCube10.lean, whose sorry placeholders are deliberate comparator statements."
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  axioms_note: "As recorded by lean/README.md for the theorems printed by Audit.lean (58), AuditOptimal.lean (14), AuditCodes.lean (10), AuditCube10.lean (1) and the theorems of comparator.json and comparator_cube10.json. No file prints the axioms of the per-cell theorems of All.lean, AllLinks.lean and AllPoints.lean other than the seven cells sampled in comparator.json."
+
+fidelity:
+  divergences: "Per-claim differences are in alignment.claims (differs_from_prose). In summary: the CHS bounds and the Grassmannian table bounds carry the hypothesis 0 < m, which the theorem table of lean/README.md omits; cell theorems state a one-sided bound at the value rounded to 10 or 12 decimals; the tie between a cell and its data file is a sha256 check in the Python generators, not a Lean statement, and gen/gen_cert.py has no such check; the proof for ten points is a computer case analysis, not Schaer's argument; the five-point uniqueness proof treats a = 1/2 separately from Schaer's text."
+
+review:
+  status: "agent-reviewed"
+  notes: "A statement-versus-prose review of ef9e818 on 2026-12-02 by language-model reviewers, without a Lean build; its upheld findings are recorded below under known_discrepancies. This catalogue was then written against the same commit by text search of the sources."
+
+automation:
+  methods:
+    - method: "agent"
+      prompting_notes: "lean/README.md: the Lean files and the generators were written with AI coding assistants; the Lean kernel checks every proof."
+
+known_discrepancies:
+  # Places where the prose on origin/main says something the source or the tree does not bear out. Recorded here, not fixed.
+  - location: "README.md, Lean proofs"
+    says: "the best value of three Grassmannian cells pinned to a short interval (10-5-56 and 12-3-79 ... 6-3-17)"
+    tree: "Seven bracket theorems: six in Packing/Cert/OptimalCells.lean (10-4-60, 10-5-56, 10-5-88, 11-4-69, 12-3-79, 13-5-92) and bracket_6_3_17 in Packing/Cert/Optimal_6_3_17.lean. lean/README.md says seven."
+  - location: "README.md, Lean proofs"
+    says: "Run at this version, the cell generators would write the replaced cells from the new files ... and those cells have not been checked in Lean."
+    tree: "Five of the replaced cells (10-4-60, 10-5-88, 11-4-69, 12-3-79, 13-5-92) had their cell modules built from the version 1.7 files for the brackets (lean/README.md, Run record, Brackets for four more cells; gate/summaries/brackets_1.7.json)."
+  - location: "README.md, Lean proofs; lean/README.md, Limits of what is proved"
+    says: "a configuration with that value exists"
+    tree: "The cell theorems state HasPacking m n N (k / 10^10) and the point analogues at t / 10^12: a configuration whose value is at least (or for codes at most) the value rounded to 10 or 12 decimals."
+  - location: "README.md, Lean proofs"
+    says: "for Grassmannian cells, it is the span of the vectors in the file"
+    tree: "spansPack_of_link proves the spans equal the spans of the vectors in the generated Lean data; that those vectors are the file's rests on the sha256 check in gen/gen_links.py, which lean/README.md states and README.md does not."
+  - location: "lean/README.md, Limits of what is proved"
+    says: "Each generator stops unless the file has the sha256 recorded in cells.csv"
+    tree: "gen/gen_links.py and gen/gen_points.py check the sha256; gen/gen_cert.py has no sha256 check. The bracket cells have no link module, so no file in the tree ties a bracket to a data-file hash."
+  - location: "lean/README.md, Cell certificates, Grassmannian"
+    says: "The generator stops if k differs from the cell's our_value rounded down to 10 decimals"
+    tree: "gen/gen_cert.py line 122 accepts k equal to that value or one less: if k not in (ours, ours - 1)."
+  - location: "lean/README.md, Ten points in a cube"
+    says: "checkK ... which is proved equal to the first"
+    tree: "Packing/Cube10Check.lean proves one direction only: checkK_spec, checkK nodes stk = true implies check nodes stk = true. That direction is the one the proof uses."
+  - location: "lean/README.md, Statements checked with lake comparator"
+    says: "state the 46 theorems of Audit.lean"
+    tree: "Audit.lean has 58 #print axioms lines; comparator.json lists 65 theorems (the 58 plus seven sampled cells)."
+  - location: "lean/README.md, Definitions behind the statements"
+    says: "In the 917 cells ... every Grassmannian bound is at least 0.07"
+    tree: "cells_scope.txt now lists 2,489 cells; the smallest Grassmannian k in cells_manifest.tsv is 660336644 (3-1-100), a bound of 0.0660336644. Every bound is positive."
+  - location: "lean/README.md, Theorems (table)"
+    says: "chs_simplex, chs_orthoplex, chs_simplex_subspace, chs_orthoplex_subspace, le_of_hasPacking_simplex, le_of_hasPacking_orthoplex stated without a hypothesis on m"
+    tree: "Each of these takes hm : 0 < m."
+  - location: "lean/PackingCells.lean"
+    says: "imports Packing.Cert.All and Packing.Cert.OptimalCells (lean/README.md, Build: lake build PackingCells)"
+    tree: "All.lean states packing_10_4_60 at 23999993607 / 10^10 and bracket_10_4_60 uses hasPacking_of_check Cells.ok_10_4_60 at 23999999999 / 10^10; the same split holds for 10-5-88, 11-4-69, 12-3-79 and 13-5-92. Both cannot typecheck against one generated C_10_4_60 module, so lake build PackingCells cannot succeed as one build. Inferred from the text; no build was run. Each file was checked in its own build."
+
+alignment:
+  claims:
+    - id: "rankin-simplex"
+      claim: "Among N >= 2 points on a sphere of squared radius rho in a real inner product space, two are at squared distance at most 2 rho N/(N-1)."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.rankin_simplex"
+          file: "Packing/Rankin.lean"
+        - name: "Packing.rankin_simplex_unit"
+          file: "Packing/Rankin.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "The closest packing of spherical caps in n dimensions"
+      status: "formalized"
+      notes: "Points are an indexed family, so two indices may name the same point; lean/README.md states this under Definitions behind the statements."
+
+    - id: "rankin-orthoplex"
+      claim: "Among more than d + 1 points on a sphere of squared radius rho in dimension d, two are at squared distance at most 2 rho."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.rankin_orthoplex"
+          file: "Packing/Rankin.lean"
+        - name: "Packing.rankin_orthoplex_unit"
+          file: "Packing/Rankin.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "The closest packing of spherical caps in n dimensions"
+      status: "formalized"
+
+    - id: "rankin-orthoplex-strict"
+      claim: "Nonzero vectors with pairwise nonpositive inner products in a subspace of dimension d number at most 2d; among more than 2d points on a sphere of squared radius rho > 0, two are at squared distance less than 2 rho."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.card_le_two_mul_finrank_of_mem"
+          file: "Packing/Obtuse.lean"
+        - name: "Packing.rankin_orthoplex_strict"
+          file: "Packing/Obtuse.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "The closest packing of spherical caps in n dimensions"
+      status: "formalized"
+
+    - id: "chs-simplex"
+      claim: "Among N >= 2 projectors of rank n on R^m (or subspaces of dimension n), two are at squared chordal distance at most n(m-n)/m * N/(N-1)."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.chs_simplex"
+          file: "Packing/Grassmannian.lean"
+        - name: "Packing.chs_simplex_subspace"
+          file: "Packing/Subspace.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "Packing lines, planes, etc.: packings in Grassmannian spaces"
+      status: "formalized"
+      differs_from_prose: "Both theorems take the hypothesis hm : 0 < m, which the theorem table omits."
+      notes: "Proof route: projectors shifted by (n/m) I are embedded in the traceless symmetric matrices and Rankin's simplex bound is applied, the embedding of Conway, Hardin and Sloane."
+
+    - id: "chs-orthoplex"
+      claim: "Among more than m(m+1)/2 projectors of rank n on R^m (or subspaces of dimension n), two are at squared chordal distance at most n(m-n)/m."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.chs_orthoplex"
+          file: "Packing/Grassmannian.lean"
+        - name: "Packing.chs_orthoplex_subspace"
+          file: "Packing/Subspace.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "Packing lines, planes, etc.: packings in Grassmannian spaces"
+      status: "formalized"
+      differs_from_prose: "Both theorems take the hypothesis hm : 0 < m, which the theorem table omits."
+
+    - id: "chs-orthoplex-strict"
+      claim: "Among more than (m-1)(m+2) subspaces of dimension n in R^m, with 0 < n < m, two are at squared chordal distance less than n(m-n)/m."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Limits of what is proved"
+      declarations:
+        - name: "Packing.chs_orthoplex_strict"
+          file: "Packing/Obtuse.lean"
+        - name: "Packing.chs_orthoplex_strict_subspace"
+          file: "Packing/Obtuse.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "Packing lines, planes, etc.: packings in Grassmannian spaces"
+      status: "formalized"
+      notes: "The count (m-1)(m+2) is written 2 * ((m + 1).choose 2 - 1) in the statement, as the docstring says."
+
+    - id: "bound-equality-cases"
+      claim: "The configurations that attain the simplex and orthoplex bounds are not characterized; the condition N <= m(m+1)/2 for equality in the simplex bound is not formalized."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Limits of what is proved"
+      declarations: []
+      status: "not formalized"
+
+    - id: "table-bounds-spherical"
+      claim: "If HasSphericalCode d N t holds, then t >= -1/(N-1) for N >= 2, t >= 0 for N > d + 1, and t > 0 for N > 2d."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.le_of_hasSphericalCode_simplex"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.nonneg_of_hasSphericalCode_orthoplex"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.pos_of_hasSphericalCode_orthoplex_strict"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.HasSphericalCode"
+          file: "Packing/Cert/SoundPoints.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+
+    - id: "table-bounds-grassmannian"
+      claim: "If HasPacking m n N t holds, then t <= n(m-n)/m * N/(N-1) for N >= 2, t <= n(m-n)/m for N > m(m+1)/2, and t < n(m-n)/m for N > (m-1)(m+2) with 0 < n < m."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.le_of_hasPacking_simplex"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.le_of_hasPacking_orthoplex"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.lt_of_hasPacking_orthoplex_strict"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.HasPacking"
+          file: "Packing/Cert/Sound.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+      differs_from_prose: "le_of_hasPacking_simplex and le_of_hasPacking_orthoplex take hm : 0 < m, which the theorem table omits."
+
+    - id: "bracket-machinery"
+      claim: "A bracket puts grassOpt m n N between its two ends; a certified value and the simplex or orthoplex bound make a bracket."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.grassOpt"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.GrassBracket"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.grassOpt_mem_of_bracket"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.grassBracket_simplex"
+          file: "Packing/Optimal.lean"
+        - name: "Packing.grassBracket_orthoplex"
+          file: "Packing/Optimal.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+      notes: "grassBracket_simplex and grassBracket_orthoplex take hm : 0 < m."
+
+    - id: "brackets-orthoplex-cells"
+      claim: "The best value of Grassmannian cells 10-4-60, 10-5-56, 10-5-88, 11-4-69, 12-3-79 and 13-5-92 lies between the certified value k/10^10 and the orthoplex bound n(m-n)/m, an interval of width 10^-10 (6/(11 * 10^10) for 11-4-69, 3/(13 * 10^10) for 13-5-92)."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Coverage of the tables"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.Cert.bracket_10_4_60"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.bracket_10_5_56"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.bracket_10_5_88"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.bracket_11_4_69"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.bracket_12_3_79"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.bracket_13_5_92"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.grassOpt_10_4_60"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.grassOpt_10_5_56"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.grassOpt_10_5_88"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.grassOpt_11_4_69"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.grassOpt_12_3_79"
+          file: "Packing/Cert/OptimalCells.lean"
+        - name: "Packing.Cert.grassOpt_13_5_92"
+          file: "Packing/Cert/OptimalCells.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["AuditOptimal.lean"]
+      status: "partially"
+      differs_from_prose: "README.md says three cells are pinned (10-5-56, 12-3-79, 6-3-17); the tree has seven, six of them here. The lower end rests on cell modules Packing/Cert/Cells/C_*.lean that gen/gen_cert.py writes from the version 1.7 files and git ignores; gen/gen_cert.py checks no sha256 and the bracket cells have no link module, so the tie between a bracket and its data file is not stated in Lean or checked by a hash."
+      notes: "Not in comparator.json. For five of the six cells All.lean states a different k for the same Cells.ok_* constant (see known_discrepancies, lean/PackingCells.lean). Exact attainment of the bound is not proved."
+
+    - id: "bracket-6-3-17"
+      claim: "The best value for 17 three-dimensional subspaces of R^6 is within 2 * 10^-9 of the simplex bound 51/32."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.Cert.bracket_6_3_17"
+          file: "Packing/Cert/Optimal_6_3_17.lean"
+        - name: "Packing.Cert.grassOpt_6_3_17"
+          file: "Packing/Cert/Optimal_6_3_17.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["AuditOptimal.lean"]
+      status: "partially"
+      differs_from_prose: "As for the orthoplex brackets, the lower end rests on the git-ignored generated module C_6_3_17 and no hash ties it to grassmannian/6-3-17.txt in Lean or in gen/gen_cert.py."
+      notes: "Not in comparator.json. All.lean states packing_6_3_17 at the same 15937499980 / 10^10, so this cell does not conflict."
+
+    - id: "grassmannian-checker-soundness"
+      claim: "If check m n N k c evaluates to true, there are N subspaces of dimension n in R^m pairwise at squared chordal distance at least k/10^10; if checkLink m n R c K also evaluates to true, those subspaces are the spans of the vectors in R."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Cell certificates"
+      declarations:
+        - name: "Packing.Cert.hasPacking_of_check"
+          file: "Packing/Cert/Sound.lean"
+        - name: "Packing.Cert.spansPack_of_check"
+          file: "Packing/Cert/Sound.lean"
+        - name: "Packing.Cert.spansPack_of_link"
+          file: "Packing/Cert/SoundLink.lean"
+        - name: "Packing.Cert.SpansPack"
+          file: "Packing/Cert/Sound.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+
+    - id: "point-checker-soundness"
+      claim: "If checkSph, checkCoh, checkBall or checkCube evaluates to true on the data, the data give a spherical code, a complex line packing, a packing of balls in the unit ball, or a packing of balls in the unit cube at the threshold t/10^12."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Cell certificates"
+      declarations:
+        - name: "Packing.Cert.hasSphericalCode_of_check"
+          file: "Packing/Cert/SoundPoints.lean"
+        - name: "Packing.Cert.sphericalData_of_check"
+          file: "Packing/Cert/SoundPoints.lean"
+        - name: "Packing.Cert.hasBallPackingInBall_of_check"
+          file: "Packing/Cert/SoundPoints.lean"
+        - name: "Packing.Cert.hasBallPackingInCube_of_check"
+          file: "Packing/Cert/SoundPoints.lean"
+        - name: "Packing.Cert.hasCoherence_of_check"
+          file: "Packing/Cert/SoundCoh.lean"
+        - name: "Packing.Cert.coherenceData_of_check"
+          file: "Packing/Cert/SoundCoh.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+      notes: "HasBallPackingInBall and HasBallPackingInCube describe a packing by its centres and are not derived from Metric.ball (lean/README.md, Limits of what is proved)."
+
+    - id: "cells-grassmannian"
+      claim: "Certificates for the 1,658 Grassmannian cells of cells_scope.txt: packing_<m>_<n>_<N> : HasPacking m n N (k/10^10) and packing_file_<m>_<n>_<N> : SpansPack for the vectors of the data file; 251 of them match the version 1.7 file."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Coverage of the tables"
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.Cert.packing_3_1_43"
+          file: "Packing/Cert/All.lean"
+        - name: "Packing.Cert.packing_file_3_1_43"
+          file: "Packing/Cert/AllLinks.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["comparator.json (packing_3_1_43 only)"]
+      status: "partially"
+      differs_from_prose: "README.md says a configuration with that value exists; the theorem states HasPacking at k/10^10 with k the value rounded down to 10 decimals, a one-sided bound. README.md says the subspaces are the span of the vectors in the file; Lean proves it for the generated data, and that the data are the file's rests on the sha256 check in gen/gen_links.py."
+      notes: "Declarations list one sample of 1,658 theorems in each file. The cell modules under Packing/Cert/Cells/ are git-ignored and regenerated; cells_results.tsv and links_results.tsv record the module results. Versions 1.6 and 1.7 replaced 1,407 of the 1,658 Grassmannian files, so those certificates hold for an earlier file in the git history."
+
+    - id: "cells-spherical-codes"
+      claim: "Certificates for the 29 spherical-code cells of cells_scope.txt: sph_<d>_<N> : HasSphericalCode d N (t/10^12) and sph_file_<d>_<N>; 28 match the version 1.7 file."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Coverage of the tables"
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.Cert.sph_6_138"
+          file: "Packing/Cert/AllPoints.lean"
+        - name: "Packing.Cert.sph_file_6_138"
+          file: "Packing/Cert/AllPoints.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["comparator.json (sph_6_138 only)"]
+      status: "partially"
+      differs_from_prose: "The theorem states pairwise inner products at most t/10^12 with t the value rounded up to 12 decimals, not the file's exact cosine. That the data are the file's rests on the sha256 check in gen/gen_points.py."
+      notes: "29 of the 5,107 spherical-code cells of version 1.7 are in scope. Cells with N^2 d above 12.5 million are checked in blocks joined by Packing/Cert/CheckBlocks.lean."
+
+    - id: "cells-game-of-sloanes"
+      claim: "Certificates for all 52 Game of Sloanes cells: gos_<d>_<N> : HasCoherence d N (t/10^12) and gos_file_<d>_<N>; all 52 match the version 1.7 file."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Coverage of the tables"
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.Cert.gos_3_24"
+          file: "Packing/Cert/AllPoints.lean"
+        - name: "Packing.Cert.gos_file_3_24"
+          file: "Packing/Cert/AllPoints.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["comparator.json (gos_3_24 only)"]
+      status: "partially"
+      differs_from_prose: "Coherence is bounded by t/10^12 rounded to 12 decimals, not the file's exact value. That the data are the file's rests on the sha256 check in gen/gen_points.py."
+
+    - id: "cells-packomania-hsp"
+      claim: "Certificates for all 511 Packomania hsp4, hsp5 and hsp6 cells: hsp<d>_<N> : HasBallPackingInBall d N (t/10^12) and hsp<d>_file_<N>; all 511 match the version 1.7 file."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Coverage of the tables"
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.Cert.hsp4_30"
+          file: "Packing/Cert/AllPoints.lean"
+        - name: "Packing.Cert.hsp4_file_30"
+          file: "Packing/Cert/AllPoints.lean"
+        - name: "Packing.Cert.hsp5_39"
+          file: "Packing/Cert/AllPoints.lean"
+        - name: "Packing.Cert.hsp6_16"
+          file: "Packing/Cert/AllPoints.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["comparator.json (hsp4_30, hsp5_39, hsp6_16 only)"]
+      status: "partially"
+      differs_from_prose: "The radius is t/10^12 rounded down to 12 decimals, not the file's exact radius. That the data are the file's rests on the sha256 check in gen/gen_points.py."
+
+    - id: "cells-packomania-scu"
+      claim: "Certificates for all 239 Packomania scu cells: scu_<N> : HasBallPackingInCube N (t/10^12) and scu_file_<N>; all 239 match the version 1.7 file."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Coverage of the tables"
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.Cert.scu_135"
+          file: "Packing/Cert/AllPoints.lean"
+        - name: "Packing.Cert.scu_file_135"
+          file: "Packing/Cert/AllPoints.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["comparator.json (scu_135 only)"]
+      status: "partially"
+      differs_from_prose: "The radius is t/10^12 rounded down to 12 decimals. The data file uses the cube [-1/2, 1/2]^3 and the theorem moves it to [0, 1]^3. That the data are the file's rests on the sha256 check in gen/gen_points.py."
+
+    - id: "cells-version-1.6-run"
+      claim: "A run from 2026-11-18 to 2026-11-26 on three machines checked certificates for all 7,575 cells of the seven distance tables of version 1.6; every module passed."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Coverage of the tables"
+      declarations: []
+      status: "unverified"
+      reason: "lean/README.md says the scope, manifests and result tables of this run are kept outside the repository and that All.lean and AllPoints.lean for its scope were not compiled; nothing in the tree can be checked against the claim, and the README's own count excludes it."
+
+    - id: "harmonic-thomson"
+      claim: "The harmonic-energy and Thomson tables have no Lean certificates."
+      stated_in:
+        - file: "README.md"
+          section: "Lean proofs"
+        - file: "lean/README.md"
+          section: "Limits of what is proved"
+      declarations: []
+      status: "not formalized"
+
+    - id: "code-checker-soundness"
+      claim: "If the Boolean code checker accepts a list of words, the words form a code with that minimum distance: HasMixedCode, HasCode q n d M (A_q(n,d) >= M) or HasBinTerCode m n d M (N(m,n,d) >= M)."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Codes"
+      declarations:
+        - name: "Packing.Code.hasMixedCode_of_check"
+          file: "Packing/Code/Sound.lean"
+        - name: "Packing.Code.hasCode_of_check"
+          file: "Packing/Code/Sound.lean"
+        - name: "Packing.Code.hasBinTerCode_of_check"
+          file: "Packing/Code/Sound.lean"
+        - name: "Packing.Code.HasMixedCode"
+          file: "Packing/Code/Sound.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "AuditCodes.lean", "comparator.json"]
+      source: "Brouwer, Hämäläinen, Östergård and Sloane, IEEE Trans. Inf. Theory 44 (1998), 140-161"
+      status: "formalized"
+      notes: "HasBinTerCode puts the m binary coordinates first; lean/README.md argues that permuting coordinates preserves Hamming distance, which is not itself a Lean statement."
+
+    - id: "codes-brouwer"
+      claim: "Kernel-checked lower bounds A_3(15,10) >= 31, A_3(16,11) >= 21, A_4(12,7) >= 320, A_4(12,8) >= 145, A_5(9,5) >= 905, A_5(9,6) >= 166 and N(4,10,7) >= 86."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Codes"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.Code.Cells.code_A3_15_10_31"
+          file: "Packing/Code/Cells/A3_15_10_31.lean"
+        - name: "Packing.Code.Cells.code_A3_16_11_21"
+          file: "Packing/Code/Cells/A3_16_11_21.lean"
+        - name: "Packing.Code.Cells.code_A4_12_7_320"
+          file: "Packing/Code/Cells/A4_12_7_320.lean"
+        - name: "Packing.Code.Cells.code_A4_12_8_145"
+          file: "Packing/Code/Cells/A4_12_8_145.lean"
+        - name: "Packing.Code.Cells.code_A5_9_5_905"
+          file: "Packing/Code/Cells/A5_9_5_905.lean"
+        - name: "Packing.Code.Cells.code_A5_9_6_166"
+          file: "Packing/Code/Cells/A5_9_6_166.lean"
+        - name: "Packing.Code.Cells.code_N_4_10_7_86"
+          file: "Packing/Code/Cells/N_4_10_7_86.lean"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["AuditCodes.lean"]
+      status: "formalized"
+      notes: "Not in comparator.json. The generated files are committed; each header records the sha256 of its words file, and codes_manifest.tsv lists them. The statements are lower bounds only."
+
+    - id: "codes-constant-weight"
+      claim: "The seven binary constant-weight codes of brouwer-cw/ have no Lean certificate; the checker has no weight condition."
+      stated_in:
+        - file: "README.md"
+          section: "Lean proofs"
+        - file: "lean/README.md"
+          section: "Limits of what is proved"
+      declarations: []
+      status: "not formalized"
+
+    - id: "cube-values-2-3-4-8-9"
+      claim: "The largest minimum distance among N points of the unit cube is sqrt(3), sqrt(2), sqrt(2), 1 and sqrt(3)/2 for N = 2, 3, 4, 8 and 9."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.Cube.isMaxMinDist_two"
+          file: "Packing/Cube.lean"
+        - name: "Packing.Cube.isMaxMinDist_three"
+          file: "Packing/Cube.lean"
+        - name: "Packing.Cube.isMaxMinDist_four"
+          file: "Packing/Cube.lean"
+        - name: "Packing.Cube.isMaxMinDist_eight"
+          file: "Packing/Cube.lean"
+        - name: "Packing.Cube.isMaxMinDist_nine"
+          file: "Packing/Cube.lean"
+        - name: "Packing.Cube.IsMaxMinDist"
+          file: "Packing/Cube.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+
+    - id: "cube-radius-of-distance"
+      claim: "If d is the largest minimum distance for N points, the largest radius of N equal balls packed in the unit cube is d/(2(1+d))."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+      declarations:
+        - name: "Packing.Cube.maxRadius_of_maxMinDist"
+          file: "Packing/CubeBalls.lean"
+        - name: "Packing.Cube.IsMaxRadius"
+          file: "Packing/CubeBalls.lean"
+        - name: "Packing.Cube.isMaxRadius_eight"
+          file: "Packing/CubeBalls.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+      notes: "maxRadius_of_maxMinDist takes hd : 0 < d. isMaxRadius_eight (radius 1/4) is in Audit.lean and comparator.json but not in the theorem table of lean/README.md."
+
+    - id: "cube-five"
+      claim: "The largest minimum distance among 5 points of the unit cube is sqrt(5)/2, and the largest radius of 5 equal balls packed in the unit cube is (5 - 2 sqrt(5))/2."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Five points in a cube"
+      declarations:
+        - name: "Packing.Cube5.isMaxMinDist_five"
+          file: "Packing/Cube5.lean"
+        - name: "Packing.Cube5.isMaxRadius_five"
+          file: "Packing/Cube5.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "The densest packing of five spheres in a cube"
+      status: "formalized"
+      notes: "Follows Schaer's proof with strict inequalities. The two polynomial-inequality steps are closed by certificates that gen/gen_n5.py finds by linear programming and checks in exact arithmetic, proved in Lean by linarith from product hints (Packing/Cube5Cert.lean)."
+
+    - id: "cube-five-unique"
+      claim: "Every arrangement of 5 points of the unit cube with pairwise distances at least sqrt(5)/2 is the image of Schaer's arrangement under a symmetry of the cube, and is congruent to it."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Five points in a cube"
+      declarations:
+        - name: "Packing.Cube5.isUniqueMaxMinDist_five"
+          file: "Packing/Cube5Unique.lean"
+        - name: "Packing.Cube5.isUniqueUpToIsometry_five"
+          file: "Packing/Cube5Unique.lean"
+        - name: "Packing.Cube5.five"
+          file: "Packing/Cube5.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "The densest packing of five spheres in a cube"
+      status: "formalized"
+      differs_from_prose: "Proof route differs from Schaer's text: Schaer takes 0 < a <= 1/2 in one step with strict inequality in the first fact, which fails at a = 1/2 for non-strict distances, so the formal proof treats a = 1/2 as a separate case (lean/README.md, Five points in a cube, Uniqueness)."
+      notes: "Schaer's arrangement is the definition five (Packing/Cube5.lean); the prose gives no coordinates."
+
+    - id: "cube-six"
+      claim: "The largest minimum distance among 6 points of the unit cube is 3 sqrt(2)/4, and the largest radius of 6 equal balls packed in the unit cube is (9 - 6 sqrt(2))/2."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Six points in a cube"
+      declarations:
+        - name: "Packing.Cube6.isMaxMinDist_six"
+          file: "Packing/Cube6.lean"
+        - name: "Packing.Cube6.isMaxRadius_six"
+          file: "Packing/Cube6.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      source: "The densest packing of six spheres in a cube"
+      status: "formalized"
+      notes: "Follows Schaer's proof with strict inequalities. Step 3 (prism_three) is closed by a polynomial certificate found by linear programming (gen/n6_prism_search.py) and solved exactly (gen/gen_n6_prism.py); the case analyses are generated files."
+
+    - id: "cube-six-unique"
+      claim: "Every arrangement of 6 points of the unit cube with pairwise distances at least 3 sqrt(2)/4 is the image of Schaer's octahedron under a symmetry of the cube, and is congruent to it."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Six points in a cube"
+      declarations:
+        - name: "Packing.Cube6.isUniqueMaxMinDist_six"
+          file: "Packing/Cube6Unique.lean"
+        - name: "Packing.Cube6.isUniqueUpToIsometry_six"
+          file: "Packing/Cube6Unique.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+      notes: "lean/README.md does not say whether Schaer proves uniqueness for six points; the source link is left out for that reason."
+
+    - id: "cube-unique-2-3-4-8-9"
+      claim: "The optimal arrangements of 2, 3, 4, 8 and 9 points are unique up to the symmetries of the cube: two opposite corners; the corners of a regular inscribed tetrahedron (3 and 4 points); the eight corners; the centre and the eight corners."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "lean/README.md"
+          section: "Limits of what is proved"
+      declarations:
+        - name: "Packing.Cube.isUniqueMaxMinDist_two"
+          file: "Packing/CubeUnique.lean"
+        - name: "Packing.Cube.isUniqueMaxMinDist_three"
+          file: "Packing/CubeUniqueSmall.lean"
+        - name: "Packing.Cube.isUniqueMaxMinDist_four"
+          file: "Packing/CubeUniqueSmall.lean"
+        - name: "Packing.Cube8.isUniqueMaxMinDist_eight"
+          file: "Packing/Cube8Unique.lean"
+        - name: "Packing.Cube9.isUniqueMaxMinDist_nine"
+          file: "Packing/Cube9Unique.lean"
+        - name: "Packing.Cube.IsUniqueMaxMinDist"
+          file: "Packing/CubeUnique.lean"
+      comparator_config: "comparator.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["Audit.lean", "comparator.json"]
+      status: "formalized"
+
+    - id: "cube-ten"
+      claim: "The largest minimum distance among 10 points of the unit cube is 3/4 (Schaer 1994)."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Ten points in a cube"
+        - file: "lean/README.md"
+          section: "Theorems"
+        - file: "README.md"
+          section: "Lean proofs"
+      declarations:
+        - name: "Packing.Cube.isMaxMinDist_ten"
+          file: "Packing/Cube10.lean"
+      comparator_config: "comparator_cube10.json"
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      axioms_recorded_in: ["AuditCube10.lean", "comparator_cube10.json"]
+      source: "The densest packing of ten congruent spheres in a cube"
+      status: "formalized"
+      differs_from_prose: "Different argument from the source: the upper bound is a case analysis over 1,050 key patterns with interval-splitting trees found by a search and checked by the kernel, not Schaer's proof (lean/README.md says the authors have not read it)."
+      notes: "Built by lake build PackingCube10, not by lake build. comparator_cube10.json lists this theorem only; it was run with Lean's kernel only, not with --paranoid, and without the bwrap sandbox."
+
+    - id: "cube-ten-checker"
+      claim: "Packing/Cube10Check.lean holds the checker check, the proof that a state it accepts contains no ten points pairwise further apart than 3/4 (check_sound), and checkK, which is proved equal to check; exists_dist_le_ten_of_data derives the bound from accepted proofs that cover the 1,050 patterns."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Ten points in a cube"
+      declarations:
+        - name: "Packing.Cube10.check_sound"
+          file: "Packing/Cube10Check.lean"
+        - name: "Packing.Cube10.checkK_spec"
+          file: "Packing/Cube10Check.lean"
+        - name: "Packing.Cube.exists_dist_le_ten_of_data"
+          file: "Packing/Cube10Main.lean"
+      axioms_recorded_in: ["AuditCube10.lean (through isMaxMinDist_ten only)"]
+      status: "formalized"
+      differs_from_prose: "lean/README.md says checkK is proved equal to check; Lean proves one direction, checkK nodes stk = true implies check nodes stk = true (checkK_spec), which is the direction the proof needs."
+      notes: "These lemmas are not in comparator_cube10.json; the comparator judges only isMaxMinDist_ten, whose proof uses them."
+
+    - id: "cube-ten-unique"
+      claim: "For N = 10 only the value is proved; uniqueness of the arrangement, which Schaer's paper also proves, is not formalized."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Limits of what is proved"
+      declarations: []
+      status: "not formalized"
+
+    - id: "cube-fourteen"
+      claim: "For points in a cube, N = 14 is solved in the literature and is not formalized here."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Limits of what is proved"
+      declarations: []
+      status: "not formalized"
+
+    - id: "axioms-all-theorems"
+      claim: "Every theorem named in lean/README.md depends only on propext, Classical.choice and Quot.sound; no file of the library uses sorry or native_decide."
+      stated_in:
+        - file: "lean/README.md"
+          section: "Lean formalization"
+      declarations: []
+      status: "partially"
+      reason: "The no-sorry and no-native_decide part holds by text search of lean/ outside the Challenge statement files. The axiom part is printed by the Audit*.lean files and enforced by the comparator for 58 + 14 + 10 + 1 theorems and seven sampled cells; no file prints the axioms of the other per-cell theorems named by pattern in the Theorems section. The generators emit decide +kernel for those."
