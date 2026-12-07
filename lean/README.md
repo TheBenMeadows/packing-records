@@ -67,6 +67,8 @@ To add cells, list them in `cells_scope.txt` and run the generators and the chec
 | | `hasBallPackingInCube_of_check` | If `checkCube N t S c` evaluates to `true`, N balls of radius t/10^12 fit in the unit cube with disjoint interiors. |
 | `Packing/Cert/SoundCoh.lean` | `hasCoherence_of_check` | If `checkCoh d N t c` evaluates to `true`, there are N unit vectors in C^d whose pairwise Hermitian products have absolute value at most t/10^12. |
 
+An independent formalization of the bound in `card_le_two_mul_finrank_of_mem` is `card_le_two_mul_finrank_of_pairwise_inner_nonpos` in `PaperLib/Geometry/Sphere/RankinBound.lean` of [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers/blob/73c76b4ba5589d4214cc55baeacc7d3984d29c86/PaperLib/Geometry/Sphere/RankinBound.lean), which bounds the family by the dimension of the whole space where ours bounds it by the dimension of a subspace `W` that contains it. Neither proof uses the other.
+
 The generated files hold two instances of these theorems per cell.
 
 | Generated file | Cells | Theorems per cell |
