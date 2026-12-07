@@ -93,7 +93,7 @@ fidelity:
 
 review:
   status: "agent-reviewed"
-  notes: "A statement-versus-prose review of ef9e818 on 2026-12-02 by language-model reviewers, without a Lean build; its upheld findings are recorded below under known_discrepancies. This catalogue was then written against the same commit by text search of the sources."
+  notes: "A statement-versus-prose review of ef9e818 on 2026-12-02 by language-model reviewers, without a Lean build; its upheld findings that the README corrections of this branch do not resolve are recorded below under known_discrepancies. This catalogue was then written against the same commit by text search of the sources; the All.lean entry was confirmed by a build on 2026-12-07."
 
 automation:
   methods:
@@ -101,10 +101,7 @@ automation:
       prompting_notes: "lean/README.md: the Lean files and the generators were written with AI coding assistants; the Lean kernel checks every proof."
 
 known_discrepancies:
-  # Places where the prose on origin/main says something the source or the tree does not bear out. Recorded here, not fixed.
-  - location: "README.md, Lean proofs"
-    says: "the best value of three Grassmannian cells pinned to a short interval (10-5-56 and 12-3-79 ... 6-3-17)"
-    tree: "Seven bracket theorems: six in Packing/Cert/OptimalCells.lean (10-4-60, 10-5-56, 10-5-88, 11-4-69, 12-3-79, 13-5-92) and bracket_6_3_17 in Packing/Cert/Optimal_6_3_17.lean. lean/README.md says seven."
+  # Places where the prose or a generated file says something the source or the tree does not bear out. Recorded here, not fixed.
   - location: "README.md, Lean proofs"
     says: "Run at this version, the cell generators would write the replaced cells from the new files ... and those cells have not been checked in Lean."
     tree: "Five of the replaced cells (10-4-60, 10-5-88, 11-4-69, 12-3-79, 13-5-92) had their cell modules built from the version 1.7 files for the brackets (lean/README.md, Run record, Brackets for four more cells; gate/summaries/brackets_1.7.json)."
@@ -114,27 +111,18 @@ known_discrepancies:
   - location: "README.md, Lean proofs"
     says: "for Grassmannian cells, it is the span of the vectors in the file"
     tree: "spansPack_of_link proves the spans equal the spans of the vectors in the generated Lean data; that those vectors are the file's rests on the sha256 check in gen/gen_links.py, which lean/README.md states and README.md does not."
-  - location: "lean/README.md, Limits of what is proved"
-    says: "Each generator stops unless the file has the sha256 recorded in cells.csv"
-    tree: "gen/gen_links.py and gen/gen_points.py check the sha256; gen/gen_cert.py has no sha256 check. The bracket cells have no link module, so no file in the tree ties a bracket to a data-file hash."
   - location: "lean/README.md, Cell certificates, Grassmannian"
     says: "The generator stops if k differs from the cell's our_value rounded down to 10 decimals"
     tree: "gen/gen_cert.py line 122 accepts k equal to that value or one less: if k not in (ours, ours - 1)."
   - location: "lean/README.md, Ten points in a cube"
     says: "checkK ... which is proved equal to the first"
     tree: "Packing/Cube10Check.lean proves one direction only: checkK_spec, checkK nodes stk = true implies check nodes stk = true. That direction is the one the proof uses."
-  - location: "lean/README.md, Statements checked with lake comparator"
-    says: "state the 46 theorems of Audit.lean"
-    tree: "Audit.lean has 58 #print axioms lines; comparator.json lists 65 theorems (the 58 plus seven sampled cells)."
-  - location: "lean/README.md, Definitions behind the statements"
-    says: "In the 917 cells ... every Grassmannian bound is at least 0.07"
-    tree: "cells_scope.txt now lists 2,489 cells; the smallest Grassmannian k in cells_manifest.tsv is 660336644 (3-1-100), a bound of 0.0660336644. Every bound is positive."
   - location: "lean/README.md, Theorems (table)"
     says: "chs_simplex, chs_orthoplex, chs_simplex_subspace, chs_orthoplex_subspace, le_of_hasPacking_simplex, le_of_hasPacking_orthoplex stated without a hypothesis on m"
     tree: "Each of these takes hm : 0 < m."
-  - location: "lean/PackingCells.lean"
-    says: "imports Packing.Cert.All and Packing.Cert.OptimalCells (lean/README.md, Build: lake build PackingCells)"
-    tree: "All.lean states packing_10_4_60 at 23999993607 / 10^10 and bracket_10_4_60 uses hasPacking_of_check Cells.ok_10_4_60 at 23999999999 / 10^10; the same split holds for 10-5-88, 11-4-69, 12-3-79 and 13-5-92. Both cannot typecheck against one generated C_10_4_60 module, so lake build PackingCells cannot succeed as one build. Inferred from the text; no build was run. Each file was checked in its own build."
+  - location: "lean/Packing/Cert/All.lean"
+    says: "packing_10_4_60, packing_10_5_88, packing_11_4_69, packing_12_3_79 and packing_13_5_92 at the version 1.5 values (23999993607, 24999995851, 25454545322 / 10^10 and so on)"
+    tree: "gen/gen_cert.py now writes these five cell modules from the version 1.7 files at 23999999999, 24999999999, 25454545454, 22499999999 and 30769230769 / 10^10, the values Packing/Cert/OptimalCells.lean uses. Built on 2026-12-07 at ef9e818 with those modules: lake build Packing.Cert.OptimalCells succeeds, and the five All.lean theorems fail with a type mismatch each. All.lean holds for the earlier files only, and PackingCells does not import the bracket files."
 
 alignment:
   claims:
@@ -355,8 +343,8 @@ alignment:
       axioms: ["propext", "Classical.choice", "Quot.sound"]
       axioms_recorded_in: ["AuditOptimal.lean"]
       status: "partially"
-      differs_from_prose: "README.md says three cells are pinned (10-5-56, 12-3-79, 6-3-17); the tree has seven, six of them here. The lower end rests on cell modules Packing/Cert/Cells/C_*.lean that gen/gen_cert.py writes from the version 1.7 files and git ignores; gen/gen_cert.py checks no sha256 and the bracket cells have no link module, so the tie between a bracket and its data file is not stated in Lean or checked by a hash."
-      notes: "Not in comparator.json. For five of the six cells All.lean states a different k for the same Cells.ok_* constant (see known_discrepancies, lean/PackingCells.lean). Exact attainment of the bound is not proved."
+      differs_from_prose: "The lower end rests on cell modules Packing/Cert/Cells/C_*.lean that gen/gen_cert.py writes from the version 1.7 files and git ignores; gen/gen_cert.py checks no sha256 and the bracket cells have no link module, so the tie between a bracket and its data file is not stated in Lean or checked by a hash."
+      notes: "Not in comparator.json. For five of the six cells All.lean states a different k for the same Cells.ok_* constant (see known_discrepancies, lean/Packing/Cert/All.lean). Exact attainment of the bound is not proved."
 
     - id: "bracket-6-3-17"
       claim: "The best value for 17 three-dimensional subspaces of R^6 is within 2 * 10^-9 of the simplex bound 51/32."
