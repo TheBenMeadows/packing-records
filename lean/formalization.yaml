@@ -93,7 +93,7 @@ fidelity:
 
 review:
   status: "agent-reviewed"
-  notes: "A statement-versus-prose review of ef9e818 on 2026-12-02 by language-model reviewers, without a Lean build; its upheld findings that the README corrections of this branch do not resolve are recorded below under known_discrepancies. This catalogue was then written against the same commit by text search of the sources; the All.lean entry was confirmed by a build on 2026-12-07."
+  notes: "A statement-versus-prose review of ef9e818 on 2026-12-02 by language-model reviewers, without a Lean build; its upheld findings that the README corrections of this branch do not resolve are recorded below under known_discrepancies. This catalogue was then written against the same commit by text search of the sources. One further entry, on All.lean stating earlier values for five bracket cells, was confirmed by a build on 2026-12-07 and removed on 2026-12-08, when All.lean was generated from the version 1.7 files."
 
 automation:
   methods:
@@ -120,9 +120,6 @@ known_discrepancies:
   - location: "lean/README.md, Theorems (table)"
     says: "chs_simplex, chs_orthoplex, chs_simplex_subspace, chs_orthoplex_subspace, le_of_hasPacking_simplex, le_of_hasPacking_orthoplex stated without a hypothesis on m"
     tree: "Each of these takes hm : 0 < m."
-  - location: "lean/Packing/Cert/All.lean"
-    says: "packing_10_4_60, packing_10_5_88, packing_11_4_69, packing_12_3_79 and packing_13_5_92 at the version 1.5 values (23999993607, 24999995851, 25454545322 / 10^10 and so on)"
-    tree: "gen/gen_cert.py now writes these five cell modules from the version 1.7 files at 23999999999, 24999999999, 25454545454, 22499999999 and 30769230769 / 10^10, the values Packing/Cert/OptimalCells.lean uses. Built on 2026-12-07 at ef9e818 with those modules: lake build Packing.Cert.OptimalCells succeeds, and the five All.lean theorems fail with a type mismatch each. All.lean holds for the earlier files only, and PackingCells does not import the bracket files."
 
 alignment:
   claims:
@@ -344,7 +341,7 @@ alignment:
       axioms_recorded_in: ["AuditOptimal.lean"]
       status: "partially"
       differs_from_prose: "The lower end rests on cell modules Packing/Cert/Cells/C_*.lean that gen/gen_cert.py writes from the version 1.7 files and git ignores; gen/gen_cert.py checks no sha256 and the bracket cells have no link module, so the tie between a bracket and its data file is not stated in Lean or checked by a hash."
-      notes: "Not in comparator.json. For five of the six cells All.lean states a different k for the same Cells.ok_* constant (see known_discrepancies, lean/Packing/Cert/All.lean). Exact attainment of the bound is not proved."
+      notes: "Not in comparator.json. All.lean states the same k for these cells since 2026-12-08. Exact attainment of the bound is not proved."
 
     - id: "bracket-6-3-17"
       claim: "The best value for 17 three-dimensional subspaces of R^6 is within 2 * 10^-9 of the simplex bound 51/32."
@@ -362,7 +359,7 @@ alignment:
       axioms_recorded_in: ["AuditOptimal.lean"]
       status: "partially"
       differs_from_prose: "As for the orthoplex brackets, the lower end rests on the git-ignored generated module C_6_3_17 and no hash ties it to grassmannian/6-3-17.txt in Lean or in gen/gen_cert.py."
-      notes: "Not in comparator.json. All.lean states packing_6_3_17 at the same 15937499980 / 10^10, so this cell does not conflict."
+      notes: "Not in comparator.json. All.lean states packing_6_3_17 at the same 15937499980 / 10^10."
 
     - id: "grassmannian-checker-soundness"
       claim: "If check m n N k c evaluates to true, there are N subspaces of dimension n in R^m pairwise at squared chordal distance at least k/10^10; if checkLink m n R c K also evaluates to true, those subspaces are the spans of the vectors in R."
@@ -412,7 +409,7 @@ alignment:
       notes: "HasBallPackingInBall and HasBallPackingInCube describe a packing by its centres and are not derived from Metric.ball (lean/README.md, Limits of what is proved)."
 
     - id: "cells-grassmannian"
-      claim: "Certificates for the 1,658 Grassmannian cells of cells_scope.txt: packing_<m>_<n>_<N> : HasPacking m n N (k/10^10) and packing_file_<m>_<n>_<N> : SpansPack for the vectors of the data file; 251 of them match the version 1.7 file."
+      claim: "Certificates for the 1,666 Grassmannian cells of cells_scope.txt: packing_<m>_<n>_<N> : HasPacking m n N (k/10^10) and packing_file_<m>_<n>_<N> : SpansPack for the vectors of the data file; all of them match the version 1.7 file."
       stated_in:
         - file: "lean/README.md"
           section: "Coverage of the tables"
@@ -429,7 +426,7 @@ alignment:
       axioms_recorded_in: ["comparator.json (packing_3_1_43 only)"]
       status: "partially"
       differs_from_prose: "README.md says a configuration with that value exists; the theorem states HasPacking at k/10^10 with k the value rounded down to 10 decimals, a one-sided bound. README.md says the subspaces are the span of the vectors in the file; Lean proves it for the generated data, and that the data are the file's rests on the sha256 check in gen/gen_links.py."
-      notes: "Declarations list one sample of 1,658 theorems in each file. The cell modules under Packing/Cert/Cells/ are git-ignored and regenerated; cells_results.tsv and links_results.tsv record the module results. Versions 1.6 and 1.7 replaced 1,407 of the 1,658 Grassmannian files, so those certificates hold for an earlier file in the git history."
+      notes: "Declarations list one sample of 1,666 theorems in each file. The cell modules under Packing/Cert/Cells/ are git-ignored and regenerated; cells_results.tsv and links_results.tsv record the module results. The lists and manifests were generated from the version 1.7 files and the 788 cells whose file version 1.7 replaced were checked on 2026-12-08."
 
     - id: "cells-spherical-codes"
       claim: "Certificates for the 29 spherical-code cells of cells_scope.txt: sph_<d>_<N> : HasSphericalCode d N (t/10^12) and sph_file_<d>_<N>; 28 match the version 1.7 file."
