@@ -4,26 +4,27 @@ Proofs checked by Lean 4 with Mathlib (both at v4.35.0) for four things in this 
 
 ## Coverage of the tables
 
-A certificate is tied to its data file through the sha256 in `cells.csv`. When a version of the data replaces a file, the certificate of the earlier file stays in the git history and holds for that file only. `gate/count_certified.py` counts the cells whose certificate matches the file of this tree: the cell is listed in `cells_scope.txt`, its manifest row records the sha256 that `cells.csv` gives for its file (`links_manifest.tsv` for a Grassmannian cell, `points_manifest.tsv` for the others), and the result files hold an `ok` line for each of its modules. Its output for version 1.7, run on 2026-11-28:
+A certificate is tied to its data file through the sha256 in `cells.csv`. When a version of the data replaces a file, the certificate of the earlier file stays in the git history and holds for that file only. `gate/count_certified.py` counts the cells whose certificate matches the file of this tree: the cell is listed in `cells_scope.txt`, its manifest row records the sha256 that `cells.csv` gives for its file (`links_manifest.tsv` for a Grassmannian cell, `points_manifest.tsv` for the others), and the result files hold an `ok` line for each of its modules. Its output for version 1.7, run on 2026-12-08:
 
 | Table | Cells in version 1.7 | In `cells_scope.txt` | Certificate matches the version 1.7 file |
 |---|---|---|---|
-| Grassmannian | 1,666 | 1,658 | 251 |
+| Grassmannian | 1,666 | 1,666 | 1,666 |
 | Spherical codes | 5,107 | 29 | 28 |
 | Game of Sloanes | 52 | 52 | 52 |
 | Packomania hsp4, hsp5, hsp6 | 511 | 511 | 511 |
 | Packomania scu | 239 | 239 | 239 |
-| All seven tables | 7,575 | 2,489 | 1,081 |
+| All seven tables | 7,575 | 2,497 | 2,496 |
 
-The 2,489 cells of `cells_scope.txt` date from these runs and replacements:
+The 2,497 cells of `cells_scope.txt` date from these runs and replacements:
 
 - 2026-11-12 to 2026-11-14: certificates for all 2,817 cells of the seven distance tables of version 1.4.
-- 2026-11-15: version 1.5 replaced 1,837 of those files, removed 63 cells and added 4,075. The certificates of the 917 cells whose file was the same in both versions carried over, and the 1,572 other Grassmannian cells of version 1.5 were generated and checked again. That gave the 2,489 cells of `cells_scope.txt`, each matching its version 1.5 file. The other 4,340 cells of version 1.5, all spherical codes, had no certificate in this tree.
-- Versions 1.6 (2026-11-19) and 1.7 (2026-11-28) replaced the files of 1,408 of the 2,489 cells: 1,407 Grassmannian cells and the spherical code 7-479. The generators, the three lists, the manifests and the result files in this tree are still those of the 2,489 cells and the earlier files, so 1,081 cells have a certificate in this tree that holds for the version 1.7 file.
+- 2026-11-15: version 1.5 replaced 1,837 of those files, removed 63 cells and added 4,075. The certificates of the 917 cells whose file was the same in both versions carried over, and the 1,572 other Grassmannian cells of version 1.5 were generated and checked again. That gave 2,489 cells in `cells_scope.txt`, each matching its version 1.5 file. The other 4,340 cells of version 1.5, all spherical codes, had no certificate in this tree.
+- Versions 1.6 (2026-11-19) and 1.7 (2026-11-28) replaced the files of 1,408 of the 2,489 cells: 1,407 Grassmannian cells and the spherical code 7-479. Until 2026-12-08 the generators, the three lists, the manifests and the result files in this tree were those of the 2,489 cells and the earlier files, so 1,081 cells had a certificate that held for the version 1.7 file.
+- 2026-12-08: the Grassmannian certificates were moved to version 1.7. The 8 Grassmannian cells that version 1.6 added joined `cells_scope.txt`, `All.lean`, `AllLinks.lean`, `cells_manifest.tsv` and `links_manifest.tsv` were generated from the version 1.7 files for all 1,666 cells, and both modules of the 788 cells whose file version 1.7 replaced were checked (see "Run record"). The 831 point cells of `cells_scope.txt`, their list and their manifest are unchanged; the spherical code 7-479 among them still has the certificate of its earlier file.
 
-A run from 2026-11-18 to 2026-11-26 on three machines checked certificates for all 7,575 cells of the seven distance tables of version 1.6. It checked the cell and link modules of the 1,394 Grassmannian cells whose file version 1.6 added or replaced, the 2,705 point cells with no earlier passing check of the same certificate file, and, in a run over the version 1.5 point files, 2,374 point cells whose certificate files version 1.6 left unchanged; the other 1,102 cells (272 Grassmannian, 830 point cells) kept the results of the runs in this tree. Every module passed. Its `cells_scope.txt`, manifests and result tables are kept outside this repository, and `All.lean` and `AllPoints.lean` for its scope were not compiled, so the table above counts none of its cells. Against the files of version 1.7, its certificates match for 878 of the 1,666 Grassmannian cells and all 5,909 point cells. Adding them to this tree takes the scope, the three manifests and the result tables of that run, a new check of both modules of the 788 Grassmannian cells whose file version 1.7 replaced, and a compile of `All.lean`, `AllLinks.lean` and `AllPoints.lean` for the full scope. That has not been done.
+A run from 2026-11-18 to 2026-11-26 on three machines checked certificates for all 7,575 cells of the seven distance tables of version 1.6. It checked the cell and link modules of the 1,394 Grassmannian cells whose file version 1.6 added or replaced, the 2,705 point cells with no earlier passing check of the same certificate file, and, in a run over the version 1.5 point files, 2,374 point cells whose certificate files version 1.6 left unchanged; the other 1,102 cells (272 Grassmannian, 830 point cells) kept the results of the runs in this tree. Every module passed. Against the files of version 1.7, its certificates match for 878 of the 1,666 Grassmannian cells and all 5,909 point cells. The Grassmannian part is in this tree since 2026-12-08: the result rows of that run for 627 of the 878 cells are in `cells_results.tsv` and `links_results.tsv` (the other 251 keep the rows of the earlier runs). The point part is not: its scope, `points_manifest.tsv` and result table are kept outside this repository and `AllPoints.lean` for its scope was not compiled, so the table above counts none of the 5,078 spherical codes it added.
 
-The cells with an optimality bracket (see the second table under "Theorems") are generated from the version 1.7 files when `Packing.Cert.OptimalCells` and `Packing.Cert.Optimal_6_3_17` are built; for those cells the cell module is checked against the current file, without a link module. Of the seven, 6-3-17 and 10-5-56 are among the 1,081 above. The files of the other five were replaced in version 1.7.
+The cells with an optimality bracket (see the second table under "Theorems") are generated from the version 1.7 files when `Packing.Cert.OptimalCells` and `Packing.Cert.Optimal_6_3_17` are built; for those cells the cell module is checked against the current file, without a link module. Since 2026-12-08 `All.lean` states the same lower ends for all seven.
 
 Each code certificate matches its words file in `brouwer-codes/` (sha256 in `codes_manifest.tsv`, also checked by `gate/count_certified.py`).
 
@@ -73,8 +74,8 @@ The generated files hold two instances of these theorems per cell.
 
 | Generated file | Cells | Theorems per cell |
 |---|---|---|
-| `Packing/Cert/All.lean` | 1,658 Grassmannian | `packing_<m>_<n>_<N> : HasPacking m n N (k / 10^10)` |
-| `Packing/Cert/AllLinks.lean` | 1,658 Grassmannian | `packing_file_<m>_<n>_<N> : SpansPack m n N (k / 10^10) <vectors of the file>` |
+| `Packing/Cert/All.lean` | 1,666 Grassmannian | `packing_<m>_<n>_<N> : HasPacking m n N (k / 10^10)` |
+| `Packing/Cert/AllLinks.lean` | 1,666 Grassmannian | `packing_file_<m>_<n>_<N> : SpansPack m n N (k / 10^10) <vectors of the file>` |
 | `Packing/Cert/AllPoints.lean` | 29 spherical codes | `sph_<d>_<N> : HasSphericalCode d N (t / 10^12)` and `sph_file_<d>_<N>` |
 | | 52 Game of Sloanes | `gos_<d>_<N> : HasCoherence d N (t / 10^12)` and `gos_file_<d>_<N>` |
 | | 511 Packomania hsp4, hsp5, hsp6 | `hsp4_<N> : HasBallPackingInBall 4 N (t / 10^12)` and `hsp4_file_<N>`; the same for hsp5 and hsp6 |
@@ -193,7 +194,7 @@ The first command takes a part number and a number of parts, so that several pro
 
 Steps 2 and 4 check everything the proofs need, so an error in a generator cannot produce a false theorem. It can make a check fail.
 
-The bound of a cell is k/10^10, where k is the largest integer the checker accepts. The generator stops if k differs from the cell's `our_value` rounded down to 10 decimals, or if k does not exceed the table value. For all 1,658 cells k equals `our_value` rounded down to 10 decimals. `cells_manifest.tsv` lists k and the table value for each cell.
+The bound of a cell is k/10^10, where k is the largest integer the checker accepts. The generator stops if k differs from the cell's `our_value` rounded down to 10 decimals, or if k does not exceed the table value. For all 1,666 cells k equals `our_value` rounded down to 10 decimals. `cells_manifest.tsv` lists k and the table value for each cell.
 
 The `+ 1` in step 2 makes the bound strict. A pair of lines at squared chordal distance exactly 1/2 is accepted at k = 4999999999 and rejected at k = 5000000000.
 
@@ -346,7 +347,9 @@ The files that the cells import, the three lists and the three manifests are the
 
 **Brackets for four more cells** (2026-11-28, the 16-core machine of the version 1.7 record, two cores and one Lean process at a time, summary in `gate/summaries/brackets_1.7.json`). On the version 1.7 tree with this `OptimalCells.lean`, `gen/gen_cert.py` wrote the seven bracket cells from the files of this version; `C_12_3_79` has the sha256 of the earlier record. `Packing.Cert.Cells.C_10_4_60`, `C_10_5_88`, `C_11_4_69` and `C_13_5_92` built in 14, 41, 19 and 59 s with at most 2.1, 5.8, 2.8 and 8.0 GB, then `Packing.Cert.OptimalCells` and `Packing.Cert.Optimal_6_3_17` built, and `AuditOptimal.lean` printed 14 lines, each on the three standard axioms. Two planted failures per new cell were rejected: `grassOpt` with the lower end (k+1)/10^10, one unit above the certified value, did not compile, and the cell file with k+1 in place of k was rejected by the kernel (`decide` proved the proposition false); the same file with k unchanged passed. The library under `Packing.lean` is unchanged, and `lake comparator` was run again on the 65 theorems of `comparator.json`: Lean's kernel accepted (217 s), `--paranoid` accepted with the same six kernels as in the version 1.7 record (638 s), and the two controls of that record were rejected with the same messages. `gen/gen_challenge.py --check` reported that `Challenge/` matches a fresh run, and `Audit.lean` printed 58 lines on the three standard axioms.
 
-**Certificate count** (2026-11-28). `python3 -I gate/count_certified.py` on the version 1.7 tree gave the table under "Coverage of the tables": 1,081 of the 2,489 cells of `cells_scope.txt` have a certificate whose manifest sha256 matches the version 1.7 file and an `ok` line for each module, all seven code certificates match their words files, and the seven brackets have widths 2 * 10^-9 (6-3-17), 10^-10 (10-4-60, 10-5-56, 10-5-88, 12-3-79), 6/(11 * 10^10) (11-4-69) and 3/(13 * 10^10) (13-5-92).
+**Certificate count at version 1.7, before the Grassmannian cells were checked again** (2026-11-28). `python3 -I gate/count_certified.py` on the version 1.7 tree gave the table under "Coverage of the tables": 1,081 of the 2,489 cells of `cells_scope.txt` have a certificate whose manifest sha256 matches the version 1.7 file and an `ok` line for each module, all seven code certificates match their words files, and the seven brackets have widths 2 * 10^-9 (6-3-17), 10^-10 (10-4-60, 10-5-56, 10-5-88, 12-3-79), 6/(11 * 10^10) (11-4-69) and 3/(13 * 10^10) (13-5-92).
+
+**Grassmannian cells of version 1.7** (2026-12-08, first machine, three Lean processes). `gen/gen_cert.py` and `gen/gen_links.py` were run for all 1,666 Grassmannian cells of version 1.7. For 878 cells both generated files came out byte for byte as they were last checked, so their results stand. Both modules of the other 788 cells were checked: 788 of 788 cell modules and 788 of 788 link modules pass, in 38 minutes of wall time. `All.lean` and `AllLinks.lean`, each with 1,666 theorems, then compiled with no output. `python3 -I gate/count_certified.py` gave the table under "Coverage of the tables": 2,496 of the 2,497 cells of `cells_scope.txt` have a certificate whose manifest sha256 matches the version 1.7 file and an `ok` line for each module. `AllPoints.lean`, the comparator and `leanchecker` were not run again; the cell sampled in `Challenge/Cert/Cells.lean` (3-1-43) keeps its file and its value.
 
 ## Notes on kernel speed
 
