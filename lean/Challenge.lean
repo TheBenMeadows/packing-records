@@ -35,8 +35,11 @@ import Challenge.Cert.SoundLink
 import Challenge.Optimal
 import Challenge.Code.Check
 import Challenge.Code.Sound
+import Challenge.Code.CheckCW
+import Challenge.Code.SoundCW
 import Challenge.Cert.Test
 import Challenge.Cert.TestPoints
 import Challenge.Cert.TestLink
 import Challenge.Cert.TestBlocks
+import Challenge.Code.TestCW
 import Challenge.Cert.Cells

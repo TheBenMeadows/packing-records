@@ -60,6 +60,7 @@
     "Packing.Code.hasMixedCode_of_check",
     "Packing.Code.hasCode_of_check",
     "Packing.Code.hasBinTerCode_of_check",
+    "Packing.Code.hasCWCode_of_check",
     "Packing.Cert.packing_3_1_43",
     "Packing.Cert.gos_3_24",
     "Packing.Cert.sph_6_138",

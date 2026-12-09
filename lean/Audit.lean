@@ -63,3 +63,4 @@ import Packing
 #print axioms Packing.Code.hasMixedCode_of_check
 #print axioms Packing.Code.hasCode_of_check
 #print axioms Packing.Code.hasBinTerCode_of_check
+#print axioms Packing.Code.hasCWCode_of_check
