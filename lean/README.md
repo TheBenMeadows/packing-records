@@ -63,7 +63,7 @@ To add cells, list them in `cells_scope.txt` and run the generators and the chec
 | | `isUniqueUpToIsometry_six` | Every such arrangement is congruent to Schaer's. |
 | `Packing/CubeBalls.lean` | `maxRadius_of_maxMinDist` | If d is that largest minimum distance for N points, the largest radius of N equal balls packed in the unit cube is d/(2(1+d)). |
 | `Packing/Cert/Sound.lean` | `hasPacking_of_check` | If `check m n N k c` evaluates to `true`, there are N subspaces of dimension n in R^m that are pairwise at squared chordal distance at least k/10^10. |
-| `Packing/Cert/SoundLink.lean` | `spansPack_of_link` | If `checkLink m n R c K` also evaluates to `true`, those subspaces are the spans of the vectors in R, the vectors of the data file. |
+| `Packing/Cert/SoundLink.lean` | `spansPack_of_link` | If `checkLink m n R c K` also evaluates to `true`, the spans of the vectors in R, the vectors of the data file, are such N subspaces: of dimension n and pairwise at squared chordal distance at least k/10^10. |
 | `Packing/Cert/SoundPoints.lean` | `hasSphericalCode_of_check` | If `checkSph d N t c` evaluates to `true`, there are N unit vectors in R^d with pairwise inner products at most t/10^12. |
 | | `hasBallPackingInBall_of_check` | If `checkBall d N t S c` evaluates to `true`, N balls of radius t/10^12 fit in the unit ball of R^d with disjoint interiors. |
 | | `hasBallPackingInCube_of_check` | If `checkCube N t S c` evaluates to `true`, N balls of radius t/10^12 fit in the unit cube with disjoint interiors. |
