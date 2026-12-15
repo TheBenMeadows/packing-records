@@ -429,7 +429,7 @@ alignment:
       notes: "Declarations list one sample of 1,666 theorems in each file. The cell modules under Packing/Cert/Cells/ are git-ignored and regenerated; cells_results.tsv and links_results.tsv record the module results. The lists and manifests were generated from the version 1.7 files and the 788 cells whose file version 1.7 replaced were checked on 2026-12-08."
 
     - id: "cells-spherical-codes"
-      claim: "Certificates for the 29 spherical-code cells of cells_scope.txt: sph_<d>_<N> : HasSphericalCode d N (t/10^12) and sph_file_<d>_<N>; 28 match the version 1.7 file."
+      claim: "Certificates for all 5,107 spherical-code cells: sph_<d>_<N> : HasSphericalCode d N (t/10^12) and sph_file_<d>_<N>; all match the version 1.7 file."
       stated_in:
         - file: "lean/README.md"
           section: "Coverage of the tables"
@@ -444,7 +444,7 @@ alignment:
       axioms_recorded_in: ["comparator.json (sph_6_138 only)"]
       status: "partially"
       differs_from_prose: "The theorem states pairwise inner products at most t/10^12 with t the value rounded up to 12 decimals, not the file's exact cosine. That the data are the file's rests on the sha256 check in gen/gen_points.py."
-      notes: "29 of the 5,107 spherical-code cells of version 1.7 are in scope. Cells with N^2 d above 12.5 million are checked in blocks joined by Packing/Cert/CheckBlocks.lean."
+      notes: "All 5,107 spherical-code cells of version 1.7 are in scope since 2026-12-14. Cells with N^2 d above 12.5 million are checked in blocks joined by Packing/Cert/CheckBlocks.lean."
 
     - id: "cells-game-of-sloanes"
       claim: "Certificates for all 52 Game of Sloanes cells: gos_<d>_<N> : HasCoherence d N (t/10^12) and gos_file_<d>_<N>; all 52 match the version 1.7 file."
@@ -508,7 +508,7 @@ alignment:
           section: "Coverage of the tables"
       declarations: []
       status: "unverified"
-      reason: "lean/README.md says the scope, manifests and result tables of this run are kept outside the repository and that All.lean and AllPoints.lean for its scope were not compiled; nothing in the tree can be checked against the claim, and the README's own count excludes it."
+      reason: "The tree holds this run's manifests and lists and its result rows for 627 Grassmannian and 3,458 point cells (2,374 of them from its run over the version 1.5 files); the rows of its other modules were replaced by later checks of the same or newer sources, so the tree does not record every module of the run."
 
     - id: "harmonic-thomson"
       claim: "The harmonic-energy and Thomson tables have no Lean certificates."
