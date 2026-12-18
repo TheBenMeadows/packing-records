@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-17/18",
+ "machine": "Xeon E5-1650 v2, 12 threads, 62 GB, shared with other jobs",
+ "lean": "4.35.0",
+ "nanoda_lib": {
+  "commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "rustc": "1.100.1",
+  "image": "rust@sha256:996ea1f6b13cbc7c6af06cca5e109a178aadc9717bfcd58ca64240f9bbc15e7c",
+  "sha256": "27e2c37188d72e2cd21aa9b887cb2bff793f62fa24d9c1a343b19aca6257d9ee"
+ },
+ "lean4export": {
+  "tag": "v4.35.0",
+  "commit": "5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe",
+  "sha256": "87f4fe988dfe97a2a607cf38a8777a625b482f833985c16dbc1ddafa525f4bba"
+ },
+ "nanoda_config": {
+  "num_threads": 1,
+  "stack_size_bytes": 1073741824,
+  "permitted_axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true
+ },
+ "recompiled_before_check": {
+  "grassmannian_cell": 865,
+  "grassmannian_link": 865,
+  "point": 37
+ },
+ "grassmannian": {
+  "scope": "every Grassmannian cell of cells_scope.txt, both modules",
+  "batch_mb": 100,
+  "par": 3,
+  "summary": {
+   "modules": 3332,
+   "by_status": {
+    "ok": 3332
+   },
+   "batches": 17,
+   "export_seconds": 1321,
+   "nanoda_seconds": 16704,
+   "max_export_gb": 1.16,
+   "max_nanoda_gb": 3.97,
+   "max_export_bytes": 478998379,
+   "declarations_in_ok_batches": 1022058
+  },
+  "batches": [
+   {
+    "batch": "b00000",
+    "modules": 480,
+    "export_rc": 0,
+    "export_s": 60.0,
+    "export_gb": 1.16,
+    "export_bytes": 466592796,
+    "nanoda_rc": 0,
+    "nanoda_s": 379.7,
+    "nanoda_gb": 0.78,
+    "declarations": 61114,
+    "status": "ok"
+   },
+   {
+    "batch": "b00001",
+    "modules": 341,
+    "export_rc": 0,
+    "export_s": 65.1,
+    "export_gb": 1.15,
+    "export_bytes": 472153795,
+    "nanoda_rc": 0,
+    "nanoda_s": 418.2,
+    "nanoda_gb": 0.94,
+    "declarations": 60627,
+    "status": "ok"
+   },
+   {
+    "batch": "b00002",
+    "modules": 285,
+    "export_rc": 0,
+    "export_s": 61.5,
+    "export_gb": 1.16,
+    "export_bytes": 473953053,
+    "nanoda_rc": 0,
+    "nanoda_s": 508.7,
+    "nanoda_gb": 1.13,
+    "declarations": 60435,
+    "status": "ok"
+   },
+   {
+    "batch": "b00003",
+    "modules": 254,
+    "export_rc": 0,
+    "export_s": 63.5,
+    "export_gb": 1.16,
+    "export_bytes": 474232363,
+    "nanoda_rc": 0,
+    "nanoda_s": 600.3,
+    "nanoda_gb": 1.17,
+    "declarations": 60323,
+    "status": "ok"
+   },
+   {
+    "batch": "b00004",
+    "modules": 187,
+    "export_rc": 0,
+    "export_s": 68.0,
+    "export_gb": 1.15,
+    "export_bytes": 474675871,
+    "nanoda_rc": 0,
+    "nanoda_s": 719.8,
+    "nanoda_gb": 1.13,
+    "declarations": 60088,
+    "status": "ok"
+   },
+   {
+    "batch": "b00006",
+    "modules": 244,
+    "export_rc": 0,
+    "export_s": 72.5,
+    "export_gb": 1.16,
+    "export_bytes": 473051497,
+    "nanoda_rc": 0,
+    "nanoda_s": 713.4,
+    "nanoda_gb": 0.94,
+    "declarations": 60288,
+    "status": "ok"
+   },
+   {
+    "batch": "b00005",
+    "modules": 161,
+    "export_rc": 0,
+    "export_s": 71.5,
+    "export_gb": 1.15,
+    "export_bytes": 477951252,
+    "nanoda_rc": 0,
+    "nanoda_s": 1290.7,
+    "nanoda_gb": 1.71,
+    "declarations": 60001,
+    "status": "ok"
+   },
+   {
+    "batch": "b00007",
+    "modules": 117,
+    "export_rc": 0,
+    "export_s": 91.1,
+    "export_gb": 1.15,
+    "export_bytes": 477127013,
+    "nanoda_rc": 0,
+    "nanoda_s": 1191.2,
+    "nanoda_gb": 1.4,
+    "declarations": 59843,
+    "status": "ok"
+   },
+   {
+    "batch": "b00009",
+    "modules": 168,
+    "export_rc": 0,
+    "export_s": 80.0,
+    "export_gb": 1.16,
+    "export_bytes": 474155555,
+    "nanoda_rc": 0,
+    "nanoda_s": 893.0,
+    "nanoda_gb": 1.09,
+    "declarations": 60022,
+    "status": "ok"
+   },
+   {
+    "batch": "b00008",
+    "modules": 205,
+    "export_rc": 0,
+    "export_s": 80.0,
+    "export_gb": 1.15,
+    "export_bytes": 474873542,
+    "nanoda_rc": 0,
+    "nanoda_s": 1332.7,
+    "nanoda_gb": 2.02,
+    "declarations": 60155,
+    "status": "ok"
+   },
+   {
+    "batch": "b00010",
+    "modules": 99,
+    "export_rc": 0,
+    "export_s": 91.0,
+    "export_gb": 1.15,
+    "export_bytes": 478033357,
+    "nanoda_rc": 0,
+    "nanoda_s": 1590.8,
+    "nanoda_gb": 1.59,
+    "declarations": 59780,
+    "status": "ok"
+   },
+   {
+    "batch": "b00011",
+    "modules": 175,
+    "export_rc": 0,
+    "export_s": 82.5,
+    "export_gb": 1.16,
+    "export_bytes": 476858986,
+    "nanoda_rc": 0,
+    "nanoda_s": 1739.3,
+    "nanoda_gb": 2.29,
+    "declarations": 60050,
+    "status": "ok"
+   },
+   {
+    "batch": "b00012",
+    "modules": 121,
+    "export_rc": 0,
+    "export_s": 94.0,
+    "export_gb": 1.15,
+    "export_bytes": 477990947,
+    "nanoda_rc": 0,
+    "nanoda_s": 1582.7,
+    "nanoda_gb": 1.42,
+    "declarations": 59857,
+    "status": "ok"
+   },
+   {
+    "batch": "b00013",
+    "modules": 219,
+    "export_rc": 0,
+    "export_s": 115.1,
+    "export_gb": 1.16,
+    "export_bytes": 473103026,
+    "nanoda_rc": 0,
+    "nanoda_s": 1048.0,
+    "nanoda_gb": 1.62,
+    "declarations": 60204,
+    "status": "ok"
+   },
+   {
+    "batch": "b00016",
+    "modules": 20,
+    "export_rc": 0,
+    "export_s": 43.0,
+    "export_gb": 1.0,
+    "export_bytes": 354937178,
+    "nanoda_rc": 0,
+    "nanoda_s": 139.6,
+    "nanoda_gb": 1.08,
+    "declarations": 59504,
+    "status": "ok"
+   },
+   {
+    "batch": "b00014",
+    "modules": 107,
+    "export_rc": 0,
+    "export_s": 114.6,
+    "export_gb": 1.15,
+    "export_bytes": 476385031,
+    "nanoda_rc": 0,
+    "nanoda_s": 1056.0,
+    "nanoda_gb": 1.43,
+    "declarations": 59808,
+    "status": "ok"
+   },
+   {
+    "batch": "b00015",
+    "modules": 149,
+    "export_rc": 0,
+    "export_s": 67.5,
+    "export_gb": 1.16,
+    "export_bytes": 478998379,
+    "nanoda_rc": 0,
+    "nanoda_s": 1500.2,
+    "nanoda_gb": 3.97,
+    "declarations": 59959,
+    "status": "ok"
+   }
+  ]
+ },
+ "points": {
+  "scope": "sample of 68 point modules: nanoda_run.py sample 3 50 S,G,H4,H5,H6,U",
+  "batch_mb": 15,
+  "par": 3,
+  "summary": {
+   "modules": 68,
+   "by_status": {
+    "ok": 68
+   },
+   "batches": 12,
+   "export_seconds": 564,
+   "nanoda_seconds": 20034,
+   "max_export_gb": 1.01,
+   "max_nanoda_gb": 8.1,
+   "max_export_bytes": 363937209,
+   "declarations_in_ok_batches": 713398
+  },
+  "batches": [
+   {
+    "batch": "b00000",
+    "modules": 25,
+    "export_rc": 0,
+    "export_s": 49.5,
+    "export_gb": 1.01,
+    "export_bytes": 363937209,
+    "nanoda_rc": 0,
+    "nanoda_s": 504.2,
+    "nanoda_gb": 3.46,
+    "declarations": 59486,
+    "status": "ok"
+   },
+   {
+    "batch": "b00001",
+    "modules": 9,
+    "export_rc": 0,
+    "export_s": 46.0,
+    "export_gb": 1.01,
+    "export_bytes": 362360316,
+    "nanoda_rc": 0,
+    "nanoda_s": 917.9,
+    "nanoda_gb": 3.55,
+    "declarations": 59438,
+    "status": "ok"
+   },
+   {
+    "batch": "b00002",
+    "modules": 6,
+    "export_rc": 0,
+    "export_s": 46.0,
+    "export_gb": 1.01,
+    "export_bytes": 362928200,
+    "nanoda_rc": 0,
+    "nanoda_s": 1807.4,
+    "nanoda_gb": 5.46,
+    "declarations": 59429,
+    "status": "ok"
+   },
+   {
+    "batch": "b00003",
+    "modules": 5,
+    "export_rc": 0,
+    "export_s": 46.5,
+    "export_gb": 1.01,
+    "export_bytes": 361755302,
+    "nanoda_rc": 0,
+    "nanoda_s": 2579.3,
+    "nanoda_gb": 6.67,
+    "declarations": 59426,
+    "status": "ok"
+   },
+   {
+    "batch": "b00004",
+    "modules": 5,
+    "export_rc": 0,
+    "export_s": 41.5,
+    "export_gb": 1.01,
+    "export_bytes": 363859521,
+    "nanoda_rc": 0,
+    "nanoda_s": 2228.7,
+    "nanoda_gb": 6.8,
+    "declarations": 59426,
+    "status": "ok"
+   },
+   {
+    "batch": "b00007",
+    "modules": 3,
+    "export_rc": 0,
+    "export_s": 44.5,
+    "export_gb": 1.01,
+    "export_bytes": 363368791,
+    "nanoda_rc": 0,
+    "nanoda_s": 1863.0,
+    "nanoda_gb": 7.41,
+    "declarations": 59453,
+    "status": "ok"
+   },
+   {
+    "batch": "b00006",
+    "modules": 3,
+    "export_rc": 0,
+    "export_s": 50.0,
+    "export_gb": 1.0,
+    "export_bytes": 359541041,
+    "nanoda_rc": 0,
+    "nanoda_s": 1947.6,
+    "nanoda_gb": 6.45,
+    "declarations": 59453,
+    "status": "ok"
+   },
+   {
+    "batch": "b00005",
+    "modules": 4,
+    "export_rc": 0,
+    "export_s": 57.5,
+    "export_gb": 1.01,
+    "export_bytes": 361589777,
+    "nanoda_rc": 0,
+    "nanoda_s": 3681.4,
+    "nanoda_gb": 8.1,
+    "declarations": 59423,
+    "status": "ok"
+   },
+   {
+    "batch": "b00008",
+    "modules": 2,
+    "export_rc": 0,
+    "export_s": 49.0,
+    "export_gb": 1.0,
+    "export_bytes": 359044027,
+    "nanoda_rc": 0,
+    "nanoda_s": 759.4,
+    "nanoda_gb": 1.72,
+    "declarations": 59475,
+    "status": "ok"
+   },
+   {
+    "batch": "b00009",
+    "modules": 2,
+    "export_rc": 0,
+    "export_s": 43.5,
+    "export_gb": 1.01,
+    "export_bytes": 360956778,
+    "nanoda_rc": 0,
+    "nanoda_s": 1113.1,
+    "nanoda_gb": 1.71,
+    "declarations": 59486,
+    "status": "ok"
+   },
+   {
+    "batch": "b00010",
+    "modules": 2,
+    "export_rc": 0,
+    "export_s": 44.5,
+    "export_gb": 1.01,
+    "export_bytes": 360639498,
+    "nanoda_rc": 0,
+    "nanoda_s": 1074.1,
+    "nanoda_gb": 1.77,
+    "declarations": 59486,
+    "status": "ok"
+   },
+   {
+    "batch": "b00011",
+    "modules": 2,
+    "export_rc": 0,
+    "export_s": 45.5,
+    "export_gb": 1.0,
+    "export_bytes": 356122201,
+    "nanoda_rc": 0,
+    "nanoda_s": 1558.2,
+    "nanoda_gb": 7.42,
+    "declarations": 59417,
+    "status": "ok"
+   }
+  ]
+ },
+ "control": {
+  "module": "C_10_1_100",
+  "k": "7849803090",
+  "export_s": 31.5,
+  "export_gb": 0.99,
+  "export_bytes": 346126464,
+  "tools_sha256": {
+   "nanoda": "27e2c37188d72e2cd21aa9b887cb2bff793f62fa24d9c1a343b19aca6257d9ee",
+   "export": "87f4fe988dfe97a2a607cf38a8777a625b482f833985c16dbc1ddafa525f4bba"
+  },
+  "cases": [
+   {
+    "case": "as-written",
+    "literal": "7849803090",
+    "must_accept": true,
+    "rc": 0,
+    "seconds": 83.5,
+    "peak_gb": 1.71,
+    "as_expected": true
+   },
+   {
+    "case": "k-times-10^6",
+    "literal": "7849803090000000",
+    "must_accept": false,
+    "rc": 101,
+    "seconds": 35.0,
+    "peak_gb": 1.71,
+    "as_expected": true,
+    "stderr": [
+     "assertion failed: self.def_eq(u, v)",
+     "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+    ]
+   },
+   {
+    "case": "k-minus-1",
+    "literal": "7849803089",
+    "must_accept": true,
+    "rc": 0,
+    "seconds": 78.0,
+    "peak_gb": 1.71,
+    "as_expected": true
+   }
+  ],
+  "passed": true
+ }
+}
