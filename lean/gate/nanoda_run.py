@@ -17,6 +17,7 @@ Lean's core library, the checker and the cells of the batch.
   python3 -I gate/nanoda_run.py run [--par P] [--limit S] [--first B] [--night-only]
   python3 -I gate/nanoda_run.py control MODULE         the planted-change control
   python3 -I gate/nanoda_run.py summary                OUT/summary.json and OUT/modules.tsv
+  python3 -I gate/nanoda_run.py held [--night-only]    exit 0 if a batch may start now, else print why, exit 1
 
 Settings (environment): NANODA, the nanoda_bin to run; LEAN4EXPORT, the lean4export
 executable; OUT, the results directory (default ../nanoda). The toolchain's own
@@ -38,13 +39,19 @@ a weaker true statement, which must be accepted. k must occur exactly once in th
 and the two changed values not at all: the export stores each literal once, and nanoda
 stops on a literal that occurs twice before it checks anything.
 
-`--night-only` starts no batch between 06:00 and 18:00 local time; a batch already
-running then finishes.
+A batch starts only when none of these holds, checked every two minutes: with
+`--night-only`, the local hour is from 06:00 to NIGHT_START (default 18); the free space
+under OUT is below MIN_FREE_GB (default 10); the file OUT/PAUSE exists; a CPU package
+sensor reads HOT_CPU (default 88 C) or more, or an Apple SMC memory sensor (TM*) HOT_MEM
+(default 93 C) or more; Lean, export and checker processes this runner did not start, plus
+the batches it is running, number MAX_PROCS (default 3) or more. A batch already running
+then finishes.
 
 Time and peak memory (maximum resident set size of the process, from wait4) are recorded
 for every export and every nanoda run.
 """
 import csv
+import glob
 import hashlib
 import json
 import os
@@ -79,6 +86,7 @@ def measured(cmd, stdout, stderr, env, limit):
     t0 = time.time()
     with open(stdout, 'wb') as so, open(stderr, 'wb') as se:
         p = subprocess.Popen(['nice', '-n', '5'] + cmd, stdout=so, stderr=se, env=env)
+        OURS.add(p.pid)
         timed_out = False
         while True:
             pid, status, ru = os.wait4(p.pid, os.WNOHANG)
@@ -88,6 +96,7 @@ def measured(cmd, stdout, stderr, env, limit):
                 p.kill()
                 timed_out = True
             time.sleep(0.5)
+    OURS.discard(p.pid)
     rc = 124 if timed_out else os.waitstatus_to_exitcode(status)
     return rc, round(time.time() - t0, 1), round(ru.ru_maxrss / 1e6, 2)
 
@@ -184,16 +193,72 @@ def free_gb():
     return st.f_bavail * st.f_frsize / 1e9
 
 
-def wait_for_night():
-    while 6 <= time.localtime().tm_hour < 18:
-        time.sleep(300)
+def hottest(names, label_glob):
+    """Highest reading in degrees C of the hwmon or applesmc sensors that match, or 0."""
+    hot = 0
+    for path in glob.glob(label_glob):
+        if any(n in open(path).read() for n in names):
+            try:
+                hot = max(hot, int(open(path.replace('_label', '_input')).read()) / 1000)
+            except (OSError, ValueError):
+                pass
+    return hot
+
+
+def too_hot():
+    cpu = hottest(['Package', 'Physical'], '/sys/class/hwmon/hwmon*/temp*_label')
+    mem = hottest(['TM'], '/sys/devices/platform/applesmc.768/temp*_label')
+    return cpu >= int(os.environ.get('HOT_CPU', 88)) or mem >= int(os.environ.get('HOT_MEM', 93))
+
+
+KERNELS = ('lean', 'lean4export', 'leanexport', 'nanoda_bin', 'leanchecker', 'leanchecker-par', 'lean4lean')
+OURS = set()
+ACTIVE = [0]
+START = threading.Lock()
+
+
+def foreign_kernels():
+    """Lean, export and checker processes on this machine that this runner did not start."""
+    n = 0
+    for comm in glob.glob('/proc/[0-9]*/comm'):
+        try:
+            name = open(comm).read().strip()
+        except OSError:
+            continue
+        if name in KERNELS and int(comm.split('/')[2]) not in OURS:
+            n += 1
+    return n
+
+
+def held(opts):
+    """Why no batch may start now, or None."""
+    hour = time.localtime().tm_hour
+    if opts['night_only'] and 6 <= hour < int(os.environ.get('NIGHT_START', 18)):
+        return 'day'
+    if free_gb() < float(os.environ.get('MIN_FREE_GB', 10)):
+        return 'disk'
+    if os.path.exists(OUT + '/PAUSE'):
+        return 'pause file'
+    if too_hot():
+        return 'heat'
+    if foreign_kernels() + ACTIVE[0] >= int(os.environ.get('MAX_PROCS', 3)):
+        return 'process limit'
+    return None
 
 
 def check_batch(tool, bid, mods, opts):
-    if opts['night_only']:
-        wait_for_night()
-    while free_gb() < 10:
-        time.sleep(300)
+    with START:
+        while held(opts):
+            time.sleep(120)
+        ACTIVE[0] += 1
+    try:
+        return check_held_batch(tool, bid, mods, opts)
+    finally:
+        with START:
+            ACTIVE[0] -= 1
+
+
+def check_held_batch(tool, bid, mods, opts):
     exp = '%s/%s.ndjson' % (OUT, bid)
     logs = '%s/logs/%s' % (OUT, bid)
     erc, esec, egb = measured([tool['export']] + ['Packing.Cert.Cells.' + m for m in mods],
@@ -338,6 +403,12 @@ def summary():
     print(json.dumps(s, indent=1))
 
 
+def report_held(opt):
+    why = held(opt)
+    print(why or 'free')
+    raise SystemExit(1 if why else 0)
+
+
 def main():
     args = sys.argv[1:]
     if not args:
@@ -355,18 +426,16 @@ def main():
         else:
             break
         i += 1
-    if args[0] == 'plan':
-        plan(opt['batch_mb'], opt['modules'])
-    elif args[0] == 'run':
-        run(opt)
-    elif args[0] == 'control':
-        control(args[1])
-    elif args[0] == 'sample':
-        sample(int(args[1]), int(args[2]), args[3].split(','))
-    elif args[0] == 'summary':
-        summary()
-    else:
+    commands = {
+        'plan': lambda: plan(opt['batch_mb'], opt['modules']),
+        'run': lambda: run(opt),
+        'control': lambda: control(args[1]),
+        'sample': lambda: sample(int(args[1]), int(args[2]), args[3].split(',')),
+        'summary': summary,
+        'held': lambda: report_held(opt),
+    }
+    if args[0] not in commands:
         raise SystemExit(__doc__)
-
+    commands[args[0]]()
 
 main()
