@@ -495,20 +495,40 @@
  "control": {
   "module": "C_10_1_100",
   "k": "7849803090",
-  "export_s": 57.1,
+  "export_s": 70.1,
   "export_gb": 0.99,
   "export_bytes": 346126464,
   "tools_sha256": {
    "nanoda": "27e2c37188d72e2cd21aa9b887cb2bff793f62fa24d9c1a343b19aca6257d9ee",
    "export": "87f4fe988dfe97a2a607cf38a8777a625b482f833985c16dbc1ddafa525f4bba"
   },
+  "presence": [
+   {
+    "case": "as-written",
+    "must_pass": true,
+    "expected": 1,
+    "found": 1,
+    "missing": [],
+    "as_expected": true
+   },
+   {
+    "case": "theorem-dropped",
+    "must_pass": false,
+    "expected": 1,
+    "found": 0,
+    "missing": [
+     "Packing.Cert.Cells.ok_10_1_100"
+    ],
+    "as_expected": true
+   }
+  ],
   "cases": [
    {
     "case": "as-written",
     "literal": "7849803090",
     "must_accept": true,
     "rc": 0,
-    "seconds": 138.6,
+    "seconds": 151.2,
     "peak_gb": 5.43,
     "as_expected": true,
     "stderr": []
@@ -518,7 +538,7 @@
     "literal": "7849803090000000",
     "must_accept": false,
     "rc": 101,
-    "seconds": 48.1,
+    "seconds": 46.1,
     "peak_gb": 5.43,
     "as_expected": true,
     "stderr": [
@@ -530,7 +550,7 @@
     "literal": "7849803089",
     "must_accept": true,
     "rc": 0,
-    "seconds": 84.0,
+    "seconds": 103.2,
     "peak_gb": 5.43,
     "as_expected": true,
     "stderr": []
@@ -540,7 +560,7 @@
     "literal": "ok theorem moved to the end",
     "must_accept": true,
     "rc": 0,
-    "seconds": 82.6,
+    "seconds": 106.8,
     "peak_gb": 5.43,
     "as_expected": true,
     "stderr": []
@@ -550,7 +570,7 @@
     "literal": "ok theorem proved by sorryAx",
     "must_accept": false,
     "rc": 101,
-    "seconds": 85.1,
+    "seconds": 151.7,
     "peak_gb": 5.43,
     "as_expected": true,
     "stderr": [
@@ -560,5 +580,346 @@
   ],
   "passed": true,
   "date": "2026-12-18"
+ },
+ "presence_reverify": {
+  "date": "2026-12-18",
+  "what": "re-export of every batch above with the same lean4export, then only the theorem presence check (nanoda_run.py verify)",
+  "grassmannian": {
+   "batches": 17,
+   "modules": 3332,
+   "theorems_expected": 3332,
+   "theorems_found": 3332,
+   "missing": 0,
+   "rows": [
+    {
+     "batch": "b00000",
+     "modules": 480,
+     "export_rc": 0,
+     "export_s": 69.2,
+     "export_bytes": 466592796,
+     "theorems_expected": 480,
+     "theorems_found": 480,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00001",
+     "modules": 341,
+     "export_rc": 0,
+     "export_s": 80.7,
+     "export_bytes": 472153795,
+     "theorems_expected": 341,
+     "theorems_found": 341,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00002",
+     "modules": 285,
+     "export_rc": 0,
+     "export_s": 74.6,
+     "export_bytes": 473953053,
+     "theorems_expected": 285,
+     "theorems_found": 285,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00003",
+     "modules": 254,
+     "export_rc": 0,
+     "export_s": 72.1,
+     "export_bytes": 474232363,
+     "theorems_expected": 254,
+     "theorems_found": 254,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00004",
+     "modules": 187,
+     "export_rc": 0,
+     "export_s": 90.8,
+     "export_bytes": 474675871,
+     "theorems_expected": 187,
+     "theorems_found": 187,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00005",
+     "modules": 161,
+     "export_rc": 0,
+     "export_s": 87.2,
+     "export_bytes": 477951252,
+     "theorems_expected": 161,
+     "theorems_found": 161,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00006",
+     "modules": 244,
+     "export_rc": 0,
+     "export_s": 133.3,
+     "export_bytes": 473051497,
+     "theorems_expected": 244,
+     "theorems_found": 244,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00007",
+     "modules": 117,
+     "export_rc": 0,
+     "export_s": 134.1,
+     "export_bytes": 477127013,
+     "theorems_expected": 117,
+     "theorems_found": 117,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00008",
+     "modules": 205,
+     "export_rc": 0,
+     "export_s": 99.5,
+     "export_bytes": 474873542,
+     "theorems_expected": 205,
+     "theorems_found": 205,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00009",
+     "modules": 168,
+     "export_rc": 0,
+     "export_s": 105.2,
+     "export_bytes": 474155555,
+     "theorems_expected": 168,
+     "theorems_found": 168,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00010",
+     "modules": 99,
+     "export_rc": 0,
+     "export_s": 85.3,
+     "export_bytes": 478033357,
+     "theorems_expected": 99,
+     "theorems_found": 99,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00011",
+     "modules": 175,
+     "export_rc": 0,
+     "export_s": 83.5,
+     "export_bytes": 476858986,
+     "theorems_expected": 175,
+     "theorems_found": 175,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00012",
+     "modules": 121,
+     "export_rc": 0,
+     "export_s": 78.1,
+     "export_bytes": 477990947,
+     "theorems_expected": 121,
+     "theorems_found": 121,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00013",
+     "modules": 219,
+     "export_rc": 0,
+     "export_s": 66.0,
+     "export_bytes": 473103026,
+     "theorems_expected": 219,
+     "theorems_found": 219,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00014",
+     "modules": 107,
+     "export_rc": 0,
+     "export_s": 62.5,
+     "export_bytes": 476385031,
+     "theorems_expected": 107,
+     "theorems_found": 107,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00015",
+     "modules": 149,
+     "export_rc": 0,
+     "export_s": 66.1,
+     "export_bytes": 478998379,
+     "theorems_expected": 149,
+     "theorems_found": 149,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00016",
+     "modules": 20,
+     "export_rc": 0,
+     "export_s": 61.6,
+     "export_bytes": 354937178,
+     "theorems_expected": 20,
+     "theorems_found": 20,
+     "missing": [],
+     "status": "ok"
+    }
+   ]
+  },
+  "points": {
+   "batches": 12,
+   "modules": 68,
+   "theorems_expected": 166,
+   "theorems_found": 166,
+   "missing": 0,
+   "rows": [
+    {
+     "batch": "b00000",
+     "modules": 25,
+     "export_rc": 0,
+     "export_s": 75.8,
+     "export_bytes": 363937209,
+     "theorems_expected": 25,
+     "theorems_found": 25,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00001",
+     "modules": 9,
+     "export_rc": 0,
+     "export_s": 61.0,
+     "export_bytes": 362360316,
+     "theorems_expected": 9,
+     "theorems_found": 9,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00002",
+     "modules": 6,
+     "export_rc": 0,
+     "export_s": 68.1,
+     "export_bytes": 362928200,
+     "theorems_expected": 6,
+     "theorems_found": 6,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00003",
+     "modules": 5,
+     "export_rc": 0,
+     "export_s": 52.5,
+     "export_bytes": 361755302,
+     "theorems_expected": 5,
+     "theorems_found": 5,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00004",
+     "modules": 5,
+     "export_rc": 0,
+     "export_s": 71.6,
+     "export_bytes": 363859521,
+     "theorems_expected": 5,
+     "theorems_found": 5,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00005",
+     "modules": 4,
+     "export_rc": 0,
+     "export_s": 75.6,
+     "export_bytes": 361589777,
+     "theorems_expected": 4,
+     "theorems_found": 4,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00006",
+     "modules": 3,
+     "export_rc": 0,
+     "export_s": 79.4,
+     "export_bytes": 359541041,
+     "theorems_expected": 14,
+     "theorems_found": 14,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00007",
+     "modules": 3,
+     "export_rc": 0,
+     "export_s": 77.5,
+     "export_bytes": 363368791,
+     "theorems_expected": 14,
+     "theorems_found": 14,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00008",
+     "modules": 2,
+     "export_rc": 0,
+     "export_s": 84.3,
+     "export_bytes": 359044027,
+     "theorems_expected": 24,
+     "theorems_found": 24,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00009",
+     "modules": 2,
+     "export_rc": 0,
+     "export_s": 79.0,
+     "export_bytes": 360956778,
+     "theorems_expected": 29,
+     "theorems_found": 29,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00010",
+     "modules": 2,
+     "export_rc": 0,
+     "export_s": 53.1,
+     "export_bytes": 360639498,
+     "theorems_expected": 29,
+     "theorems_found": 29,
+     "missing": [],
+     "status": "ok"
+    },
+    {
+     "batch": "b00011",
+     "modules": 2,
+     "export_rc": 0,
+     "export_s": 58.6,
+     "export_bytes": 356122201,
+     "theorems_expected": 2,
+     "theorems_found": 2,
+     "missing": [],
+     "status": "ok"
+    }
+   ]
+  }
  }
 }

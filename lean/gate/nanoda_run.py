@@ -18,6 +18,11 @@ Lean's core library, the checker and the cells of the batch.
   python3 -I gate/nanoda_run.py control MODULE         the planted-change control
   python3 -I gate/nanoda_run.py summary                OUT/summary.json and OUT/modules.tsv
   python3 -I gate/nanoda_run.py held [--night-only]    exit 0 if a batch may start now, else print why, exit 1
+  python3 -I gate/nanoda_run.py presence EXPORT MODULE...
+                                                       check that EXPORT declares every theorem of the modules
+  python3 -I gate/nanoda_run.py verify [--par P] [--until HHMM]
+                                                       export each batch of OUT/batches.tsv and run only
+                                                       the presence check; OUT/presence.tsv
 
 Settings (environment): NANODA, the nanoda_bin to run; LEAN4EXPORT, the lean4export
 executable; OUT, the results directory (default ../nanoda). The toolchain's own
@@ -30,6 +35,12 @@ is skipped. A batch that nanoda rejects is split into single modules, so a failu
 reported for the module that fails. A batch that is killed (by the memory guard, for
 example) is split in halves, down to single modules; a single module that is killed or
 reaches the time limit has no verdict, which is not a failure of its certificate.
+
+Before nanoda runs on a batch, every theorem of each of its modules (the `theorem` lines
+of the module's source, under Packing.Cert.Cells) must be declared in the export. A batch
+with a missing theorem is marked MISSING, is not given to nanoda, and is split into single
+modules. `control` also runs this check on its export as written (must pass) and on a copy
+without the declaration of the module's theorem (must fail).
 
 `control MODULE` takes a Grassmannian module C_m_n_N, whose theorem says that the
 certificate has squared chordal distance at least k/10^10. It exports the module and
@@ -251,13 +262,17 @@ def held(opts):
     return None
 
 
-def check_batch(tool, bid, mods, opts):
+def check_batch(tool, bid, mods, opts, body=None):
     with START:
-        while held(opts):
+        why = held(opts)
+        if why:
+            print('%s waits: %s, %s' % (bid, why, time.strftime('%Y-%m-%dT%H:%M')), flush=True)
+        while why:
             time.sleep(120)
+            why = held(opts)
         ACTIVE[0] += 1
     try:
-        return check_held_batch(tool, bid, mods, opts)
+        return (body or check_held_batch)(tool, bid, mods, opts)
     finally:
         with START:
             ACTIVE[0] -= 1
@@ -271,7 +286,13 @@ def check_held_batch(tool, bid, mods, opts):
     ebytes = os.path.getsize(exp)
     row = {'batch': bid, 'modules': len(mods), 'export_rc': erc, 'export_s': esec,
            'export_gb': egb, 'export_bytes': ebytes}
+    missing = []
     if erc == 0:
+        expected, found, missing = presence(exp, mods)
+        row.update(theorems_expected=expected, theorems_found=found)
+        if missing:
+            row['missing'] = missing[:20]
+    if erc == 0 and not missing:
         nrc, nsec, ngb = nanoda(tool, exp, logs + '.nanoda.log', opts['limit'])
         row.update(nanoda_rc=nrc, nanoda_s=nsec, nanoda_gb=ngb)
         text = open(logs + '.nanoda.log', errors='replace').read()
@@ -282,16 +303,7 @@ def check_held_batch(tool, bid, mods, opts):
         row.update(nanoda_rc='', nanoda_s='', nanoda_gb='', declarations='')
         rc = erc
     os.remove(exp)
-    if rc == 0:
-        row['status'] = 'ok'
-    elif rc == 124:
-        row['status'] = 'TIMEOUT'
-    elif rc < 0 or rc == 137:
-        row['status'] = 'KILLED'
-    elif erc != 0:
-        row['status'] = 'EXPORT-FAIL'
-    else:
-        row['status'] = 'REJECTED'
+    row['status'] = batch_status(rc, erc, missing)
     row['module_list'] = ' '.join(mods)
     with LOCK:
         with open(OUT + '/batches_done.tsv', 'a') as f:
@@ -301,11 +313,115 @@ def check_held_batch(tool, bid, mods, opts):
     return row
 
 
+def batch_status(rc, erc, missing):
+    if missing:
+        return 'MISSING'
+    if rc == 0:
+        return 'ok'
+    if rc == 124:
+        return 'TIMEOUT'
+    if rc < 0 or rc == 137:
+        return 'KILLED'
+    return 'EXPORT-FAIL' if erc != 0 else 'REJECTED'
+
+
+def module_theorems(mods):
+    """The full name of every theorem in the source of each module."""
+    names = {}
+    for m in mods:
+        src = open('%s/%s.lean' % (CELLS, m)).read()
+        names[m] = ['Packing.Cert.Cells.' + t for t in re.findall(r'^theorem (\S+) :', src, re.M)]
+    return names
+
+
+def export_theorems(path):
+    """The full names of the theorems declared in an export file."""
+    parts, thms = {}, []
+    with open(path) as f:
+        for line in f:
+            if line.startswith('{"in":'):
+                d = json.loads(line)
+                if 'str' in d:
+                    parts[d['in']] = (d['str']['pre'], d['str']['str'])
+                else:
+                    parts[d['in']] = (d['num']['pre'], str(d['num']['i']))
+            elif line.startswith('{"thm":'):
+                thms.append(json.loads(line)['thm']['name'])
+
+    def full(i):
+        out = []
+        while i:
+            i, part = parts[i]
+            out.append(part)
+        return '.'.join(reversed(out))
+    return {full(i) for i in thms}
+
+
+def presence(export, mods):
+    """(theorems expected, found, missing): every theorem of every module's source must be
+    declared in the export. A module whose source has no theorem counts as missing."""
+    names = module_theorems(mods)
+    have = export_theorems(export)
+    missing = [m + ' (no theorem in source)' for m in mods if not names[m]]
+    expected = [t for m in mods for t in names[m]]
+    absent = [t for t in expected if t not in have]
+    return len(expected), len(expected) - len(absent), missing + absent
+
+
+def report_presence(export, mods):
+    expected, found, missing = presence(export, mods)
+    print(json.dumps({'expected': expected, 'found': found, 'missing': missing}))
+    raise SystemExit(1 if missing else 0)
+
+
+def verify_batch(tool, bid, mods, opts):
+    """Export a batch and check only that its theorems are in the export."""
+    exp = '%s/%s.ndjson' % (OUT, bid)
+    erc, esec, egb = measured([tool['export']] + ['Packing.Cert.Cells.' + m for m in mods],
+                              exp, '%s/logs/%s.export.err' % (OUT, bid), tool['env'],
+                              opts['limit'])
+    row = {'batch': bid, 'modules': len(mods), 'export_rc': erc, 'export_s': esec,
+           'export_bytes': os.path.getsize(exp)}
+    if erc == 0:
+        expected, found, missing = presence(exp, mods)
+        row.update(theorems_expected=expected, theorems_found=found, missing=missing[:20])
+    os.remove(exp)
+    row['status'] = 'ok' if erc == 0 and not row.get('missing') else 'FAIL'
+    with LOCK:
+        with open(OUT + '/presence.tsv', 'a') as f:
+            f.write(json.dumps(row) + '\n')
+    print('%s %s %s/%s' % (bid, row['status'], row.get('theorems_found'),
+                           row.get('theorems_expected')), flush=True)
+    return row
+
+
+def verify(opts):
+    """verify_batch on each batch of OUT/batches.tsv not yet in OUT/presence.tsv; no new
+    export starts at or after the local time opts['until'] (HHMM, 0 = no limit)."""
+    tool = lean_env()
+    os.makedirs(OUT + '/logs', exist_ok=True)
+    done = set()
+    if os.path.exists(OUT + '/presence.tsv'):
+        done = {json.loads(l)['batch'] for l in open(OUT + '/presence.tsv')}
+    todo = [line.rstrip('\n').split('\t') for line in open(OUT + '/batches.tsv')]
+
+    def work(item):
+        bid, mods = item
+        now = time.localtime()
+        if bid in done or (opts['until'] and now.tm_hour * 100 + now.tm_min >= opts['until']):
+            return
+        check_batch(tool, bid, mods.split(), opts, verify_batch)
+
+    with ThreadPoolExecutor(opts['par']) as ex:
+        list(ex.map(work, todo))
+    print('finished', flush=True)
+
+
 def splits(row, mods):
     """Sub-batches to retry after a batch without a verdict for every module."""
     if row['status'] == 'ok' or len(mods) == 1:
         return []
-    if row['status'] in ('REJECTED', 'EXPORT-FAIL'):
+    if row['status'] in ('REJECTED', 'EXPORT-FAIL', 'MISSING'):
         return [[m] for m in mods]
     half = len(mods) // 2
     return [mods[:half], mods[half:]]
@@ -362,11 +478,13 @@ def control(module):
             raise SystemExit('control: %s already occurs in the export' % value)
     cases = [(name, text.replace(lit, '"natVal":"%s"' % value), value, accept)
              for name, value, accept in cases]
-    moved, sorry = sorry_copies(text, 'ok_' + module[2:])
+    moved, sorry, dropped = sorry_copies(text, 'ok_' + module[2:])
+    res_presence = presence_control(base, dropped, module)
     cases += [('theorem-moved', moved, 'ok theorem moved to the end', True),
               ('proof-sorryAx', sorry, 'ok theorem proved by sorryAx', False)]
     res = {'module': module, 'k': k, 'export_s': esec, 'export_gb': egb,
-           'export_bytes': len(text), 'tools_sha256': tool_hashes(tool), 'cases': []}
+           'export_bytes': len(text), 'tools_sha256': tool_hashes(tool),
+           'presence': res_presence, 'cases': []}
     del text
     for name, body, value, accept in cases:
         path = '%s_%s.ndjson' % (base, name)
@@ -379,15 +497,34 @@ def control(module):
                              'seconds': sec, 'peak_gb': gb, 'as_expected': verdict,
                              'stderr': err.strip().split('\n')[-2:]})
     os.remove(base + '.ndjson')
-    res['passed'] = all(c['as_expected'] for c in res['cases'])
+    res['passed'] = (all(c['as_expected'] for c in res['cases'])
+                     and all(c['as_expected'] for c in res_presence))
     json.dump(res, open('%s/control_%s.json' % (OUT, module), 'w'), indent=1)
     print(json.dumps(res, indent=1))
     sys.exit(0 if res['passed'] else 1)
 
 
+def presence_control(base, dropped, module):
+    """The presence check on the export as written (must pass) and on a copy without the
+    declaration of the module's theorem (must fail)."""
+    out = []
+    for name, body, accept in (('as-written', None, True), ('theorem-dropped', dropped, False)):
+        path = base + '.ndjson'
+        if body is not None:
+            path = '%s_%s.ndjson' % (base, name)
+            open(path, 'w').write(body)
+        expected, found, missing = presence(path, [module])
+        if body is not None:
+            os.remove(path)
+        out.append({'case': name, 'must_pass': accept, 'expected': expected, 'found': found,
+                    'missing': missing, 'as_expected': (not missing) == accept})
+    return out
+
+
 def sorry_copies(text, theorem):
-    """Two copies of an export: the declaration of `theorem` moved to the end, and the same
-    with its proof replaced by `sorryAx T false`, T the theorem's type."""
+    """Three copies of an export: the declaration of `theorem` moved to the end; the same
+    with its proof replaced by `sorryAx T false`, T the theorem's type; and the export
+    without that declaration."""
     def index(pattern, what):
         found = re.findall(pattern, text)
         if len(found) != 1:
@@ -411,7 +548,7 @@ def sorry_copies(text, theorem):
            '{"app":{"arg":%s,"fn":%d},"ie":%d}' % (typ, top + 1, top + 2),
            '{"app":{"arg":%s,"fn":%d},"ie":%d}' % (false_e, top + 2, top + 3),
            re.sub(r'"value":\d+', '"value":%d' % (top + 3), line)]
-    return moved + line + '\n', moved + '\n'.join(new) + '\n'
+    return moved + line + '\n', moved + '\n'.join(new) + '\n', moved
 
 
 def tool_hashes(tool):
@@ -438,7 +575,9 @@ def summary():
          'max_export_gb': max(r['export_gb'] for r in rows),
          'max_nanoda_gb': max((r['nanoda_gb'] or 0) for r in rows),
          'max_export_bytes': max(r['export_bytes'] for r in rows),
-         'declarations_in_ok_batches': sum(r['declarations'] or 0 for r in ok_rows)}
+         'declarations_in_ok_batches': sum(r['declarations'] or 0 for r in ok_rows),
+         'theorems_expected_in_ok_batches': sum(r.get('theorems_expected', 0) for r in ok_rows),
+         'theorems_found_in_ok_batches': sum(r.get('theorems_found', 0) for r in ok_rows)}
     json.dump(s, open(OUT + '/summary.json', 'w'), indent=1)
     print(json.dumps(s, indent=1))
 
@@ -454,13 +593,13 @@ def main():
     if not args:
         raise SystemExit(__doc__)
     opt = {'batch_mb': 400.0, 'par': 1, 'limit': 14400, 'first': 0, 'night_only': False,
-           'modules': ''}
+           'modules': '', 'until': 0}
     i = 1
     while i < len(args):
         a = args[i]
         if a == '--night-only':
             opt['night_only'] = True
-        elif a in ('--batch-mb', '--par', '--limit', '--first', '--modules'):
+        elif a in ('--batch-mb', '--par', '--limit', '--first', '--modules', '--until'):
             i += 1
             opt[a[2:].replace('-', '_')] = type(opt[a[2:].replace('-', '_')])(args[i])
         else:
@@ -473,6 +612,8 @@ def main():
         'sample': lambda: sample(int(args[1]), int(args[2]), args[3].split(',')),
         'summary': summary,
         'held': lambda: report_held(opt),
+        'presence': lambda: report_presence(args[1], args[2:]),
+        'verify': lambda: verify(opt),
     }
     if args[0] not in commands:
         raise SystemExit(__doc__)
