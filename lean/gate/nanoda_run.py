@@ -33,15 +33,20 @@ reaches the time limit has no verdict, which is not a failure of its certificate
 
 `control MODULE` takes a Grassmannian module C_m_n_N, whose theorem says that the
 certificate has squared chordal distance at least k/10^10. It exports the module and
-runs nanoda three times: on the export as written, which must be accepted; on a copy with
+runs nanoda five times: on the export as written, which must be accepted; on a copy with
 k multiplied by 10^6, a false statement, which must be rejected; and on a copy with k - 1,
 a weaker true statement, which must be accepted. k must occur exactly once in the export,
 and the two changed values not at all: the export stores each literal once, and nanoda
-stops on a literal that occurs twice before it checks anything.
+stops on a literal that occurs twice before it checks anything. The last two copies test
+the axiom list. In both, the declaration of the theorem ok_m_n_N moves to the end of the
+export (no other declaration uses it). In the first it is unchanged and must be accepted;
+in the second its proof is `sorryAx T false`, with T the theorem's type, built from three
+new expressions, and must be rejected: nanoda leaves sorryAx out of its environment, so
+the proof refers to a constant it does not have.
 
 A batch starts only when none of these holds, checked every two minutes: with
-`--night-only`, the local hour is from 06:00 to NIGHT_START (default 18); the free space
-under OUT is below MIN_FREE_GB (default 10); the file OUT/PAUSE exists; a CPU package
+`--night-only`, the local hour h has 6 <= h < NIGHT_START (default 18, a whole hour
+above 6); the free space under OUT is below MIN_FREE_GB (default 10); the file OUT/PAUSE exists; a CPU package
 sensor reads HOT_CPU (default 88 C) or more, or an Apple SMC memory sensor (TM*) HOT_MEM
 (default 93 C) or more; Lean, export and checker processes this runner did not start, plus
 the batches it is running, number MAX_PROCS (default 3) or more. A batch already running
@@ -355,11 +360,17 @@ def control(module):
     for _, value, _ in cases[1:]:
         if '"natVal":"%s"' % value in text:  # the parser rejects a literal that occurs twice
             raise SystemExit('control: %s already occurs in the export' % value)
+    cases = [(name, text.replace(lit, '"natVal":"%s"' % value), value, accept)
+             for name, value, accept in cases]
+    moved, sorry = sorry_copies(text, 'ok_' + module[2:])
+    cases += [('theorem-moved', moved, 'ok theorem moved to the end', True),
+              ('proof-sorryAx', sorry, 'ok theorem proved by sorryAx', False)]
     res = {'module': module, 'k': k, 'export_s': esec, 'export_gb': egb,
            'export_bytes': len(text), 'tools_sha256': tool_hashes(tool), 'cases': []}
-    for name, value, accept in cases:
+    del text
+    for name, body, value, accept in cases:
         path = '%s_%s.ndjson' % (base, name)
-        open(path, 'w').write(text.replace(lit, '"natVal":"%s"' % value))
+        open(path, 'w').write(body)
         rc, sec, gb = nanoda(tool, path, '%s/logs/control_%s_%s.log' % (OUT, module, name), 14400)
         os.remove(path)
         err = open('%s/logs/control_%s_%s.log.err' % (OUT, module, name), errors='replace').read()
@@ -372,6 +383,35 @@ def control(module):
     json.dump(res, open('%s/control_%s.json' % (OUT, module), 'w'), indent=1)
     print(json.dumps(res, indent=1))
     sys.exit(0 if res['passed'] else 1)
+
+
+def sorry_copies(text, theorem):
+    """Two copies of an export: the declaration of `theorem` moved to the end, and the same
+    with its proof replaced by `sorryAx T false`, T the theorem's type."""
+    def index(pattern, what):
+        found = re.findall(pattern, text)
+        if len(found) != 1:
+            raise SystemExit('control: %s found %d times in the export' % (what, len(found)))
+        return found[0]
+    thm = index(r'"in":(\d+),"str":\{"pre":\d+,"str":"%s"\}' % theorem, theorem)
+    if re.search(r'"const":\{"name":%s,' % thm, text):
+        raise SystemExit('control: another declaration uses %s' % theorem)
+    line = index(r'\n(\{"thm":\{"all":\[%s\],"levelParams":\[\],"name":%s,"type":\d+,'
+                 r'"value":\d+\}\})\n' % (thm, thm), 'the declaration of ' + theorem)
+    typ = re.search(r'"type":(\d+)', line).group(1)
+    sorry = index(r'"in":(\d+),"str":\{"pre":0,"str":"sorryAx"\}', 'sorryAx')
+    boolean = index(r'"in":(\d+),"str":\{"pre":0,"str":"Bool"\}', 'Bool')
+    false = index(r'"in":(\d+),"str":\{"pre":%s,"str":"false"\}' % boolean, 'Bool.false')
+    false_e = index(r'\{"const":\{"name":%s,"us":\[\]\},"ie":(\d+)\}' % false, 'Bool.false')
+    if re.search(r'"const":\{"name":%s,' % sorry, text):
+        raise SystemExit('control: the export already uses sorryAx')
+    top = max(int(i) for i in re.findall(r'"ie":(\d+)', text))
+    moved = text.replace('\n' + line + '\n', '\n', 1).rstrip('\n') + '\n'
+    new = ['{"const":{"name":%s,"us":[0]},"ie":%d}' % (sorry, top + 1),
+           '{"app":{"arg":%s,"fn":%d},"ie":%d}' % (typ, top + 1, top + 2),
+           '{"app":{"arg":%s,"fn":%d},"ie":%d}' % (false_e, top + 2, top + 3),
+           re.sub(r'"value":\d+', '"value":%d' % (top + 3), line)]
+    return moved + line + '\n', moved + '\n'.join(new) + '\n'
 
 
 def tool_hashes(tool):

@@ -447,7 +447,7 @@
    }
   ]
  },
- "control": {
+ "control_first": {
   "module": "C_10_1_100",
   "k": "7849803090",
   "export_s": 31.5,
@@ -491,5 +491,74 @@
    }
   ],
   "passed": true
+ },
+ "control": {
+  "module": "C_10_1_100",
+  "k": "7849803090",
+  "export_s": 57.1,
+  "export_gb": 0.99,
+  "export_bytes": 346126464,
+  "tools_sha256": {
+   "nanoda": "27e2c37188d72e2cd21aa9b887cb2bff793f62fa24d9c1a343b19aca6257d9ee",
+   "export": "87f4fe988dfe97a2a607cf38a8777a625b482f833985c16dbc1ddafa525f4bba"
+  },
+  "cases": [
+   {
+    "case": "as-written",
+    "literal": "7849803090",
+    "must_accept": true,
+    "rc": 0,
+    "seconds": 138.6,
+    "peak_gb": 5.43,
+    "as_expected": true,
+    "stderr": []
+   },
+   {
+    "case": "k-times-10^6",
+    "literal": "7849803090000000",
+    "must_accept": false,
+    "rc": 101,
+    "seconds": 48.1,
+    "peak_gb": 5.43,
+    "as_expected": true,
+    "stderr": [
+     "assertion failed: self.def_eq(u, v)"
+    ]
+   },
+   {
+    "case": "k-minus-1",
+    "literal": "7849803089",
+    "must_accept": true,
+    "rc": 0,
+    "seconds": 84.0,
+    "peak_gb": 5.43,
+    "as_expected": true,
+    "stderr": []
+   },
+   {
+    "case": "theorem-moved",
+    "literal": "ok theorem moved to the end",
+    "must_accept": true,
+    "rc": 0,
+    "seconds": 82.6,
+    "peak_gb": 5.43,
+    "as_expected": true,
+    "stderr": []
+   },
+   {
+    "case": "proof-sorryAx",
+    "literal": "ok theorem proved by sorryAx",
+    "must_accept": false,
+    "rc": 101,
+    "seconds": 85.1,
+    "peak_gb": 5.43,
+    "as_expected": true,
+    "stderr": [
+     "infer_const: declaration Packing.Cert.Cells.ok_10_1_100 depends on sorryAx which was not found in the environment"
+    ]
+   }
+  ],
+  "passed": true,
+  "date": "2026-12-18"
  }
 }
