@@ -274,7 +274,7 @@ lake build
 lake env lean Audit.lean
 ```
 
-`lake build` compiles the bounds, the cube theorems for up to nine points, the checkers, their soundness proofs and the tests. Every line that `Audit.lean` prints must end with `[propext, Classical.choice, Quot.sound]`.
+`lake build` compiles the bounds, the cube theorems for up to nine points, the checkers, their soundness proofs and the tests, and then the held-out statements and the configurations that meet their hypotheses (see "Held-out statements"). Every line that `Audit.lean` prints must end with `[propext, Classical.choice, Quot.sound]`.
 
 To check the theorem for ten points:
 
@@ -321,6 +321,31 @@ lake comparator --paranoid
 The sandbox needs `bwrap` on Linux. `gen/gen_challenge.py` writes `Challenge/` from the library and `gen/gen_challenge.py --check` fails if the files differ from a fresh run. `Challenge/Cert/Cells.lean` is written by hand. One definition is copied without being named by a statement: Lean gave `Packing.Cube5.T` an auxiliary proof that the value of `five` reuses, so `cd` and `T` precede `five` in `Challenge/Cube5.lean`.
 
 When to run it again: before a pull request that changes a file under `Packing/` other than the generated cell files, or that adds a theorem to `Audit.lean`, run `python3 -I gen/gen_challenge.py` (and commit what it writes), then `lake comparator --paranoid`, or `gate/comparator_run.py` on a Kaggle CPU kernel. A pull request that only adds or replaces cells does not need it, because the cell statements use the definitions the challenge already fixes.
+
+## Held-out statements
+
+`Heldout.lean` is a second copy of the 59 theorems of `Audit.lean` and of every definition they mention, written out as Lean text under the namespace `Heldout` and checked against the library each time it builds. Unlike `Challenge/`, it is not written by a script, and it is not meant to be regenerated: it is the copy that the library is compared with. For each definition `X` it proves `@Packing.X = @Heldout.X` by `rfl`; for `checkCoh`, `checkBall` and `checkCube` it unfolds both sides and rewrites with the identities of their parts, because the kernel took too long to check `rfl` for them, and for the structures `IsProjector` and `OkFrame`, which it declares again field by field, it uses `propext`. The data structures `Vec`, `Coef` and `CVec` are the library's own types, because a second declaration would give the checkers a different type; for each of them a theorem `X_mk_same` fixes the names, the order and the types of the fields, and the source text is kept in a comment. Each theorem is then stated against the held-out definitions as it reads in the library, and proved by applying the library's theorem. `HeldoutCube10.lean` does the same for `isMaxMinDist_ten`. The generated cell theorems are not copied: they are instances of the checkers and definitions that the file fixes.
+
+What this proves: if a definition of the library changes in a way that is not definitionally equal, or a headline theorem is weakened (a weaker conclusion, or a stronger or extra hypothesis), `Heldout.lean` fails to compile. When a statement or a definition is changed on purpose, change it in `Heldout.lean` by hand in the same commit. A change that strengthens a theorem also stops the build, until the copy is updated.
+
+`Vacuity.lean` shows that the hypotheses of the headline theorems can be met, so that no theorem is about an empty set of configurations. Each of its theorems is stated against the held-out definitions:
+
+- `rankin_hyps`, `rankin_unit_hyps`: N points of `ℝ^d` with squared norm ρ, or norm 1, for d >= 1 and every N (the `rankin_*` bounds).
+- `card_le_two_mul_finrank_of_mem_hyps`: the vectors 1 and -1 of `ℝ^1`, which meet the bound 2d with equality.
+- `exists_subspace`, `exists_isProjector`: a subspace of `ℝ^m` of every dimension n <= m and its projector (the `chs_*` bounds and `chordalSq_eq`), from `isProjector_projMatrix`.
+- `span_frames_hyps`: the standard basis (`subspaceChordalSq_span_frames`).
+- `hasSphericalCode_one`, `hasSphericalCode_antipodal`, `hasPacking_zero`, `grassBracket_hyps`: the hypotheses of the theorems of `Packing/Optimal.lean`. `HasSphericalCode 1 2 (-1)` meets the simplex bound -1/(N-1) with equality.
+- `check_hyps`, `link_hyps`, `checkSph_hyps`, `checkCoh_hyps`, `checkBall_hyps`, `checkCube_hyps`, `hasMixedCode_of_check_hyps`, `hasCode_of_check_hyps`, `hasBinTerCode_of_check_hyps`, `hasCWCode_of_check_hyps`: certificates that each checker accepts, taken from the known-answer tests or as small (every `*_of_check` theorem and `spansPack_of_link`).
+
+The cube theorems needed no new theorem, because `IsMaxMinDist`, `IsMaxRadius` and `IsUniqueMaxMinDist` contain the existence of an arrangement. `IsUniqueUpToIsometry` does not: it holds for every q when no arrangement is feasible. `isUniqueUpToIsometry_five_hyps` and `isUniqueUpToIsometry_six_hyps` restate the arrangements that `isUniqueMaxMinDist_five` and `isUniqueMaxMinDist_six` give, and `maxRadius_of_maxMinDist_hyps` restates `isMaxMinDist_two` for the hypothesis of `maxRadius_of_maxMinDist`.
+
+```
+lake build Heldout
+lake env lean AuditHeldout.lean
+lake build HeldoutCube10
+```
+
+`lake build` builds `Heldout` too. No line that `AuditHeldout.lean` prints may list an axiom other than `propext`, `Classical.choice` and `Quot.sound`; the certificates checked by `decide +kernel` use fewer or none. `lake build HeldoutCube10` needs `lake build PackingCube10` first (see "Build").
 
 ## Independent kernels
 

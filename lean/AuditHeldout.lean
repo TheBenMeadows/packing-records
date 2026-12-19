@@ -1,0 +1,92 @@
+/-
+Prints the axioms of the held-out statements and of the theorems that their hypotheses can be met.
+Run after `lake build Heldout`:
+  lake env lean AuditHeldout.lean
+No line may list an axiom other than `propext`, `Classical.choice` and `Quot.sound`.
+-/
+import Vacuity
+
+#print axioms Heldout.rankin_simplex
+#print axioms Heldout.rankin_orthoplex
+#print axioms Heldout.rankin_simplex_unit
+#print axioms Heldout.rankin_orthoplex_unit
+#print axioms Heldout.chordalSq_eq
+#print axioms Heldout.chs_simplex
+#print axioms Heldout.chs_orthoplex
+#print axioms Heldout.isProjector_projMatrix
+#print axioms Heldout.chs_simplex_subspace
+#print axioms Heldout.chs_orthoplex_subspace
+#print axioms Heldout.subspaceChordalSq_span_frames
+#print axioms Heldout.Cert.hasPacking_of_check
+#print axioms Heldout.Cube.isMaxMinDist_two
+#print axioms Heldout.Cube.isMaxMinDist_three
+#print axioms Heldout.Cube.isMaxMinDist_four
+#print axioms Heldout.Cube.isMaxMinDist_eight
+#print axioms Heldout.Cube.isMaxMinDist_nine
+#print axioms Heldout.Cube.maxRadius_of_maxMinDist
+#print axioms Heldout.Cube.isMaxRadius_eight
+#print axioms Heldout.Cube.isUniqueMaxMinDist_two
+#print axioms Heldout.Cube.isUniqueMaxMinDist_three
+#print axioms Heldout.Cube.isUniqueMaxMinDist_four
+#print axioms Heldout.Cube8.isUniqueMaxMinDist_eight
+#print axioms Heldout.Cube9.isUniqueMaxMinDist_nine
+#print axioms Heldout.Cube5.isMaxMinDist_five
+#print axioms Heldout.Cube5.isMaxRadius_five
+#print axioms Heldout.Cube5.isUniqueMaxMinDist_five
+#print axioms Heldout.Cube5.isUniqueUpToIsometry_five
+#print axioms Heldout.Cube6.isMaxMinDist_six
+#print axioms Heldout.Cube6.isMaxRadius_six
+#print axioms Heldout.Cube6.isUniqueMaxMinDist_six
+#print axioms Heldout.Cube6.isUniqueUpToIsometry_six
+#print axioms Heldout.card_le_two_mul_finrank_of_mem
+#print axioms Heldout.rankin_orthoplex_strict
+#print axioms Heldout.chs_orthoplex_strict
+#print axioms Heldout.chs_orthoplex_strict_subspace
+#print axioms Heldout.Cert.spansPack_of_check
+#print axioms Heldout.Cert.spansPack_of_link
+#print axioms Heldout.Cert.hasSphericalCode_of_check
+#print axioms Heldout.Cert.sphericalData_of_check
+#print axioms Heldout.Cert.hasCoherence_of_check
+#print axioms Heldout.Cert.coherenceData_of_check
+#print axioms Heldout.Cert.hasBallPackingInBall_of_check
+#print axioms Heldout.Cert.ballData_of_check
+#print axioms Heldout.Cert.hasBallPackingInCube_of_check
+#print axioms Heldout.Cert.cubeData_of_check
+#print axioms Heldout.le_of_hasSphericalCode_simplex
+#print axioms Heldout.nonneg_of_hasSphericalCode_orthoplex
+#print axioms Heldout.pos_of_hasSphericalCode_orthoplex_strict
+#print axioms Heldout.le_of_hasPacking_simplex
+#print axioms Heldout.le_of_hasPacking_orthoplex
+#print axioms Heldout.lt_of_hasPacking_orthoplex_strict
+#print axioms Heldout.grassOpt_mem_of_bracket
+#print axioms Heldout.grassBracket_orthoplex
+#print axioms Heldout.grassBracket_simplex
+#print axioms Heldout.Code.hasMixedCode_of_check
+#print axioms Heldout.Code.hasCode_of_check
+#print axioms Heldout.Code.hasBinTerCode_of_check
+#print axioms Heldout.Code.hasCWCode_of_check
+#print axioms Heldout.Vacuity.norm_e1
+#print axioms Heldout.Vacuity.inner_e1
+#print axioms Heldout.Vacuity.rankin_hyps
+#print axioms Heldout.Vacuity.rankin_unit_hyps
+#print axioms Heldout.Vacuity.card_le_two_mul_finrank_of_mem_hyps
+#print axioms Heldout.Vacuity.exists_subspace
+#print axioms Heldout.Vacuity.exists_isProjector
+#print axioms Heldout.Vacuity.span_frames_hyps
+#print axioms Heldout.Vacuity.hasSphericalCode_one
+#print axioms Heldout.Vacuity.hasSphericalCode_antipodal
+#print axioms Heldout.Vacuity.hasPacking_zero
+#print axioms Heldout.Vacuity.grassBracket_hyps
+#print axioms Heldout.Vacuity.check_hyps
+#print axioms Heldout.Vacuity.link_hyps
+#print axioms Heldout.Vacuity.checkSph_hyps
+#print axioms Heldout.Vacuity.checkCoh_hyps
+#print axioms Heldout.Vacuity.checkBall_hyps
+#print axioms Heldout.Vacuity.checkCube_hyps
+#print axioms Heldout.Vacuity.hasMixedCode_of_check_hyps
+#print axioms Heldout.Vacuity.hasCode_of_check_hyps
+#print axioms Heldout.Vacuity.hasBinTerCode_of_check_hyps
+#print axioms Heldout.Vacuity.hasCWCode_of_check_hyps
+#print axioms Heldout.Vacuity.isUniqueUpToIsometry_five_hyps
+#print axioms Heldout.Vacuity.isUniqueUpToIsometry_six_hyps
+#print axioms Heldout.Vacuity.maxRadius_of_maxMinDist_hyps
