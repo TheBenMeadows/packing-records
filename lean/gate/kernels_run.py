@@ -33,9 +33,9 @@ The checks:
                   sorry, axiom, native_decide, run_cmd, implemented_by, extern, csimp, opaque
                   and more; any symbolic link is a hit
   pristine        each package at its manifest revision with a clean git tree, the same
-                  source files and .olean files in pristine/, proj/ and LEGACY_PACKAGES
+                  source files and compiled files in pristine/, proj/ and LEGACY_PACKAGES
   deps_rebuild    the packages other than Mathlib and ProofWidgets rebuilt from source, the
-                  .olean files equal to those of the cache
+                  compiled files equal to those of the cache
   challenge_pristine  Challenge compiled in pristine/, against the fresh packages
   replay          leanchecker and lean4lean (built from LEAN4LEAN), each module of the
                   comparator's scope alone
@@ -207,12 +207,17 @@ def tree_hash(root, want):
     return {'sha256': h.hexdigest(), 'files': n}
 
 
+# The compiled files Lean loads for a module: the public .olean, and with the module system
+# the .olean.private and .olean.server parts and the compiled IR.
+COMPILED = ('.olean', '.olean.private', '.olean.server', '.ir')
+
+
 def olean_files(root):
-    """{relative path: sha256} of the .olean files of one package."""
+    """{relative path: sha256} of the compiled files (COMPILED) of one package."""
     out = {}
     for d, _, fs in os.walk(os.path.join(root, '.lake', 'build', 'lib', 'lean')):
         for f in fs:
-            if f.endswith('.olean'):
+            if f.endswith(COMPILED):
                 full = os.path.join(d, f)
                 out[os.path.relpath(full, root)] = sha_file(full)
     return out
@@ -224,7 +229,7 @@ def is_source(rel):
 
 
 def is_olean(rel):
-    return rel.startswith(os.path.join('.lake', 'build', 'lib', 'lean')) and rel.endswith('.olean')
+    return rel.startswith(os.path.join('.lake', 'build', 'lib', 'lean')) and rel.endswith(COMPILED)
 
 
 def package_hashes(pkgdir):
@@ -313,11 +318,11 @@ def strip_comments(text):
     return ''.join(out)
 
 
-def scan_tree(lean_dir, allow):
+def scan_tree(lean_dir):
     """Count each pattern in every .lean file of lean_dir outside the challenge stubs and .lake,
     and in lakefile.toml (where `leanOptions` or `moreLeanArgs` could set an option). A
     symbolic link anywhere outside .lake is a hit, since the scan and the tree hashes do not
-    follow links. Returns (counts, hits outside the allowlist, files scanned)."""
+    follow links. Returns (counts, hits, files scanned)."""
     regs = {p: re.compile((r'(?<!\w)' if p in QUALIFIED else r'(?<![\w.])') + re.escape(p)
                           + r'(?!\w)') for p in PATTERNS}
     counts, bad, files = {p: 0 for p in PATTERNS}, [], 0
@@ -342,23 +347,14 @@ def scan_tree(lean_dir, allow):
                 for p, r in regs.items():
                     if r.search(line):
                         counts[p] += 1
-                        if '%s:%s' % (rel, p) not in allow:
-                            bad.append('%s:%d:%s' % (rel, ln, p))
+                        bad.append('%s:%d:%s' % (rel, ln, p))
     return counts, bad, files
-
-
-def read_allow(path):
-    if not os.path.exists(path):
-        return set()
-    return {l.strip() for l in open(path) if l.strip() and not l.startswith('#')}
 
 
 def step_scan(r, lean_dir, name='scan'):
     t0 = time.time()
-    allow_file = os.path.join(lean_dir, 'gate', 'scan_allow.txt')
-    counts, bad, files = scan_tree(lean_dir, read_allow(allow_file))
-    return r.record(name, not bad, t0, files=files, counts=counts, hits=bad[:50],
-                    allowlist_entries=len(read_allow(allow_file)))
+    counts, bad, files = scan_tree(lean_dir)
+    return r.record(name, not bad, t0, files=files, counts=counts, hits=bad[:50])
 
 
 # Setup (network) --------------------------------------------------------------------------
@@ -485,7 +481,7 @@ def check_revs(pkgdir, revs):
 
 
 def compare_hashes(ref, other):
-    """Names of packages whose source or .olean hash differs, or that are missing."""
+    """Names of packages whose source or compiled-file hash differs, or that are missing."""
     diff = []
     for name in sorted(set(ref) | set(other)):
         a, b = ref.get(name), other.get(name)
@@ -538,7 +534,7 @@ def step_challenge_pristine(r):
 
 def step_deps_rebuild(r):
     """Rebuild the packages in REBUILD from source in a hard-linked copy of pristine/ and
-    compare each .olean of the cache (proj/ holds an unchanged copy) with the rebuilt one."""
+    compare each compiled file of the cache (proj/ holds an unchanged copy) with the rebuilt one."""
     t0 = time.time()
     sc = r.p('scratch', 'rebuild')
     shutil.rmtree(sc, ignore_errors=True)
@@ -560,7 +556,7 @@ def step_deps_rebuild(r):
                     compared={n: len(before[n]) for n in REBUILD},
                     rebuilt_not_in_cache=extra, tail=tl[-3:],
                     not_rebuilt={'mathlib': 'about 25-30 process-hours on this host at three '
-                                 'Lean processes; its .olean files are compared with the cache',
+                                 'Lean processes; its compiled files are compared with the cache',
                                  'proofwidgets': 'its build fetches or builds JavaScript'})
 
 
@@ -805,7 +801,7 @@ def tool_info(r):
     info = {'scripts': {k: v for k, v in r.s.get('tools', {}).get('scripts', {}).items()
                         if k.endswith('(as run, setup)')}, 'binaries': {}}
     for rel in ('gate/kernels_run.py', 'gen/gen_cert.py', 'gen/gen_points.py', 'comparator.json',
-                'lakefile.toml', 'lake-manifest.json', 'lean-toolchain', 'gate/scan_allow.txt'):
+                'lakefile.toml', 'lake-manifest.json', 'lean-toolchain'):
         p = os.path.join(r.p('proj'), rel)
         if os.path.exists(p):
             info['scripts'][rel] = sha_file(p)
@@ -855,19 +851,17 @@ NO_VERDICT = {124, 126, 127, 137, 143, -9, -15}
 
 
 def log_names_cell(r, logname, cell=('3_1_43', '3 1 43')):
-    """The log of a check that went red names the planted cell after its command line, next to
-    an error message."""
+    """One line of the log of a check that went red, after its command line, names the planted
+    cell and holds an error message."""
     path = r.p('logs', logname + '.log')
     if not os.path.exists(path):
         return False
-    named = err = False
     with open(path, errors='replace') as f:
         next(f, None)
         for line in f:
-            named = named or any(c in line for c in cell)
             low = line.lower()
-            err = err or any(w in low for w in ('mismatch', 'rejected', 'invalid', 'error'))
-            if named and err:
+            if any(c in line for c in cell) and \
+                    any(w in low for w in ('mismatch', 'reject', 'invalid', 'error', 'exception')):
                 return True
     return False
 
@@ -902,7 +896,7 @@ def plant_scan(r):
     target = os.path.join(base, 'Packing', 'Rankin.lean')
     orig = open(target).read()
     rel = os.path.join('Packing', 'Rankin.lean') + ':'
-    control = not any(h.startswith(rel) for h in scan_tree(base, set())[1])
+    control = not any(h.startswith(rel) for h in scan_tree(base)[1])
     lines = {'sorry': 'theorem planted : 1 = 1 := by sorry',
              'native_decide': 'theorem planted : 2 + 2 = 4 := by native_decide',
              'skipKernelTC': 'set_option debug.skipKernelTC true',
@@ -910,7 +904,7 @@ def plant_scan(r):
     for p in PATTERNS:
         line = lines.get(p, '%s planted_x' % p)
         open(target, 'w').write(orig + '\n' + line + '\n')
-        counts, bad, files = scan_tree(base, set())
+        counts, bad, files = scan_tree(base)
         mine = any(h.startswith(rel) and h.endswith(':' + p) for h in bad)
         plant_record(r, 'scan: %s added to Packing/Rankin.lean' % p, not mine, control and mine)
     open(target, 'w').write(orig)
