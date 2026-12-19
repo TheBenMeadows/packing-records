@@ -8,8 +8,10 @@ slice. Everything it reports is in /kaggle/working/out.
 
 It runs as a Kaggle script kernel with one dataset attached that holds lean.tar.gz, an archive
 of the lean/ directory. SLICE and NSLICES choose a share of the cells (every NSLICES-th cell in
-order of cost), ONLY names cells directly, and PAR is the number of Lean processes. The
-summaries of the runs are in gate/summaries/.
+order of cost), ONLY names cells directly, and PAR is the number of Lean processes. With
+NANODA the modules that passed are also checked by nanoda (gate/nanoda_run.py), which takes
+0.6 to 1.4 times as long as the Lean check (README, run record). The summaries of the runs
+are in gate/summaries/.
 """
 import csv
 import hashlib
@@ -26,6 +28,8 @@ CHECK_LISTS = False
 PIN = 'b4a2dc5c0762306246ef0c3710776bc00135240a'
 PAR = 4
 ONLY = []  # module names such as 'S_25_971': check these cells instead of a slice
+NANODA = False  # also check the passing modules with nanoda (gate/nanoda_run.py), slow
+RUST = '1.100.1'
 
 W = '/kaggle/working'
 REPO = W + '/repo'
@@ -188,6 +192,32 @@ def check_lists():
     return {f: before[f] == after[f] for f in keep}
 
 
+def nanoda(ok):
+    """Build nanoda and lean4export at the commits pinned in gate/nanoda_build.sh, check the
+    modules that passed with nanoda, and run the planted-change control on one Grassmannian
+    module of the slice."""
+    sh('curl -sSf https://sh.rustup.rs -o %s/rustup.sh && sh %s/rustup.sh -y --no-modify-path '
+       '--profile minimal --default-toolchain %s > /dev/null' % (W, W, RUST))
+    ENV['PATH'] = os.path.expanduser('~/.cargo/bin') + ':' + ENV['PATH']
+    built = out('bash gate/nanoda_build.sh %s/nanoda-tools' % W, cwd=LEAN)
+    tools = '\n'.join(built.split('\n')[-2:])
+    for line in tools.split('\n'):
+        key, rest = line.split('=', 1)
+        ENV[key] = rest.split()[0]
+    ENV['OUT'] = OUT + '/nanoda'
+    open(W + '/nanoda_modules.txt', 'w').write('\n'.join(sorted(ok)) + '\n')
+    sh('python3 -I gate/nanoda_run.py plan --modules %s/nanoda_modules.txt' % W, cwd=LEAN)
+    sh('python3 -I gate/nanoda_run.py run --par %d' % max(1, PAR // 2), cwd=LEAN)
+    sh('python3 -I gate/nanoda_run.py summary', cwd=LEAN)
+    res = json.load(open(OUT + '/nanoda/summary.json'))
+    res['tools'] = tools
+    grass = sorted(m for m in ok if m.startswith('C_'))
+    if grass:
+        c = sh('python3 -I gate/nanoda_run.py control %s' % grass[0], check=False, cwd=LEAN)
+        res['control'] = {'module': grass[0], 'passed': c.returncode == 0}
+    return res
+
+
 def main():
     summary = {'slice': SLICE, 'nslices': NSLICES, 'limit': LIMIT, 'pin': PIN,
                'only': len(ONLY), 'par': PAR}
@@ -216,6 +246,8 @@ def main():
     summary['failures'] = [r[0] for r in rows if r[1] != 'ok']
     summary['check_seconds'] = round(sum(int(r[3]) for r in rows) / 1000)
     summary['derived'] = derive(ok)
+    if NANODA:
+        summary['nanoda'] = nanoda(ok)
     summary['wall_seconds'] = round(time.time() - T0)
     json.dump(summary, open(OUT + '/summary.json', 'w'), indent=1)
     print(json.dumps(summary, indent=1), flush=True)
