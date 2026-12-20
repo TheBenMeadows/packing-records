@@ -1,6 +1,6 @@
 name = "packing"
 version = "0.1.0"
-defaultTargets = ["Packing"]
+defaultTargets = ["Packing", "Heldout"]
 
 [[require]]
 name = "mathlib"
@@ -24,6 +24,17 @@ name = "PackingCube10"
 # Trusted statement of the ten-point theorem for `lake comparator --config comparator_cube10.json`.
 [[lean_lib]]
 name = "ChallengeCube10"
+
+# A held-out copy of the headline statements and definitions, which fails to compile if the
+# library's differ (Heldout.lean), and configurations that meet their hypotheses (Vacuity.lean).
+[[lean_lib]]
+name = "Heldout"
+roots = ["Heldout", "Vacuity"]
+
+# The ten-point theorem against the held-out definitions. Needs PackingCube10, so `lake build`
+# leaves it out: build with `lake build HeldoutCube10`.
+[[lean_lib]]
+name = "HeldoutCube10"
 
 # Trusted statements for `lake comparator`: Mathlib only, definitions copied from Packing,
 # every theorem closed with `sorry`. Read these files to check what is proved.
