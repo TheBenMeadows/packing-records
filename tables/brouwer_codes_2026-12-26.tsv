@@ -1,0 +1,47 @@
+# Facts extracted from A. E. Brouwer's code tables (https://aeb.win.tue.nl/codes/), read 2026-12-26T19:40Z: ternary-1.html, quaternary-1.html, 5ary-1.html and 23codes.html (unrestricted codes A_q(n,d) and mixed binary/ternary codes N(m,n,d)), Andw.html (binary constant-weight codes A(n,d,w), Last-Modified 2026-12-26 18:24:01 GMT).
+# Columns: table, cell, lower bound the table printed before our first email for the cell (before), where that number comes from (before_source), upper bound read 2026-12-26 (upper; empty where the page prints none, as in the d = 4 table), lower bound read 2026-12-26 (lower_2026-12-26), and the table's label for the cell read 2026-12-26 (credit_2026-12-26; constant-weight page only).
+# before_source: "page <UTC time>" is our own read of the page before the email; "email <date>" is the value our email to the keeper quoted from the table that day (the 14 cells of version 1.7 keep the source given in tables/brouwer_codes_2026-11-28.tsv).
+table	cell	before	before_source	upper	lower_2026-12-26	credit_2026-12-26
+brouwer-codes	A3-12-5	729	email 2026-12-21	1557	729	
+brouwer-codes	A3-15-10	27	page 2026-11-20T14:01:14Z	39	31	
+brouwer-codes	A3-15-5	7929	email 2026-12-12	29213	10206	
+brouwer-codes	A3-16-11	18	email 2026-11-22	27	27	
+brouwer-codes	A3-16-5	19683	email 2026-12-21	77217	19683	
+brouwer-codes	A4-12-7	256	page 2026-11-20T14:01:15Z	1167	384	
+brouwer-codes	A4-12-8	128	page 2026-11-20T14:01:15Z	240	145	
+brouwer-codes	A5-9-5	893	email 2026-11-22	2152	905	
+brouwer-codes	A5-9-6	157	email 2026-11-23	325	166	
+brouwer-codes	N-10-4-5	235	email 2026-12-21	390	235	
+brouwer-codes	N-2-10-7	36	email 2026-12-21	56	36	
+brouwer-codes	N-2-12-8	75	email 2026-12-21	134	75	
+brouwer-codes	N-3-10-5	736	email 2026-12-21	1519	736	
+brouwer-codes	N-3-11-7	108	email 2026-12-21	288	108	
+brouwer-codes	N-4-10-7	84	email 2026-11-22	224	86	
+brouwer-codes	N-9-4-4	573	email 2026-12-21	768	573	
+brouwer-cw	21-6-7	570	email 2026-12-01	828	571	Mea (Benjamin Meadows)
+brouwer-cw	22-10-11	46	email 2026-12-01	79	48	Mea (Benjamin Meadows)
+brouwer-cw	22-10-9	35	email 2026-12-01	51	36	Mea (Benjamin Meadows)
+brouwer-cw	23-4-9	41413	email 2026-12-12		41413	p (using partitions.)
+brouwer-cw	25-10-12	141	page 2026-11-27T18:39:11Z	157	157	
+brouwer-cw	25-6-11	8817	email 2026-12-23	24630	8818	Ban (Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.)
+brouwer-cw	25-6-9	4260	email 2026-12-23	12620	4260	sb (shortened code (from code of length n+1 and weight w))
+brouwer-cw	26-10-12	213	page 2026-11-27T18:39:11Z	691	214	Mea (Benjamin Meadows)
+brouwer-cw	26-12-11	41	email 2026-12-01	66	42	Mea (Benjamin Meadows)
+brouwer-cw	26-6-11	13887	email 2026-12-23	42017	13887	Smi (Warren Smith)
+brouwer-cw	26-8-11	2044	email 2026-12-01	5208	2049	Mea (Benjamin Meadows)
+brouwer-cw	26-8-12	3108	email 2026-12-21	6741	3111	Ban (Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.)
+brouwer-cw	26-8-9	890	email 2026-12-12	1901	890	E (William Echols, arXiv:2608.13906 (with 126 new codes))
+brouwer-cw	27-10-13	425	email 2026-11-28	1406	427	Mea (Benjamin Meadows)
+brouwer-cw	27-8-12	3374	page 2026-11-27T18:39:11Z	10460	3518	Joy (Colby Joyes, emails 2026-12-15,18,26 with 2+3+11 codes.)
+brouwer-cw	27-8-13	4094	email 2026-12-22	11897	4094	Nu (Kari J. Nurmela, Markku K. Kaikkonen & Patric R. J. Östergård)
+brouwer-cw	27-8-8	777	page 2026-11-27T18:39:11Z	1252	780	Mea (Benjamin Meadows)
+brouwer-cw	28-10-14	817	email 2026-11-28	2628	828	Mea (Benjamin Meadows)
+brouwer-cw	28-8-11	3842	email 2026-12-23	11896	3842	Fra (Thibaud Francony, email 2026-12-07, with 4 new codes.)
+brouwer-cw	28-8-12	4962	email 2026-12-21	17008	4962	Pl (Pliny the Liberator (elder-plinius))
+brouwer-cw	29-10-8	96	page 2026-11-27T18:39:11Z	203	98	Mea (Benjamin Meadows)
+brouwer-cw	29-4-5	4491	email 2026-11-28		4539	Mea (Benjamin Meadows)
+brouwer-cw	29-6-6	1205	page 2026-11-27T18:39:11Z	1459	1207	Mea (Benjamin Meadows)
+brouwer-cw	30-10-10	373	email 2026-12-12	1569	373	Cha (Jiang Chang)
+brouwer-cw	30-12-9	44	page 2026-11-26T19:58Z	74	45	Mea (Benjamin Meadows)
+brouwer-cw	31-14-14	66	email 2026-12-01	167	75	Mea (Benjamin Meadows)
+brouwer-cw	75-14-8	89	email 2026-12-12 (no lower bound printed for the cell; 89 from A(72,14,8))	93	90	Mea (Benjamin Meadows)
