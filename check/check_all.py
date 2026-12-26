@@ -39,7 +39,7 @@ the keep rules hold on exact rationals:
                    are at Hamming distance >= d (so they are distinct), the word
                    count is the recorded value, it exceeds the lower bound the
                    table printed before our email and is at most the listed upper
-                   bound (tables/brouwer_codes_2026-11-28.tsv)
+                   bound (tables/brouwer_codes_2026-12-26.tsv)
 Every row's status is accepted, pending or not listed (at the table's keeper).
 Rows are checked in parallel, one process per CPU; CHECK_WORKERS=<n> sets the
 number of processes (1 = no subprocesses).
@@ -62,9 +62,9 @@ import exact  # noqa: E402
 E7, E8, E10 = Fraction(1, 10 ** 7), Fraction(1, 10 ** 8), Fraction(1, 10 ** 10)
 TOL = Decimal('1e-35')
 HSAFE = Decimal('1e-40')
-EXPECTED = {'grassmannian': 1675, 'game-of-sloanes': 52, 'packomania-hsp4': 152, 'packomania-hsp5': 198,
+EXPECTED = {'grassmannian': 1675, 'game-of-sloanes': 53, 'packomania-hsp4': 152, 'packomania-hsp5': 198,
             'packomania-hsp6': 161, 'packomania-scu': 239, 'cohn-harmonic': 44, 'spherical-codes': 5107, 'thomson': 1,
-            'brouwer-codes': 7, 'brouwer-cw': 7}
+            'brouwer-codes': 16, 'brouwer-cw': 27}
 FOLDERS = ('grassmannian', 'game-of-sloanes', 'packomania-hsp4', 'packomania-hsp5', 'packomania-hsp6',
            'packomania-scu', 'cohn-harmonic',
            'spherical-codes', 'thomson', 'brouwer-codes', 'brouwer-cw')
@@ -119,7 +119,7 @@ def harmonic_table(read=''):
 
 def codes_table(read=''):
     """Brouwer's code tables: one row per (table, cell) of brouwer-codes and brouwer-cw."""
-    return {(r['table'], r['cell']): r for r in tsv('brouwer_codes_2026-11-28.tsv')}
+    return {(r['table'], r['cell']): r for r in tsv('brouwer_codes_2026-12-26.tsv')}
 
 
 def code_shape(tab, cell):
