@@ -63,9 +63,10 @@ REPO_URL = 'https://github.com/TheBenMeadows/packing-records'
 CELLS_G = ['3-1-43']
 CELLS_P = ['game-of-sloanes:3-24', 'spherical-codes:6-138', 'packomania-hsp4:30',
            'packomania-hsp5:39', 'packomania-hsp6:16', 'packomania-scu:135']
-REBUILD = {'batteries': ['Batteries'], 'Qq': ['Qq'], 'aesop': ['Aesop'],
-           'plausible': ['Plausible'], 'importGraph': ['ImportGraph'],
-           'LeanSearchClient': ['LeanSearchClient']}
+REBUILD = ['batteries', 'Qq', 'aesop', 'plausible', 'importGraph', 'LeanSearchClient']
+# Free disk an export must find before it starts: the solution export is about 6.5 GB, and a
+# full disk stops every other job on the host.
+EXPORT_MIN_FREE_GB = 16
 PATTERNS = ['sorry', 'admit', 'axiom', 'native_decide', 'run_cmd', 'run_tac', 'run_elab',
             'implemented_by', 'extern', 'csimp', 'opaque', 'unsafe', 'ofReduceBool',
             'ofReduceNat', 'trustCompiler', 'skipKernelTC', 'byAsSorry', '#eval', '#exit',
@@ -221,6 +222,13 @@ def olean_files(root):
                 full = os.path.join(d, f)
                 out[os.path.relpath(full, root)] = sha_file(full)
     return out
+
+
+def module_names(files):
+    """Module names of the .olean files among the relative paths `files`."""
+    lib = os.path.join('.lake', 'build', 'lib', 'lean') + os.sep
+    return sorted(f[len(lib):-len('.olean')].replace(os.sep, '.') for f in files
+                  if f.startswith(lib) and f.endswith('.olean'))
 
 
 def is_source(rel):
@@ -534,7 +542,10 @@ def step_challenge_pristine(r):
 
 def step_deps_rebuild(r):
     """Rebuild the packages in REBUILD from source in a hard-linked copy of pristine/ and
-    compare each compiled file of the cache (proj/ holds an unchanged copy) with the rebuilt one."""
+    compare each compiled file of the cache (proj/ holds an unchanged copy) with the rebuilt one.
+    The targets are the modules the cache holds, by name: a library can hold modules that no
+    cached module imports, which the cache leaves out, and any file the rebuild makes beyond the
+    cache's fails the step."""
     t0 = time.time()
     sc = r.p('scratch', 'rebuild')
     shutil.rmtree(sc, ignore_errors=True)
@@ -543,7 +554,7 @@ def step_deps_rebuild(r):
     before = {n: olean_files(os.path.join(cache, n)) for n in REBUILD}
     for n in REBUILD:
         shutil.rmtree(os.path.join(pk, n, '.lake', 'build'), ignore_errors=True)
-    targets = ' '.join('@%s/%s' % (n, lib) for n, libs in REBUILD.items() for lib in libs)
+    targets = ' '.join('@%s/+%s' % (n, m) for n in REBUILD for m in module_names(before[n]))
     r.wait_slot(r.max_lean)
     rc, sec, tl = r.sh('deps_rebuild', 'lake build %s' % targets, cwd=sc)
     after = {n: olean_files(os.path.join(pk, n)) for n in REBUILD}
@@ -554,7 +565,9 @@ def step_deps_rebuild(r):
     ok = rc == 0 and not diff and not any(extra.values()) and all(before.values())
     return r.record('deps_rebuild', ok, t0, rc=rc, differ=diff[:20],
                     compared={n: len(before[n]) for n in REBUILD},
-                    rebuilt_not_in_cache=extra, tail=tl[-3:],
+                    rebuilt_not_in_cache=extra, extra_files=sorted('%s/%s' % (n, f) for n in REBUILD
+                                                                    for f in set(after[n]) - set(before[n]))[:20],
+                    tail=tl[-3:],
                     not_rebuilt={'mathlib': 'about 25-30 process-hours on this host at three '
                                  'Lean processes; its compiled files are compared with the cache',
                                  'proofwidgets': 'its build fetches or builds JavaScript'})
@@ -689,6 +702,10 @@ def step_export(r, proj, tag='', mods=('Challenge', 'Solution')):
     for mod in mods:
         out = r.p('exports', '%s%s.ndjson' % (mod.lower(), tag))
         r.wait_slot(1)
+        free = shutil.disk_usage(r.p('exports')).free / 2**30
+        if free < EXPORT_MIN_FREE_GB:
+            raise Stop('%.1f GB free before the export of %s%s, %d GB needed'
+                       % (free, mod, tag, EXPORT_MIN_FREE_GB))
         rc, sec, tl = r.sh('export_%s%s' % (mod, tag), 'lake env leanexport %s' % mod, cwd=proj,
                            stdout=out)
         if rc:

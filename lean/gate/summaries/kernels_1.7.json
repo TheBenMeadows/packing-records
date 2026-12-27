@@ -1,16 +1,16 @@
 {
- "note": "Written by gate/kernels_run.py on 2026-12-13 to 2026-12-15; for publication the work directory is shown as WORK, the earlier runs' package directory as LEGACY_PACKAGES, and the host name is removed. Nothing else is changed.",
+ "note": "Written by gate/kernels_run.py on 2026-12-18 to 2026-12-21; for publication the work directory is shown as WORK, the toolchain directory as LEAN_TC, the earlier runs' package directory as LEGACY_PACKAGES, and the host name is removed. Nothing else is changed.",
  "exports": {
   "Challenge": {
    "bytes": 6258915778,
    "path": "WORK/exports/challenge.ndjson",
-   "seconds": 833.4,
+   "seconds": 3266.9,
    "sha256": "b7160a14169070b42e63f5f55954d07bf16d214e0c1c90b7494a08bb4b9ba9fe"
   },
   "Solution": {
    "bytes": 6457937951,
    "path": "WORK/exports/solution.ndjson",
-   "seconds": 873.5,
+   "seconds": 3276.2,
    "sha256": "69fdd92441dfa53bac485927d83621f564104c18b45021315188b3825037b4ed"
   }
  },
@@ -18,7 +18,7 @@
   "Solution": {
    "bytes": 6457937951,
    "path": "WORK/exports/solution_bad.ndjson",
-   "seconds": 866.8,
+   "seconds": 2799.6,
    "sha256": "694e3ca7fa2e72aa1b638b08bb4cf626029719a37480943e0dc2413e6e5cd89b"
   }
  },
@@ -39,8 +39,8 @@
   },
   "LeanSearchClient": {
    "olean": {
-    "files": 4,
-    "sha256": "f43dddfce7b30589f28b09f8532bdfea8c5b055744dbe4d8771049433a04c5b0"
+    "files": 16,
+    "sha256": "89ea160f1520cdb41a6feda9fedb549c76346934ec72a89e1dfa6459e26853bd"
    },
    "source": {
     "files": 15,
@@ -49,8 +49,8 @@
   },
   "Qq": {
    "olean": {
-    "files": 14,
-    "sha256": "22eb2d30c3ef3f290b9e55fcfebbe08862250a9d42649c1df3c6c03d42312cfc"
+    "files": 56,
+    "sha256": "3b978d9b0c7df592f907e0739009aa40377dc6cc57053d257497f531f95d8828"
    },
    "source": {
     "files": 35,
@@ -59,8 +59,8 @@
   },
   "aesop": {
    "olean": {
-    "files": 132,
-    "sha256": "15f440f550ec3ee185e404cc1eb0cbf5d5ed91e685f3755db007d95a0ed0da52"
+    "files": 528,
+    "sha256": "2bd8051dc8f47c5415b5be37e81ef96f0cd86f146f4adc8e144ceed624f5a454"
    },
    "source": {
     "files": 258,
@@ -69,18 +69,18 @@
   },
   "batteries": {
    "olean": {
-    "files": 195,
-    "sha256": "2dacc9ae6cd86856a10b3ff268b06e9338443e33395b882a5662921f66a5d93c"
+    "files": 780,
+    "sha256": "b9cf4eff9bde45c1145b81e92e73abda8c0009246d05e2cea9a4dda389244959"
    },
    "source": {
-    "files": 299,
-    "sha256": "f995445f758da040bd174f07b934cab619326c0bca7a0b3685a4eff6ad415ddc"
+    "files": 300,
+    "sha256": "64b541fdef1de80148592a192a3450759c431e9ce2d551dda0852acc39cb4365"
    }
   },
   "importGraph": {
    "olean": {
-    "files": 35,
-    "sha256": "a0800ca4ef0b3394f2c0cb8e749f1e33dd9ea5440ece7aae808781d96ae9e3c7"
+    "files": 140,
+    "sha256": "1ac18f777c38929c2f156ea0020461abf4c4b16b84f7c2fcf7faa8566e10b080"
    },
    "source": {
     "files": 105,
@@ -89,8 +89,8 @@
   },
   "mathlib": {
    "olean": {
-    "files": 8643,
-    "sha256": "590569424d01c7283e4cd22bf0769be27ec6cb0c7379ab14b978c2dc15cab3c0"
+    "files": 34572,
+    "sha256": "aedca208e16a0600689bdc0bfe832cd73e897b183da2cb31221209ea27961ff5"
    },
    "source": {
     "files": 9397,
@@ -99,8 +99,8 @@
   },
   "plausible": {
    "olean": {
-    "files": 13,
-    "sha256": "e8371a46f61b562cbe081b24d2ba4a3cc043a86fd3b3c35bba3368fed0e9866c"
+    "files": 52,
+    "sha256": "2153b90a585b6756bb56e9e1ccff59dddbe5607adde0a47225caee0567ca20ea"
    },
    "source": {
     "files": 35,
@@ -109,8 +109,8 @@
   },
   "proofwidgets": {
    "olean": {
-    "files": 13,
-    "sha256": "7eab9cd7f8ed7b228abb61ad4081ce434f91d192ac0a35a17cb3a4a5fb4f7cf4"
+    "files": 52,
+    "sha256": "2534d358132f589a76b1fee669449fe2116ef5c0e77f62796a3a79dd0b8bbfbc"
    },
    "source": {
     "files": 111,
@@ -124,130 +124,182 @@
    "file": "Packing/Cert/Cells/C_3_1_43.lean"
   },
   "comparator: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "export kernel con_leche: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "export kernel con_ron: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "export kernel lean4lean: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "export kernel lean_default: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "export kernel lean_paranoid: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "export_kernels_each": {
    "con_leche": {
+    "names_the_cell": true,
     "rc": 1,
     "went_red": true
    },
    "con_ron": {
+    "names_the_cell": true,
     "rc": 1,
     "went_red": true
    },
    "lean4lean": {
+    "names_the_cell": true,
     "rc": 1,
     "went_red": true
    },
    "lean_default": {
+    "names_the_cell": true,
     "rc": 1,
     "went_red": true
    },
    "lean_paranoid": {
+    "names_the_cell": true,
     "rc": 1,
     "went_red": true
    }
   },
   "pristine: one byte of mathlib/.lake/build/lib/lean/Mathlib/Order/Basic.olean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "pristine: one byte of mathlib/Mathlib/Order/Basic.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "replay lean4lean: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "replay leanchecker: wrong 3-1-43 certificate": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: #eval added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: #exit added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: admit added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: axiom added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
+  },
+  "scan: builtin_initialize added to Packing/Rankin.lean": {
+   "check_went_red": true,
+   "for_the_planted_change": true
+  },
+  "scan: byAsSorry added to Packing/Rankin.lean": {
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: csimp added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: extern added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: implemented_by added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: initialize added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
+  },
+  "scan: leanOptions added to Packing/Rankin.lean": {
+   "check_went_red": true,
+   "for_the_planted_change": true
+  },
+  "scan: moreLeanArgs added to Packing/Rankin.lean": {
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: native_decide added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: ofReduceBool added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: ofReduceNat added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: opaque added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: run_cmd added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: run_elab added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: run_tac added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: skipKernelTC added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: sorry added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: trustCompiler added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "scan: unsafe added to Packing/Rankin.lean": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "unchanged: a newline added to Packing/Rankin.lean in proj/": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   },
   "unchanged: a newline added to Packing/Rankin.lean in repo/": {
-   "check_went_red": true
+   "check_went_red": true,
+   "for_the_planted_change": true
   }
  },
  "proj_tree_before": {
-  "files": 254,
-  "sha256": "7c8ad9ad9d1da4998aebbdfdb20e0a9d61de434c25aeb7e9769e34072dcf3bf1"
+  "files": 260,
+  "sha256": "d652434d00faefcc8ea6fadf06c3d2093c77017b009e938a880a352dbc541e86"
  },
  "steps": {
   "build": {
    "peak_kernel_processes": 3,
    "rc": 0,
-   "seconds": 8.0,
+   "seconds": 43.0,
    "status": "pass",
    "tail": [
     "warning: Challenge/Cert/Cells.lean:27:8: declaration uses `sorry`",
@@ -258,27 +310,27 @@
   },
   "challenge_pristine": {
    "rc": 0,
-   "seconds": 110.0,
+   "seconds": 533.5,
    "status": "pass",
    "tail": [
     "warning: Challenge/Cert/Cells.lean:30:8: declaration uses `sorry`",
-    "\u2714 [9092/9093] Built Challenge (7.5s)",
+    "\u2714 [9092/9093] Built Challenge (31s)",
     "Build completed successfully (9093 jobs)."
    ]
   },
   "comparator": {
    "config_sha256": "7e731d35e03280c3f45ec10385c3405fb817da4a78e2a04ffe337edfe366853d",
    "rc": 0,
-   "seconds": 21737.4,
+   "seconds": 43903.8,
    "status": "pass",
    "tail": [
-    "[anonymous]:thmDecl commHopfAlgCatEquivCogrpCommAlgCat_unitIso_hom_app: lean4lean took 2472",
-    "[anonymous]:thmDecl commBialgCatEquivComonCommAlgCat_counitIso_hom_app: lean4lean took 1114",
-    "[anonymous]:thmDecl commBialgCatEquivComonCommAlgCat_counitIso_inv_app: lean4lean took 1335",
-    "[anonymous]:thmDecl CartanMatrix.E_det: lean4lean took 1078",
-    "[anonymous]:thmDecl ModuleCat.depth_min_snd_trd_add_one_le_fst_right: lean4lean took 1028",
-    "[anonymous]:thmDecl QuadraticModuleCat.hom_hom_associator: lean4lean took 1800",
-    "[anonymous]:thmDecl QuadraticModuleCat.hom_inv_associator: lean4lean took 1985",
+    "[anonymous]:thmDecl ModuleCat.depth_min_snd_trd_add_one_le_fst_right: lean4lean took 1593",
+    "[anonymous]:thmDecl LinearMap.rTensor_tensor: lean4lean took 3267",
+    "[anonymous]:thmDecl QuadraticModuleCat.hom_hom_associator: lean4lean took 9446",
+    "[anonymous]:thmDecl groupHomology.\u03b4\u2081_apply: lean4lean took 1124",
+    "[anonymous]:thmDecl AlgEquiv.isSeparablyGenerated: lean4lean took 1167",
+    "[anonymous]:thmDecl QuadraticModuleCat.hom_inv_associator: lean4lean took 3909",
+    "[anonymous]:thmDecl CategoryTheory.Sheaf.instSubsingletonHHAddNatOfNat: lean4lean took 1415",
     "checked 713077 declarations",
     "lean4lean kernel accepts the solution",
     "Running Lean default kernel on solution",
@@ -288,16 +340,17 @@
   },
   "deps_rebuild": {
    "compared": {
-    "LeanSearchClient": 4,
-    "Qq": 14,
-    "aesop": 132,
-    "batteries": 195,
-    "importGraph": 35,
-    "plausible": 13
+    "LeanSearchClient": 16,
+    "Qq": 56,
+    "aesop": 528,
+    "batteries": 780,
+    "importGraph": 140,
+    "plausible": 52
    },
    "differ": [],
+   "extra_files": [],
    "not_rebuilt": {
-    "mathlib": "about 25-30 process-hours on this host at three Lean processes; its .olean files are compared with the cache",
+    "mathlib": "about 25-30 process-hours on this host at three Lean processes; its compiled files are compared with the cache",
     "proofwidgets": "its build fetches or builds JavaScript"
    },
    "rc": 0,
@@ -306,15 +359,15 @@
     "Qq": 0,
     "aesop": 0,
     "batteries": 0,
-    "importGraph": 9,
+    "importGraph": 0,
     "plausible": 0
    },
-   "seconds": 241.7,
+   "seconds": 992.6,
    "status": "pass",
    "tail": [
-    "\u2714 [418/420] Built Aesop.Main (1.9s)",
-    "\u2714 [419/420] Built Aesop (811ms)",
-    "Build completed successfully (420 jobs)."
+    "\u2714 [404/405] Built ImportGraph.Tools.FindHome (15s)",
+    "\u2714 [405/405] Built ImportGraph.Tools (3.0s)",
+    "Build completed successfully (405 jobs)."
    ]
   },
   "export": {
@@ -322,17 +375,17 @@
     "Challenge": {
      "bytes": 6258915778,
      "path": "WORK/exports/challenge.ndjson",
-     "seconds": 833.4,
+     "seconds": 3266.9,
      "sha256": "b7160a14169070b42e63f5f55954d07bf16d214e0c1c90b7494a08bb4b9ba9fe"
     },
     "Solution": {
      "bytes": 6457937951,
      "path": "WORK/exports/solution.ndjson",
-     "seconds": 873.5,
+     "seconds": 3276.2,
      "sha256": "69fdd92441dfa53bac485927d83621f564104c18b45021315188b3825037b4ed"
     }
    },
-   "seconds": 1774.6,
+   "seconds": 6801.7,
    "status": "pass"
   },
   "export_bad": {
@@ -340,11 +393,11 @@
     "Solution": {
      "bytes": 6457937951,
      "path": "WORK/exports/solution_bad.ndjson",
-     "seconds": 866.8,
+     "seconds": 2799.6,
      "sha256": "694e3ca7fa2e72aa1b638b08bb4cf626029719a37480943e0dc2413e6e5cd89b"
     }
    },
-   "seconds": 900.0,
+   "seconds": 2901.0,
    "status": "pass"
   },
   "export_kernels": {
@@ -352,53 +405,52 @@
    "kernels": {
     "con_leche": {
      "rc": 0,
-     "seconds": 1649.7,
+     "seconds": 2025.1,
      "tail": [
-      "+ unshare -n --map-current-user bash -c 'con-leche --verified --jobs=3 WORK/exports/solution.ndjson'",
+      "+ unshare -n --map-current-user bash -c 'LEAN_TC/bin/con-leche --verified --jobs=3 WORK/exports/solution.ndjson'",
       "con-leche: accepted 713080 declarations (--verified)"
      ]
     },
     "con_ron": {
      "rc": 0,
-     "seconds": 851.8,
+     "seconds": 1074.5,
      "tail": [
-      "+ unshare -n --map-current-user bash -c 'con-ron --verified --jobs=3 WORK/exports/solution.ndjson'",
+      "+ unshare -n --map-current-user bash -c 'LEAN_TC/bin/con-ron --verified --jobs=3 WORK/exports/solution.ndjson'",
       "con-ron: accepted 713080 declarations (--verified)"
      ]
     },
     "lean4lean": {
      "rc": 0,
-     "seconds": 7720.5,
+     "seconds": 10786.9,
      "tail": [
-      "[anonymous]:thmDecl QuadraticModuleCat.hom_hom_associator: lean4lean took 2011",
-      "[anonymous]:thmDecl QuadraticModuleCat.hom_inv_associator: lean4lean took 2083",
+      "[anonymous]:thmDecl QuadraticModuleCat.hom_hom_associator: lean4lean took 2798",
+      "[anonymous]:thmDecl QuadraticModuleCat.hom_inv_associator: lean4lean took 4341",
       "checked 713077 declarations"
      ]
     },
     "lean_default": {
      "rc": 0,
-     "seconds": 6419.5,
+     "seconds": 32020.0,
      "tail": [
-      "+ unshare -n --map-current-user bash -c 'leanchecker --from-export WORK/exports/solution.ndjson'",
+      "+ unshare -n --map-current-user bash -c 'LEAN_TC/bin/leanchecker --from-export WORK/exports/solution.ndjson'",
       "Lean default kernel accepts the solution"
      ]
     },
     "lean_paranoid": {
      "rc": 0,
-     "seconds": 8070.8,
+     "seconds": 26724.0,
      "tail": [
-      "+ unshare -n --map-current-user bash -c 'leanchecker-paranoid --from-export WORK/exports/solution.ndjson'",
+      "+ unshare -n --map-current-user bash -c 'LEAN_TC/bin/leanchecker-paranoid --from-export WORK/exports/solution.ndjson'",
       "Lean default kernel accepts the solution"
      ]
     }
    },
-   "rederived": true,
-   "seconds": 26445.1,
+   "seconds": 72634.7,
    "status": "pass"
   },
   "gen_cells": {
    "rc": 0,
-   "seconds": 0.5,
+   "seconds": 1.8,
    "status": "pass",
    "tail": [
     "+ unshare -n --map-current-user bash -c 'python3 -I gen/gen_cert.py 3-1-43 && python3 -I gen/gen_points.py game-of-sloanes:3-24 spherical-codes:6-138 packomania-hsp4:30 packomania-hsp5:39 packomania-hsp6:16 packomania-scu:135 && rm -rf WORK/proj/Packing/Cert/Cells && cp -a Packing/Cert/Cells WORK/proj/Packing/Cert/Cells'"
@@ -411,17 +463,17 @@
     "OSError: [Errno 101] Network is unreachable"
    ],
    "outside_connects": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "status": "pass"
   },
   "plant_cell_build": {
    "peak_kernel_processes": 1,
    "rc": 0,
-   "seconds": 31.8,
+   "seconds": 78.6,
    "status": "pass",
    "tail": [
     "  i\u0335f\u0335_\u0335p\u0335o\u0335s\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332l\u0332e\u0332f\u0332t\u0332",
-    "\u2714 [9099/9100] Built Solution (16s)",
+    "\u2714 [9099/9100] Built Solution (28s)",
     "Build completed successfully (9100 jobs)."
    ],
    "targets": "Packing.Cert.Cells.C_3_1_43 Solution"
@@ -429,7 +481,7 @@
   "plant_comparator": {
    "config_sha256": "7e731d35e03280c3f45ec10385c3405fb817da4a78e2a04ffe337edfe366853d",
    "rc": 1,
-   "seconds": 16296.8,
+   "seconds": 25019.1,
    "status": "fail",
    "tail": [
     "  [Error pretty printing expression: Unknown constant `ident`. Falling back to raw printer.]",
@@ -457,23 +509,23 @@
    "kernels": {
     "con_leche": {
      "rc": 1,
-     "seconds": 1371.8,
+     "seconds": 1823.8,
      "tail": [
-      "+ unshare -n --map-current-user bash -c 'con-leche --verified --jobs=3 WORK/exports/solution_bad.ndjson'",
-      "con-leche: invalid: application type mismatch [at theorem Packing.Cert.Cells.ok_3_1_43._proof_1_1, fold position 559355] (--verified) t=1371.1s"
+      "+ unshare -n --map-current-user bash -c 'LEAN_TC/bin/con-leche --verified --jobs=3 WORK/exports/solution_bad.ndjson'",
+      "con-leche: invalid: application type mismatch [at theorem Packing.Cert.Cells.ok_3_1_43._proof_1_1, fold position 559355] (--verified) t=1823.2s"
      ]
     },
     "con_ron": {
      "rc": 1,
-     "seconds": 641.8,
+     "seconds": 976.5,
      "tail": [
-      "+ unshare -n --map-current-user bash -c 'con-ron --verified --jobs=3 WORK/exports/solution_bad.ndjson'",
-      "con-ron: rejected: application type mismatch [at theorem Packing.Cert.Cells.ok_3_1_43._proof_1_1, fold position 559355] (--verified) t=641.566s"
+      "+ unshare -n --map-current-user bash -c 'LEAN_TC/bin/con-ron --verified --jobs=3 WORK/exports/solution_bad.ndjson'",
+      "con-ron: rejected: application type mismatch [at theorem Packing.Cert.Cells.ok_3_1_43._proof_1_1, fold position 559355] (--verified) t=976.193s"
      ]
     },
     "lean4lean": {
      "rc": 1,
-     "seconds": 4951.5,
+     "seconds": 7339.4,
      "tail": [
       "but function has type",
       "  [Error pretty printing expression: Unknown constant `ident`. Falling back to raw printer.]",
@@ -482,7 +534,7 @@
     },
     "lean_default": {
      "rc": 1,
-     "seconds": 3841.9,
+     "seconds": 11156.9,
      "tail": [
       "but function has type",
       "  Eq (Decidable.decide (Eq (Packing.Cert.check 3 1 43 1469199245 Packing.Cert.Cells.c_3_1_43) Bool.true)) Bool.true \u2192",
@@ -491,7 +543,7 @@
     },
     "lean_paranoid": {
      "rc": 1,
-     "seconds": 5203.5,
+     "seconds": 11470.3,
      "tail": [
       "  Eq.{1} Bool Bool.true Bool.true",
       "but function has type",
@@ -499,7 +551,7 @@
      ]
     }
    },
-   "seconds": 16012.8,
+   "seconds": 32769.1,
    "status": "fail"
   },
   "plant_pristine_lean": {
@@ -511,20 +563,20 @@
    "legacy": "LEGACY_PACKAGES",
    "olean_files": {
     "Cli": 0,
-    "LeanSearchClient": 4,
-    "Qq": 14,
-    "aesop": 132,
-    "batteries": 195,
-    "importGraph": 35,
-    "mathlib": 8643,
-    "plausible": 13,
-    "proofwidgets": 13
+    "LeanSearchClient": 16,
+    "Qq": 56,
+    "aesop": 528,
+    "batteries": 780,
+    "importGraph": 140,
+    "mathlib": 34572,
+    "plausible": 52,
+    "proofwidgets": 52
    },
    "packages": 9,
    "revisions_or_dirty": [
     "mathlib head=56a005855ea1 dirty=1"
    ],
-   "seconds": 38.7,
+   "seconds": 221.8,
    "status": "fail"
   },
   "plant_pristine_olean": {
@@ -536,18 +588,18 @@
    "legacy": "LEGACY_PACKAGES",
    "olean_files": {
     "Cli": 0,
-    "LeanSearchClient": 4,
-    "Qq": 14,
-    "aesop": 132,
-    "batteries": 195,
-    "importGraph": 35,
-    "mathlib": 8643,
-    "plausible": 13,
-    "proofwidgets": 13
+    "LeanSearchClient": 16,
+    "Qq": 56,
+    "aesop": 528,
+    "batteries": 780,
+    "importGraph": 140,
+    "mathlib": 34572,
+    "plausible": 52,
+    "proofwidgets": 52
    },
    "packages": 9,
    "revisions_or_dirty": [],
-   "seconds": 19.9,
+   "seconds": 142.3,
    "status": "fail"
   },
   "plant_replay": {
@@ -569,10 +621,10 @@
     "lean4lean": 0,
     "leanchecker": 0
    },
-   "seconds": 13.4,
+   "seconds": 40.3,
    "seconds_by_checker": {
-    "lean4lean": 10,
-    "leanchecker": 10
+    "lean4lean": 22,
+    "leanchecker": 39
    },
    "status": "fail"
   },
@@ -584,18 +636,30 @@
    "legacy": "LEGACY_PACKAGES",
    "olean_files": {
     "Cli": 0,
-    "LeanSearchClient": 4,
-    "Qq": 14,
-    "aesop": 132,
-    "batteries": 195,
-    "importGraph": 35,
-    "mathlib": 8643,
-    "plausible": 13,
-    "proofwidgets": 13
+    "LeanSearchClient": 16,
+    "Qq": 56,
+    "aesop": 528,
+    "batteries": 780,
+    "importGraph": 140,
+    "mathlib": 34572,
+    "plausible": 52,
+    "proofwidgets": 52
    },
    "packages": 9,
    "revisions_or_dirty": [],
-   "seconds": 55.7,
+   "seconds": 549.4,
+   "status": "pass"
+  },
+  "proj_matches": {
+   "proj": {
+    "files": 260,
+    "sha256": "d652434d00faefcc8ea6fadf06c3d2093c77017b009e938a880a352dbc541e86"
+   },
+   "repo_lean": {
+    "files": 260,
+    "sha256": "d652434d00faefcc8ea6fadf06c3d2093c77017b009e938a880a352dbc541e86"
+   },
+   "seconds": 8.0,
    "status": "pass"
   },
   "replay": {
@@ -609,24 +673,27 @@
     "lean4lean": 97,
     "leanchecker": 97
    },
-   "seconds": 996.5,
+   "seconds": 4085.0,
    "seconds_by_checker": {
-    "lean4lean": 1334,
-    "leanchecker": 1338
+    "lean4lean": 5855,
+    "leanchecker": 5762
    },
    "status": "pass"
   },
   "scan": {
-   "allowlist_entries": 0,
    "counts": {
     "#eval": 0,
     "#exit": 0,
     "admit": 0,
     "axiom": 0,
+    "builtin_initialize": 0,
+    "byAsSorry": 0,
     "csimp": 0,
     "extern": 0,
     "implemented_by": 0,
     "initialize": 0,
+    "leanOptions": 0,
+    "moreLeanArgs": 0,
     "native_decide": 0,
     "ofReduceBool": 0,
     "ofReduceNat": 0,
@@ -639,36 +706,38 @@
     "trustCompiler": 0,
     "unsafe": 0
    },
-   "files": 136,
+   "files": 137,
    "hits": [],
-   "seconds": 10.5,
+   "seconds": 57.2,
    "status": "pass"
   },
   "setup_bwrap": {
    "bwrap": [
     "bubblewrap 0.12.0"
    ],
-   "seconds": 0.5,
+   "seconds": 3.3,
    "sha256": "573236e5328ac2ebb08f59ae3a9805b4f8d12bdef14be8af4450d5463294985f",
    "status": "pass"
   },
   "setup_lean4lean": {
    "commit": "b3ad4b39d94526395d2f39682208c7bd6fb0c1f3",
    "rc": 0,
-   "seconds": 2.0,
+   "seconds": 667.7,
    "sha256": "c305eaa48b0b3f0872ab2c73eb836f72da7b4fef4c7d5d46220f74b221245df3",
    "status": "pass",
    "tail": [
-    "+ (test -d lean4lean || git clone -q https://github.com/digama0/lean4lean lean4lean) && cd lean4lean && git checkout -q b3ad4b39d94526395d2f39682208c7bd6fb0c1f3 && lake build lean4lean",
+    "\u2714 [53/55] Built Lean4Lean.Replay:c.o (37s)",
+    "\u2714 [54/55] Built Main:c.o (13s)",
+    "\u2714 [55/55] Built lean4lean:exe (11s)",
     "Build completed successfully (55 jobs)."
    ]
   },
   "setup_pristine": {
    "rc": 0,
-   "seconds": 101.1,
+   "seconds": 1433.5,
    "status": "pass",
    "tail": [
-    "Downloaded: 9031 file(s) [attempted 9031/9031 = 100%, 1242 KB/s]",
+    "Downloaded: 9031 file(s) [attempted 9031/9031 = 100%, 342 KB/s]",
     "Still decompressing downloaded files...",
     "Decompressed 9031 file(s)",
     "Already decompressed 9031 file(s)"
@@ -676,113 +745,32 @@
   },
   "setup_proj": {
    "rc": 0,
-   "seconds": 16.1,
+   "seconds": 156.0,
    "status": "pass",
    "tail": [
     "+ rm -rf proj && cp -a repo/lean proj && mkdir -p proj/.lake && cp -a pristine/.lake/packages proj/.lake/"
    ]
   },
   "setup_repo": {
-   "commit": "6e04bda4bdd922407e09610fda9b3e5fa5b923f4",
-   "seconds": 0.4,
+   "commit": "0c64fba400a8d3c5310a3406ea147b22a780017e",
+   "dirty": [],
+   "requested": "0c64fba400a8d3c5310a3406ea147b22a780017e",
+   "seconds": 1170.4,
    "status": "pass",
    "tail": [
-    "+ git fetch -q origin && git checkout -q 6e04bda && git status --porcelain | wc -l",
-    "0"
+    "+ git fetch -q origin && git checkout -q 0c64fba400a8d3c5310a3406ea147b22a780017e"
    ]
   },
   "unchanged": {
    "package_differences": [],
    "proj_tree": {
-    "files": 254,
-    "sha256": "7c8ad9ad9d1da4998aebbdfdb20e0a9d61de434c25aeb7e9769e34072dcf3bf1"
+    "files": 260,
+    "sha256": "d652434d00faefcc8ea6fadf06c3d2093c77017b009e938a880a352dbc541e86"
    },
    "proj_tree_equal": true,
    "repo_git_status": [],
-   "seconds": 25.7,
+   "seconds": 155.7,
    "status": "pass"
-  }
- },
- "stopped": [
-  "run: past STOP_AT 17:30"
- ],
- "superseded": {
-  "comparator": {
-   "config_sha256": "a8a548cb4f55465b5fe24ba866b92333cc081defb22f6db2feb31ff5cfb64771",
-   "rc": 1,
-   "seconds": 24604.9,
-   "status": "fail",
-   "tail": [
-    "[anonymous]:thmDecl commBialgCatEquivComonCommAlgCat_counitIso_hom_app: lean4lean took 1111",
-    "[anonymous]:thmDecl commBialgCatEquivComonCommAlgCat_counitIso_inv_app: lean4lean took 1231",
-    "[anonymous]:thmDecl CartanMatrix.E_det: lean4lean took 1006",
-    "[anonymous]:thmDecl QuadraticModuleCat.hom_hom_associator: lean4lean took 1723",
-    "[anonymous]:thmDecl QuadraticModuleCat.hom_inv_associator: lean4lean took 1919",
-    "checked 713077 declarations",
-    "lean4lean kernel accepts the solution",
-    "Running nanoda kernel on solution",
-    "nanoda kernel rejected the solution",
-    "Running Lean default kernel on solution",
-    "error: nanoda exited with 143",
-    "Lean default kernel accepts the solution"
-   ]
-  },
-  "export_kernels": {
-   "failed": [
-    "nanoda"
-   ],
-   "kernels": {
-    "con_leche": {
-     "rc": 0,
-     "seconds": 1649.7,
-     "tail": [
-      "+ unshare -n --map-current-user bash -c 'con-leche --verified --jobs=3 WORK/exports/solution.ndjson'",
-      "con-leche: accepted 713080 declarations (--verified)"
-     ]
-    },
-    "con_ron": {
-     "rc": 0,
-     "seconds": 851.8,
-     "tail": [
-      "+ unshare -n --map-current-user bash -c 'con-ron --verified --jobs=3 WORK/exports/solution.ndjson'",
-      "con-ron: accepted 713080 declarations (--verified)"
-     ]
-    },
-    "lean4lean": {
-     "rc": 0,
-     "seconds": 7720.5,
-     "tail": [
-      "[anonymous]:thmDecl QuadraticModuleCat.hom_hom_associator: lean4lean took 2011",
-      "[anonymous]:thmDecl QuadraticModuleCat.hom_inv_associator: lean4lean took 2083",
-      "checked 713077 declarations"
-     ]
-    },
-    "lean_default": {
-     "rc": 0,
-     "seconds": 6419.5,
-     "tail": [
-      "+ unshare -n --map-current-user bash -c 'leanchecker --from-export WORK/exports/solution.ndjson'",
-      "Lean default kernel accepts the solution"
-     ]
-    },
-    "lean_paranoid": {
-     "rc": 0,
-     "seconds": 8070.8,
-     "tail": [
-      "+ unshare -n --map-current-user bash -c 'leanchecker-paranoid --from-export WORK/exports/solution.ndjson'",
-      "Lean default kernel accepts the solution"
-     ]
-    },
-    "nanoda": {
-     "rc": -15,
-     "seconds": 1731.0,
-     "tail": [
-      "+ unshare -n --map-current-user bash -c 'nanoda_bin WORK/exports/nanoda.json'"
-     ]
-    }
-   },
-   "seconds": 26445.1,
-   "status": "fail"
   }
  },
  "tools": {
@@ -793,13 +781,14 @@
    "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
    "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
    "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+   "lean4lean (replay, built from lean4lean_source)": "c305eaa48b0b3f0872ab2c73eb836f72da7b4fef4c7d5d46220f74b221245df3",
    "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
    "leanchecker-paranoid": "ca74d1e9a856149ed05acb600d8931a574dd9f465745beeaf93e3de7b7cbe274",
    "leanexport": "f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074",
    "nanoda_bin": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
   },
   "cpu": "Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz x12",
-  "host": "x86_64 Linux",
+  "host": "Linux x86_64",
   "lean4lean_source": {
    "commit": "b3ad4b39d94526395d2f39682208c7bd6fb0c1f3",
    "url": "https://github.com/digama0/lean4lean"
@@ -807,17 +796,18 @@
   "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
   "scripts": {
    "comparator.json": "b10a1f37e42591a61371d60a1031a1c185b1d2ae131d7ebbd7de073ba4f71157",
+   "gate/kernels_run.py": "6597749b7c108176506bdce6ba808bff472e187b666ffe84302174d9010ce89a",
    "gen/gen_cert.py": "9cdbf6422954603944c303a63e3374c7d035b7ce51b555973e2734f9388fc27c",
    "gen/gen_points.py": "10e6b2260dbc06578422c452896a86058241f435f48218d1601b40a4255fe15c",
-   "kernels_run.py (as run)": "9d7f896c951ea5b3b7d6360224da9f33bcee6446ab6bc8111c1268a927d30de3",
-   "kernels_run.py (as run, plant)": "a76da2d2d866710f1571c882308082e28bdf80aeae84bc5f6dfc26b1abc335d2",
+   "kernels_run.py (as run)": "87ef3df4d273835fca7bf148850efce4c3748aec1ff632270fefcc29bae7d86e",
+   "kernels_run.py (as run, plant)": "87ef3df4d273835fca7bf148850efce4c3748aec1ff632270fefcc29bae7d86e",
+   "kernels_run.py (as run, setup)": "6597749b7c108176506bdce6ba808bff472e187b666ffe84302174d9010ce89a",
    "lake-manifest.json": "db8b392e2fe52676300a5b8868f142e01616e0a5250b713ef2380a4d69fd24cf",
    "lakefile.toml": "81a37b0488f8e45b63a849d34fae3f7fe4d41d300335e18af04d4221325f2b90",
    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
   }
  },
- "wall_seconds_finish": 22774,
- "wall_seconds_plant": 33527,
- "wall_seconds_run": 26095,
- "wall_seconds_setup": 120
+ "wall_seconds_plant": 61996,
+ "wall_seconds_run": 129779,
+ "wall_seconds_setup": 3431
 }
