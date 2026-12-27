@@ -4,16 +4,18 @@ Proofs checked by Lean 4 with Mathlib (both at v4.35.0) for four things in this 
 
 ## Coverage of the tables
 
-A certificate is tied to its data file through the sha256 in `cells.csv`. When a version of the data replaces a file, the certificate of the earlier file stays in the git history and holds for that file only. `gate/count_certified.py` counts the cells whose certificate matches the file of this tree: the cell is listed in `cells_scope.txt`, its manifest row records the sha256 that `cells.csv` gives for its file (`links_manifest.tsv` for a Grassmannian cell, `points_manifest.tsv` for the others), and the result files hold an `ok` line for each of its modules. Its output for version 1.7, run on 2026-12-14:
+A certificate is tied to its data file through the sha256 in `cells.csv`. When a version of the data replaces a file, the certificate of the earlier file stays in the git history and holds for that file only. `gate/count_certified.py` counts the cells whose certificate matches the file of this tree: the cell is listed in `cells_scope.txt`, its manifest row records the sha256 that `cells.csv` gives for its file (`links_manifest.tsv` for a Grassmannian cell, `points_manifest.tsv` for the others), and the result files hold an `ok` line for each of its modules. Its output for version 1.9.1, run on 2026-12-27:
 
-| Table | Cells in version 1.7 | In `cells_scope.txt` | Certificate matches the version 1.7 file |
+| Table | Cells in version 1.9.1 | In `cells_scope.txt` | Certificate matches the version 1.9.1 file |
 |---|---|---|---|
-| Grassmannian | 1,666 | 1,666 | 1,666 |
+| Grassmannian | 1,675 | 1,666 | 1,666 |
 | Spherical codes | 5,107 | 5,107 | 5,107 |
-| Game of Sloanes | 52 | 52 | 52 |
+| Game of Sloanes | 53 | 52 | 52 |
 | Packomania hsp4, hsp5, hsp6 | 511 | 511 | 511 |
 | Packomania scu | 239 | 239 | 239 |
-| All seven tables | 7,575 | 7,575 | 7,575 |
+| All seven tables | 7,585 | 7,575 | 7,575 |
+
+The 10 cells that versions 1.8 and 1.9 added (the Grassmannian cells 7-1-19, 7-1-37, 7-1-49, 8-1-25, 8-1-46, 8-1-57, 9-1-36, 9-1-54 and 9-2-27, and the Game of Sloanes cell 7x31) are not in `cells_scope.txt` and have no certificate. Of the code files, the 14 of `codes_manifest.tsv` have a certificate that matches the file; the 29 code cells that version 1.9 added (9 unrestricted or mixed, 20 constant-weight) have none.
 
 The 7,575 cells of `cells_scope.txt` date from these runs and replacements:
 
@@ -22,6 +24,7 @@ The 7,575 cells of `cells_scope.txt` date from these runs and replacements:
 - Versions 1.6 (2026-11-19) and 1.7 (2026-11-28) replaced the files of 1,408 of the 2,489 cells: 1,407 Grassmannian cells and the spherical code 7-479. Until 2026-12-08 the generators, the three lists, the manifests and the result files in this tree were those of the 2,489 cells and the earlier files, so 1,081 cells had a certificate that held for the version 1.7 file.
 - 2026-12-08: the Grassmannian certificates were moved to version 1.7. The 8 Grassmannian cells that version 1.6 added joined `cells_scope.txt`, `All.lean`, `AllLinks.lean`, `cells_manifest.tsv` and `links_manifest.tsv` were generated from the version 1.7 files for all 1,666 cells, and both modules of the 788 cells whose file version 1.7 replaced were checked (see "Run record"). The 831 point cells of `cells_scope.txt`, their list and their manifest were left as they were.
 - 2026-12-14: the point certificates were moved to version 1.7. The 5,078 spherical codes that version 1.5 added joined `cells_scope.txt`. `points_manifest.tsv` and `AllPoints.lean` are those of the run of 2026-11-18 to 2026-11-26 (below), whose certificates match the version 1.7 file for all 5,909 point cells, 7-479 included. The point modules whose compiled file that run had not kept were checked again, and `AllPoints.lean` was compiled (see "Run record").
+- 2026-12-27: the certificates were moved to version 1.9.1. Versions 1.8, 1.9 and 1.9.1 replaced the files of 965 cells of `cells_scope.txt` (754 Grassmannian, 62 hsp4, 146 scu and 3 Game of Sloanes) and the words files of N(4,10,7) and A(27,8,8). The generators were run on the version 1.9.1 files, both modules of the 754 Grassmannian cells and the modules of the 211 point cells and the two codes were checked, and `All.lean`, `AllLinks.lean`, `AllPoints.lean`, the four manifests and the result rows of those modules were replaced (see "Run record"). `N_4_10_7_108.lean` and `CW_27_8_8_780.lean` replace `N_4_10_7_86.lean` and `CW_27_8_8_778.lean`.
 
 A run from 2026-11-18 to 2026-11-26 on three machines checked certificates for all 7,575 cells of the seven distance tables of version 1.6. It checked the cell and link modules of the 1,394 Grassmannian cells whose file version 1.6 added or replaced, the 2,705 point cells with no earlier passing check of the same certificate file, and, in a run over the version 1.5 point files, 2,374 point cells whose certificate files version 1.6 left unchanged; the other 1,102 cells (272 Grassmannian, 830 point cells) kept the results of the runs in this tree. Every module passed. Against the files of version 1.7, its certificates match for 878 of the 1,666 Grassmannian cells and all 5,909 point cells. The Grassmannian part is in this tree since 2026-12-08: the result rows of that run for 627 of the 878 cells are in `cells_results.tsv` and `links_results.tsv` (the other 251 keep the rows of the earlier runs). The point part is in this tree since 2026-12-14: `points_manifest.tsv` and `AllPoints.lean` are those of that run, and `points_results.tsv` holds its rows for 3,458 point cells (1,084 from its own check, 2,374 from its run over the version 1.5 files) and the rows of the check of 2026-12-08 to 2026-12-11 for the other 2,451.
 
@@ -84,7 +87,7 @@ The generated files hold two instances of these theorems per cell.
 | | 239 Packomania scu | `scu_<N> : HasBallPackingInCube N (t / 10^12)` and `scu_file_<N>` |
 | `Packing/Cert/OptimalCells.lean` | Grassmannian 10-4-60, 10-5-56, 10-5-88, 11-4-69, 12-3-79, 13-5-92 | `bracket_<m>_<n>_<N> : GrassBracket m n N (k / 10^10) b` with b the orthoplex bound n(m-n)/m, and `grassOpt_<m>_<n>_<N>`: the best value lies between k/10^10 and b. k = 23999999999, 24999999999, 24999999999, 25454545454, 22499999999, 30769230769 and b = 12/5, 5/2, 5/2, 28/11, 9/4, 40/13, so the interval has width 10^-10 for 10-4-60, 10-5-56, 10-5-88 and 12-3-79, 6/(11 * 10^10) (about 5.5e-11) for 11-4-69 and 3/(13 * 10^10) (about 2.3e-11) for 13-5-92 |
 | `Packing/Cert/Optimal_6_3_17.lean` | Grassmannian 6-3-17 | `bracket_6_3_17 : GrassBracket 6 3 17 (15937499980 / 10^10) (51/32)` and `grassOpt_6_3_17`: the best value is within 2 * 10^-9 of 51/32 |
-| `Packing/Code/All.lean` | 14 codes | `code_A3_15_10_31 : HasCode 3 15 10 31` and so on, `code_N_4_10_7_86 : HasBinTerCode 4 10 7 86`, `code_CW_30_12_9_45 : HasCWCode 30 12 9 45` and so on (see "Codes") |
+| `Packing/Code/All.lean` | 14 codes | `code_A3_15_10_31 : HasCode 3 15 10 31` and so on, `code_N_4_10_7_108 : HasBinTerCode 4 10 7 108`, `code_CW_30_12_9_45 : HasCWCode 30 12 9 45` and so on (see "Codes") |
 
 A `_file_` theorem states the property for the data of the cell, which are the numbers of the data file multiplied by one power of ten. It includes the number of vectors and the number of entries of each vector. The other theorem states that a configuration with the property exists.
 
@@ -229,7 +232,7 @@ The lower bounds below, from A. E. Brouwer's tables of unrestricted codes, are c
 | `Packing.Code.Cells.code_A4_12_8_145` | A_4(12,8) >= 145 | 145 |
 | `Packing.Code.Cells.code_A5_9_5_905` | A_5(9,5) >= 905 | 905 |
 | `Packing.Code.Cells.code_A5_9_6_166` | A_5(9,6) >= 166 | 166 |
-| `Packing.Code.Cells.code_N_4_10_7_86` | N(4,10,7) >= 86 | 86 |
+| `Packing.Code.Cells.code_N_4_10_7_108` | N(4,10,7) >= 108 | 108 |
 
 The definitions are in `Packing/Code/Sound.lean`:
 
@@ -251,7 +254,7 @@ The lower bounds below, from A. E. Brouwer's table of binary constant-weight cod
 | `Packing.Code.Cells.code_CW_29_10_8_98` | A(29,10,8) >= 98 | 98 | 4,753 |
 | `Packing.Code.Cells.code_CW_25_10_12_142` | A(25,10,12) >= 142 | 142 | 10,011 |
 | `Packing.Code.Cells.code_CW_26_10_12_214` | A(26,10,12) >= 214 | 214 | 22,791 |
-| `Packing.Code.Cells.code_CW_27_8_8_778` | A(27,8,8) >= 778 | 778 | 302,253 |
+| `Packing.Code.Cells.code_CW_27_8_8_780` | A(27,8,8) >= 780 | 780 | 303,810 |
 | `Packing.Code.Cells.code_CW_29_6_6_1207` | A(29,6,6) >= 1207 | 1,207 | 727,821 |
 | `Packing.Code.Cells.code_CW_27_8_12_3387` | A(27,8,12) >= 3387 | 3,387 | 5,734,191 |
 
@@ -468,6 +471,23 @@ An earlier run, 2026-12-13 to 2026-12-15 at `6e04bda` with earlier revisions of 
 - Point tables: a sample of 68 of the 5,909 point modules, written by `nanoda_run.py sample 3 50 S,G,H4,H5,H6,U` (the three largest source files of each of the six tables and 50 others by the keyed hash), in 12 batches of at most 15 MB, three at a time. nanoda accepted all 12 exports. Exports took 564 s and nanoda 20,034 s, where Lean's check of the same modules took 14,570 s; at most 8.1 GB. The ratio to Lean's time varied by batch from 0.5 (`S_28_777` and `S_25_990`: 1,113 s against 2,186 s) to 2.8 (`S_12_902`, `S_13_828`, `S_13_861` and `S_12_989`: 3,681 s against 1,327 s).
 - Control on `C_10_1_100` (k = 7849803090): the export as written was accepted (59,383 declarations, 84 s); with k * 10^6 nanoda stopped with `assertion failed: self.def_eq(u, v)`, exit code 101 (rejected); with k - 1 it was accepted. In a first run the weaker version used 1 in place of k, and nanoda stopped before checking with "Attempted to insert duplicate Expr", because the literal 1 is already in the export; the control uses k - 1 and checks that the value is new. Run again on 2026-12-18 with the two axiom versions: the moved theorem was accepted, and the proof by `sorryAx` was rejected with exit code 101 and `infer_const: declaration Packing.Cert.Cells.ok_10_1_100 depends on sorryAx which was not found in the environment`.
 - Theorem presence (2026-12-18): the 17 Grassmannian and 12 point-sample batches above were exported again with the same lean4export and checked with `nanoda_run.py verify`, without nanoda. Every export had the same size in bytes as the export nanoda checked, and every theorem was found: 3,332 of 3,332 in the Grassmannian batches (one per module) and 166 of 166 in the point batches (one per module, several in an `S_` module). The control on `C_10_1_100` found its theorem in the export as written and reported it missing from a copy without its declaration; in a separate test, a two-module export (`G_6_49`, `H6_129`) passed, and a copy without the declaration of `ok_hsp6_129` was reported missing that theorem.
+
+**Versions 1.8.0 to 1.9.1** (2026-12-26 and 27, the 12-core x86-64 Linux machine with 62 GB of memory of the point-cell record, shared with other jobs, three Lean processes at most at nice 10, Lean 4.35.0 and the Mathlib of `lake-manifest.json` from `lake exe cache get`). The run used a clean clone of this repository at `70c6a2a2` (version 1.9.1). `gen/gen_cert.py` and `gen/gen_links.py` wrote the files of all 1,666 Grassmannian cells of `cells_scope.txt`; for 754 cells both files differ from the last checked ones, because versions 1.8 and 1.9.1 replaced the data file (751 cells in version 1.8, 3 in version 1.9.1). `gen/gen_points.py` wrote the 211 point cells whose file version 1.9 replaced (62 hsp4, 146 scu, 3 Game of Sloanes), and `gen/gen_codes.py` wrote `N_4_10_7_108` from `brouwer-codes/N-4-10-7.txt` and `CW_27_8_8_780` from `brouwer-cw/27-8-8.txt`. The 13 library modules that the cells import compiled with `lean -o`, one process per module.
+
+| Modules | Passed | Process time | Slowest | Most memory |
+|---|---|---|---|---|
+| Grassmannian cell modules (`C_`) | 754 of 754 | 6.0 h | 153 s | 7.9 GB |
+| Grassmannian link modules (`L_`) | 754 of 754 | 2.5 h | 35 s | 1.7 GB |
+| hsp4 (`H4_`) | 62 of 62 | 0.2 h | 26 s | 1.6 GB |
+| scu (`U_`) | 146 of 146 | 2.9 h | 213 s | 10.2 GB |
+| Game of Sloanes (`G_`) | 3 of 3 | 14 s | 6 s | 0.6 GB |
+| `N_4_10_7_108`, `CW_27_8_8_780` | 2 of 2 | 45 s, 42 s | 45 s | 7.2 GB, 7.9 GB |
+
+A module passes when `lean` exits with code 0 and prints nothing. The 1,721 modules took 14,273 s of wall time. Their result rows replace the rows of the earlier files in `cells_results.tsv`, `links_results.tsv` and `points_results.tsv` (process time in milliseconds, here whole seconds times 1000); for the four cells 8-1-51, 8-2-73, 9-1-70 and 10-1-73 the replaced rows had the module name without the `C_` prefix. `codes_manifest.tsv` holds the build time and memory of the two codes. `gen/gen_points.py` with no argument then wrote `AllPoints.lean` and `points_manifest.tsv` for the 5,909 point cells, and wrote the 211 point files again byte for byte.
+
+Two planted failures were rejected: in a copy of `C_8_1_30` with k raised by one (8888903472 to 8888903473), and in a copy of `H4_65` with t raised by one (265313016776 to 265313016777), `decide` reported that the proposition is false. An unchanged copy of `C_8_1_30` in the same folder compiled with no output.
+
+`python3 -I gate/count_certified.py` on this tree gives the table under "Coverage of the tables": 7,575 of the 7,575 cells of `cells_scope.txt` and 14 of the 14 codes. `All.lean`, `AllLinks.lean`, `AllPoints.lean` and `Packing.Code.All` were not yet compiled against the files of this version when this record was written: the machine kept no compiled files of the cells that versions 1.8 to 1.9.1 left unchanged, so a run that compiles every module of the tree and then the four lists started on 2026-12-27.
 
 ## Notes on kernel speed
 
