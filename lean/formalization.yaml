@@ -544,7 +544,7 @@ alignment:
       notes: "HasBinTerCode puts the m binary coordinates first; lean/README.md argues that permuting coordinates preserves Hamming distance, which is not itself a Lean statement."
 
     - id: "codes-brouwer"
-      claim: "Kernel-checked lower bounds A_3(15,10) >= 31, A_3(16,11) >= 21, A_4(12,7) >= 320, A_4(12,8) >= 145, A_5(9,5) >= 905, A_5(9,6) >= 166 and N(4,10,7) >= 86."
+      claim: "Kernel-checked lower bounds A_3(15,10) >= 31, A_3(16,11) >= 21, A_4(12,7) >= 320, A_4(12,8) >= 145, A_5(9,5) >= 905, A_5(9,6) >= 166 and N(4,10,7) >= 108."
       stated_in:
         - file: "lean/README.md"
           section: "Codes"
@@ -563,8 +563,8 @@ alignment:
           file: "Packing/Code/Cells/A5_9_5_905.lean"
         - name: "Packing.Code.Cells.code_A5_9_6_166"
           file: "Packing/Code/Cells/A5_9_6_166.lean"
-        - name: "Packing.Code.Cells.code_N_4_10_7_86"
-          file: "Packing/Code/Cells/N_4_10_7_86.lean"
+        - name: "Packing.Code.Cells.code_N_4_10_7_108"
+          file: "Packing/Code/Cells/N_4_10_7_108.lean"
       axioms: ["propext", "Classical.choice", "Quot.sound"]
       axioms_recorded_in: ["AuditCodes.lean"]
       status: "formalized"

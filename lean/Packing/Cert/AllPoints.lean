@@ -6092,10 +6092,10 @@ theorem gos_6_24 : HasCoherence 6 24 (369605367640 / 10 ^ 12) := by
 theorem gos_file_6_24 : CoherenceData 6 24 (369605367640 / 10 ^ 12) Cells.g_6_24 := by
   simpa only [Nat.cast_ofNat] using coherenceData_of_check Cells.ok_gos_6_24
 
-theorem gos_6_38 : HasCoherence 6 38 (416750437384 / 10 ^ 12) := by
+theorem gos_6_38 : HasCoherence 6 38 (416730323426 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasCoherence_of_check Cells.ok_gos_6_38
 
-theorem gos_file_6_38 : CoherenceData 6 38 (416750437384 / 10 ^ 12) Cells.g_6_38 := by
+theorem gos_file_6_38 : CoherenceData 6 38 (416730323426 / 10 ^ 12) Cells.g_6_38 := by
   simpa only [Nat.cast_ofNat] using coherenceData_of_check Cells.ok_gos_6_38
 
 theorem gos_6_39 : HasCoherence 6 39 (422535514868 / 10 ^ 12) := by
@@ -6182,10 +6182,10 @@ theorem gos_7_23 : HasCoherence 7 23 (325341703746 / 10 ^ 12) := by
 theorem gos_file_7_23 : CoherenceData 7 23 (325341703746 / 10 ^ 12) Cells.g_7_23 := by
   simpa only [Nat.cast_ofNat] using coherenceData_of_check Cells.ok_gos_7_23
 
-theorem gos_7_24 : HasCoherence 7 24 (329357468739 / 10 ^ 12) := by
+theorem gos_7_24 : HasCoherence 7 24 (328525302637 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasCoherence_of_check Cells.ok_gos_7_24
 
-theorem gos_file_7_24 : CoherenceData 7 24 (329357468739 / 10 ^ 12) Cells.g_7_24 := by
+theorem gos_file_7_24 : CoherenceData 7 24 (328525302637 / 10 ^ 12) Cells.g_7_24 := by
   simpa only [Nat.cast_ofNat] using coherenceData_of_check Cells.ok_gos_7_24
 
 theorem gos_7_25 : HasCoherence 7 25 (332068328254 / 10 ^ 12) := by
@@ -6200,10 +6200,10 @@ theorem gos_7_26 : HasCoherence 7 26 (333071874376 / 10 ^ 12) := by
 theorem gos_file_7_26 : CoherenceData 7 26 (333071874376 / 10 ^ 12) Cells.g_7_26 := by
   simpa only [Nat.cast_ofNat] using coherenceData_of_check Cells.ok_gos_7_26
 
-theorem gos_7_29 : HasCoherence 7 29 (340542893439 / 10 ^ 12) := by
+theorem gos_7_29 : HasCoherence 7 29 (340354855852 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasCoherence_of_check Cells.ok_gos_7_29
 
-theorem gos_file_7_29 : CoherenceData 7 29 (340542893439 / 10 ^ 12) Cells.g_7_29 := by
+theorem gos_file_7_29 : CoherenceData 7 29 (340354855852 / 10 ^ 12) Cells.g_7_29 := by
   simpa only [Nat.cast_ofNat] using coherenceData_of_check Cells.ok_gos_7_29
 
 theorem gos_7_30 : HasCoherence 7 30 (345227045419 / 10 ^ 12) := by
@@ -6248,10 +6248,10 @@ theorem hsp4_54 : HasBallPackingInBall 4 54 (276798695687 / 10 ^ 12) := by
 theorem hsp4_file_54 : BallData 4 54 100000000000000000000 (276798695687 / 10 ^ 12) Cells.h4_54 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_54
 
-theorem hsp4_65 : HasBallPackingInBall 4 65 (265313011311 / 10 ^ 12) := by
+theorem hsp4_65 : HasBallPackingInBall 4 65 (265313016776 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_65
 
-theorem hsp4_file_65 : BallData 4 65 100000000000000000000 (265313011311 / 10 ^ 12) Cells.h4_65 := by
+theorem hsp4_file_65 : BallData 4 65 100000000000000000000000000000000000 (265313016776 / 10 ^ 12) Cells.h4_65 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_65
 
 theorem hsp4_68 : HasBallPackingInBall 4 68 (262886212826 / 10 ^ 12) := by
@@ -6320,16 +6320,16 @@ theorem hsp4_91 : HasBallPackingInBall 4 91 (246979181197 / 10 ^ 12) := by
 theorem hsp4_file_91 : BallData 4 91 100000000000000000000 (246979181197 / 10 ^ 12) Cells.h4_91 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_91
 
-theorem hsp4_93 : HasBallPackingInBall 4 93 (246503115663 / 10 ^ 12) := by
+theorem hsp4_93 : HasBallPackingInBall 4 93 (246503348285 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_93
 
-theorem hsp4_file_93 : BallData 4 93 100000000000000000000 (246503115663 / 10 ^ 12) Cells.h4_93 := by
+theorem hsp4_file_93 : BallData 4 93 1000000000000000000000000000000 (246503348285 / 10 ^ 12) Cells.h4_93 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_93
 
-theorem hsp4_94 : HasBallPackingInBall 4 94 (245944055908 / 10 ^ 12) := by
+theorem hsp4_94 : HasBallPackingInBall 4 94 (245944168635 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_94
 
-theorem hsp4_file_94 : BallData 4 94 100000000000000000000 (245944055908 / 10 ^ 12) Cells.h4_94 := by
+theorem hsp4_file_94 : BallData 4 94 1000000000000000000000000 (245944168635 / 10 ^ 12) Cells.h4_94 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_94
 
 theorem hsp4_95 : HasBallPackingInBall 4 95 (245101495543 / 10 ^ 12) := by
@@ -6344,10 +6344,10 @@ theorem hsp4_97 : HasBallPackingInBall 4 97 (243903773767 / 10 ^ 12) := by
 theorem hsp4_file_97 : BallData 4 97 100000000000000000000 (243903773767 / 10 ^ 12) Cells.h4_97 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_97
 
-theorem hsp4_98 : HasBallPackingInBall 4 98 (243525270248 / 10 ^ 12) := by
+theorem hsp4_98 : HasBallPackingInBall 4 98 (243525270641 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_98
 
-theorem hsp4_file_98 : BallData 4 98 100000000000000000000 (243525270248 / 10 ^ 12) Cells.h4_98 := by
+theorem hsp4_file_98 : BallData 4 98 100000000000000000000000000000000000 (243525270641 / 10 ^ 12) Cells.h4_98 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_98
 
 theorem hsp4_101 : HasBallPackingInBall 4 101 (242337342916 / 10 ^ 12) := by
@@ -6380,16 +6380,16 @@ theorem hsp4_106 : HasBallPackingInBall 4 106 (239472798200 / 10 ^ 12) := by
 theorem hsp4_file_106 : BallData 4 106 100000000000000000000 (239472798200 / 10 ^ 12) Cells.h4_106 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_106
 
-theorem hsp4_107 : HasBallPackingInBall 4 107 (239124616534 / 10 ^ 12) := by
+theorem hsp4_107 : HasBallPackingInBall 4 107 (239124616838 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_107
 
-theorem hsp4_file_107 : BallData 4 107 100000000000000000000 (239124616534 / 10 ^ 12) Cells.h4_107 := by
+theorem hsp4_file_107 : BallData 4 107 100000000000000000000000000000000000 (239124616838 / 10 ^ 12) Cells.h4_107 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_107
 
-theorem hsp4_108 : HasBallPackingInBall 4 108 (238491097691 / 10 ^ 12) := by
+theorem hsp4_108 : HasBallPackingInBall 4 108 (238554737194 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_108
 
-theorem hsp4_file_108 : BallData 4 108 100000000000000000000 (238491097691 / 10 ^ 12) Cells.h4_108 := by
+theorem hsp4_file_108 : BallData 4 108 1000000000000000000000000 (238554737194 / 10 ^ 12) Cells.h4_108 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_108
 
 theorem hsp4_109 : HasBallPackingInBall 4 109 (238129411971 / 10 ^ 12) := by
@@ -6398,22 +6398,22 @@ theorem hsp4_109 : HasBallPackingInBall 4 109 (238129411971 / 10 ^ 12) := by
 theorem hsp4_file_109 : BallData 4 109 100000000000000000000 (238129411971 / 10 ^ 12) Cells.h4_109 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_109
 
-theorem hsp4_110 : HasBallPackingInBall 4 110 (237822650102 / 10 ^ 12) := by
+theorem hsp4_110 : HasBallPackingInBall 4 110 (237944580330 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_110
 
-theorem hsp4_file_110 : BallData 4 110 10000000000000000000 (237822650102 / 10 ^ 12) Cells.h4_110 := by
+theorem hsp4_file_110 : BallData 4 110 1000000000000000000000000 (237944580330 / 10 ^ 12) Cells.h4_110 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_110
 
-theorem hsp4_112 : HasBallPackingInBall 4 112 (237187134998 / 10 ^ 12) := by
+theorem hsp4_112 : HasBallPackingInBall 4 112 (237187137975 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_112
 
-theorem hsp4_file_112 : BallData 4 112 100000000000000000000 (237187134998 / 10 ^ 12) Cells.h4_112 := by
+theorem hsp4_file_112 : BallData 4 112 100000000000000000000000000000000000 (237187137975 / 10 ^ 12) Cells.h4_112 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_112
 
-theorem hsp4_113 : HasBallPackingInBall 4 113 (236862210886 / 10 ^ 12) := by
+theorem hsp4_113 : HasBallPackingInBall 4 113 (236926205314 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_113
 
-theorem hsp4_file_113 : BallData 4 113 100000000000000000000 (236862210886 / 10 ^ 12) Cells.h4_113 := by
+theorem hsp4_file_113 : BallData 4 113 100000000000000000000 (236926205314 / 10 ^ 12) Cells.h4_113 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_113
 
 theorem hsp4_114 : HasBallPackingInBall 4 114 (236679375577 / 10 ^ 12) := by
@@ -6422,28 +6422,28 @@ theorem hsp4_114 : HasBallPackingInBall 4 114 (236679375577 / 10 ^ 12) := by
 theorem hsp4_file_114 : BallData 4 114 10000000000000000000 (236679375577 / 10 ^ 12) Cells.h4_114 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_114
 
-theorem hsp4_115 : HasBallPackingInBall 4 115 (236386444423 / 10 ^ 12) := by
+theorem hsp4_115 : HasBallPackingInBall 4 115 (236528555364 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_115
 
-theorem hsp4_file_115 : BallData 4 115 100000000000000000000 (236386444423 / 10 ^ 12) Cells.h4_115 := by
+theorem hsp4_file_115 : BallData 4 115 1000000000000000000000000 (236528555364 / 10 ^ 12) Cells.h4_115 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_115
 
-theorem hsp4_117 : HasBallPackingInBall 4 117 (236117238183 / 10 ^ 12) := by
+theorem hsp4_117 : HasBallPackingInBall 4 117 (236151150955 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_117
 
-theorem hsp4_file_117 : BallData 4 117 100000000000000000000 (236117238183 / 10 ^ 12) Cells.h4_117 := by
+theorem hsp4_file_117 : BallData 4 117 1000000000000000000000000 (236151150955 / 10 ^ 12) Cells.h4_117 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_117
 
-theorem hsp4_118 : HasBallPackingInBall 4 118 (236094606689 / 10 ^ 12) := by
+theorem hsp4_118 : HasBallPackingInBall 4 118 (236103318539 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_118
 
-theorem hsp4_file_118 : BallData 4 118 100000000000000000000 (236094606689 / 10 ^ 12) Cells.h4_118 := by
+theorem hsp4_file_118 : BallData 4 118 1000000000000000000000000 (236103318539 / 10 ^ 12) Cells.h4_118 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_118
 
-theorem hsp4_119 : HasBallPackingInBall 4 119 (236068828421 / 10 ^ 12) := by
+theorem hsp4_119 : HasBallPackingInBall 4 119 (236071059955 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_119
 
-theorem hsp4_file_119 : BallData 4 119 100000000000000000000 (236068828421 / 10 ^ 12) Cells.h4_119 := by
+theorem hsp4_file_119 : BallData 4 119 100000000000000000000 (236071059955 / 10 ^ 12) Cells.h4_119 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_119
 
 theorem hsp4_129 : HasBallPackingInBall 4 129 (231651452564 / 10 ^ 12) := by
@@ -6452,10 +6452,10 @@ theorem hsp4_129 : HasBallPackingInBall 4 129 (231651452564 / 10 ^ 12) := by
 theorem hsp4_file_129 : BallData 4 129 100000000000000000000 (231651452564 / 10 ^ 12) Cells.h4_129 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_129
 
-theorem hsp4_130 : HasBallPackingInBall 4 130 (231357167593 / 10 ^ 12) := by
+theorem hsp4_130 : HasBallPackingInBall 4 130 (231357291402 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_130
 
-theorem hsp4_file_130 : BallData 4 130 100000000000000000000 (231357167593 / 10 ^ 12) Cells.h4_130 := by
+theorem hsp4_file_130 : BallData 4 130 1000000000000000000000000 (231357291402 / 10 ^ 12) Cells.h4_130 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_130
 
 theorem hsp4_131 : HasBallPackingInBall 4 131 (229729313228 / 10 ^ 12) := by
@@ -6476,16 +6476,16 @@ theorem hsp4_133 : HasBallPackingInBall 4 133 (227954044047 / 10 ^ 12) := by
 theorem hsp4_file_133 : BallData 4 133 10000000000000000000 (227954044047 / 10 ^ 12) Cells.h4_133 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_133
 
-theorem hsp4_135 : HasBallPackingInBall 4 135 (226928707481 / 10 ^ 12) := by
+theorem hsp4_135 : HasBallPackingInBall 4 135 (226956072662 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_135
 
-theorem hsp4_file_135 : BallData 4 135 100000000000000000000 (226928707481 / 10 ^ 12) Cells.h4_135 := by
+theorem hsp4_file_135 : BallData 4 135 100000000000000000000 (226956072662 / 10 ^ 12) Cells.h4_135 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_135
 
-theorem hsp4_136 : HasBallPackingInBall 4 136 (226220276417 / 10 ^ 12) := by
+theorem hsp4_136 : HasBallPackingInBall 4 136 (226269430747 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_136
 
-theorem hsp4_file_136 : BallData 4 136 10000000000000000000 (226220276417 / 10 ^ 12) Cells.h4_136 := by
+theorem hsp4_file_136 : BallData 4 136 1000000000000000000000 (226269430747 / 10 ^ 12) Cells.h4_136 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_136
 
 theorem hsp4_137 : HasBallPackingInBall 4 137 (225759088581 / 10 ^ 12) := by
@@ -6494,10 +6494,10 @@ theorem hsp4_137 : HasBallPackingInBall 4 137 (225759088581 / 10 ^ 12) := by
 theorem hsp4_file_137 : BallData 4 137 10000000000000000000 (225759088581 / 10 ^ 12) Cells.h4_137 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_137
 
-theorem hsp4_139 : HasBallPackingInBall 4 139 (224955726432 / 10 ^ 12) := by
+theorem hsp4_139 : HasBallPackingInBall 4 139 (224955740862 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_139
 
-theorem hsp4_file_139 : BallData 4 139 100000000000000000000 (224955726432 / 10 ^ 12) Cells.h4_139 := by
+theorem hsp4_file_139 : BallData 4 139 100000000000000000000000000000000000 (224955740862 / 10 ^ 12) Cells.h4_139 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_139
 
 theorem hsp4_140 : HasBallPackingInBall 4 140 (224535562068 / 10 ^ 12) := by
@@ -6506,10 +6506,10 @@ theorem hsp4_140 : HasBallPackingInBall 4 140 (224535562068 / 10 ^ 12) := by
 theorem hsp4_file_140 : BallData 4 140 100000000000000000000 (224535562068 / 10 ^ 12) Cells.h4_140 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_140
 
-theorem hsp4_141 : HasBallPackingInBall 4 141 (224054394559 / 10 ^ 12) := by
+theorem hsp4_141 : HasBallPackingInBall 4 141 (224055315532 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_141
 
-theorem hsp4_file_141 : BallData 4 141 1000000000000000000 (224054394559 / 10 ^ 12) Cells.h4_141 := by
+theorem hsp4_file_141 : BallData 4 141 1000000000000000000000000 (224055315532 / 10 ^ 12) Cells.h4_141 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_141
 
 theorem hsp4_146 : HasBallPackingInBall 4 146 (222553052649 / 10 ^ 12) := by
@@ -6548,10 +6548,10 @@ theorem hsp4_151 : HasBallPackingInBall 4 151 (221156802771 / 10 ^ 12) := by
 theorem hsp4_file_151 : BallData 4 151 10000000000000000000 (221156802771 / 10 ^ 12) Cells.h4_151 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_151
 
-theorem hsp4_152 : HasBallPackingInBall 4 152 (220975027064 / 10 ^ 12) := by
+theorem hsp4_152 : HasBallPackingInBall 4 152 (221052031881 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_152
 
-theorem hsp4_file_152 : BallData 4 152 100000000000000000000 (220975027064 / 10 ^ 12) Cells.h4_152 := by
+theorem hsp4_file_152 : BallData 4 152 100000000000000000000 (221052031881 / 10 ^ 12) Cells.h4_152 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_152
 
 theorem hsp4_153 : HasBallPackingInBall 4 153 (220858547734 / 10 ^ 12) := by
@@ -6566,10 +6566,10 @@ theorem hsp4_154 : HasBallPackingInBall 4 154 (220708726049 / 10 ^ 12) := by
 theorem hsp4_file_154 : BallData 4 154 100000000000000000000 (220708726049 / 10 ^ 12) Cells.h4_154 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_154
 
-theorem hsp4_156 : HasBallPackingInBall 4 156 (220313764152 / 10 ^ 12) := by
+theorem hsp4_156 : HasBallPackingInBall 4 156 (220314098824 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_156
 
-theorem hsp4_file_156 : BallData 4 156 10000000000000000000 (220313764152 / 10 ^ 12) Cells.h4_156 := by
+theorem hsp4_file_156 : BallData 4 156 100000000000000000000 (220314098824 / 10 ^ 12) Cells.h4_156 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_156
 
 theorem hsp4_157 : HasBallPackingInBall 4 157 (219922828177 / 10 ^ 12) := by
@@ -6584,16 +6584,16 @@ theorem hsp4_158 : HasBallPackingInBall 4 158 (219266404507 / 10 ^ 12) := by
 theorem hsp4_file_158 : BallData 4 158 10000000000000000000 (219266404507 / 10 ^ 12) Cells.h4_158 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_158
 
-theorem hsp4_160 : HasBallPackingInBall 4 160 (218579353523 / 10 ^ 12) := by
+theorem hsp4_160 : HasBallPackingInBall 4 160 (218602338061 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_160
 
-theorem hsp4_file_160 : BallData 4 160 100000000000000000000 (218579353523 / 10 ^ 12) Cells.h4_160 := by
+theorem hsp4_file_160 : BallData 4 160 1000000000000000000000000 (218602338061 / 10 ^ 12) Cells.h4_160 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_160
 
-theorem hsp4_161 : HasBallPackingInBall 4 161 (217915888675 / 10 ^ 12) := by
+theorem hsp4_161 : HasBallPackingInBall 4 161 (218001010482 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_161
 
-theorem hsp4_file_161 : BallData 4 161 10000000000000000000 (217915888675 / 10 ^ 12) Cells.h4_161 := by
+theorem hsp4_file_161 : BallData 4 161 100000000000000000000 (218001010482 / 10 ^ 12) Cells.h4_161 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_161
 
 theorem hsp4_162 : HasBallPackingInBall 4 162 (217541109653 / 10 ^ 12) := by
@@ -6602,22 +6602,22 @@ theorem hsp4_162 : HasBallPackingInBall 4 162 (217541109653 / 10 ^ 12) := by
 theorem hsp4_file_162 : BallData 4 162 10000000000000000000 (217541109653 / 10 ^ 12) Cells.h4_162 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_162
 
-theorem hsp4_163 : HasBallPackingInBall 4 163 (217138006424 / 10 ^ 12) := by
+theorem hsp4_163 : HasBallPackingInBall 4 163 (217168614798 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_163
 
-theorem hsp4_file_163 : BallData 4 163 10000000000000000000 (217138006424 / 10 ^ 12) Cells.h4_163 := by
+theorem hsp4_file_163 : BallData 4 163 1000000000000000000000 (217168614798 / 10 ^ 12) Cells.h4_163 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_163
 
-theorem hsp4_164 : HasBallPackingInBall 4 164 (216917310522 / 10 ^ 12) := by
+theorem hsp4_164 : HasBallPackingInBall 4 164 (216917310600 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_164
 
-theorem hsp4_file_164 : BallData 4 164 100000000000000000000 (216917310522 / 10 ^ 12) Cells.h4_164 := by
+theorem hsp4_file_164 : BallData 4 164 100000000000000000000000000000000000 (216917310600 / 10 ^ 12) Cells.h4_164 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_164
 
-theorem hsp4_165 : HasBallPackingInBall 4 165 (216546339341 / 10 ^ 12) := by
+theorem hsp4_165 : HasBallPackingInBall 4 165 (216548631180 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_165
 
-theorem hsp4_file_165 : BallData 4 165 100000000000000000000 (216546339341 / 10 ^ 12) Cells.h4_165 := by
+theorem hsp4_file_165 : BallData 4 165 100000000000000000000 (216548631180 / 10 ^ 12) Cells.h4_165 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_165
 
 theorem hsp4_166 : HasBallPackingInBall 4 166 (216234236569 / 10 ^ 12) := by
@@ -6632,16 +6632,16 @@ theorem hsp4_168 : HasBallPackingInBall 4 168 (215994506816 / 10 ^ 12) := by
 theorem hsp4_file_168 : BallData 4 168 100000000000000000000 (215994506816 / 10 ^ 12) Cells.h4_168 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_168
 
-theorem hsp4_169 : HasBallPackingInBall 4 169 (215823292863 / 10 ^ 12) := by
+theorem hsp4_169 : HasBallPackingInBall 4 169 (215847750168 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_169
 
-theorem hsp4_file_169 : BallData 4 169 100000000000000000000 (215823292863 / 10 ^ 12) Cells.h4_169 := by
+theorem hsp4_file_169 : BallData 4 169 100000000000000000000 (215847750168 / 10 ^ 12) Cells.h4_169 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_169
 
-theorem hsp4_170 : HasBallPackingInBall 4 170 (215672640586 / 10 ^ 12) := by
+theorem hsp4_170 : HasBallPackingInBall 4 170 (215699037070 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_170
 
-theorem hsp4_file_170 : BallData 4 170 100000000000000000000 (215672640586 / 10 ^ 12) Cells.h4_170 := by
+theorem hsp4_file_170 : BallData 4 170 1000000000000000000000000 (215699037070 / 10 ^ 12) Cells.h4_170 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_170
 
 theorem hsp4_171 : HasBallPackingInBall 4 171 (215443431716 / 10 ^ 12) := by
@@ -6674,22 +6674,22 @@ theorem hsp4_177 : HasBallPackingInBall 4 177 (213210991566 / 10 ^ 12) := by
 theorem hsp4_file_177 : BallData 4 177 100000000000000000000 (213210991566 / 10 ^ 12) Cells.h4_177 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_177
 
-theorem hsp4_179 : HasBallPackingInBall 4 179 (212789701902 / 10 ^ 12) := by
+theorem hsp4_179 : HasBallPackingInBall 4 179 (212812530862 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_179
 
-theorem hsp4_file_179 : BallData 4 179 100000000000000000000 (212789701902 / 10 ^ 12) Cells.h4_179 := by
+theorem hsp4_file_179 : BallData 4 179 1000000000000000000000000 (212812530862 / 10 ^ 12) Cells.h4_179 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_179
 
-theorem hsp4_180 : HasBallPackingInBall 4 180 (212694522607 / 10 ^ 12) := by
+theorem hsp4_180 : HasBallPackingInBall 4 180 (212712017210 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_180
 
-theorem hsp4_file_180 : BallData 4 180 100000000000000000000 (212694522607 / 10 ^ 12) Cells.h4_180 := by
+theorem hsp4_file_180 : BallData 4 180 100000000000000000000 (212712017210 / 10 ^ 12) Cells.h4_180 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_180
 
-theorem hsp4_181 : HasBallPackingInBall 4 181 (212260780392 / 10 ^ 12) := by
+theorem hsp4_181 : HasBallPackingInBall 4 181 (212331832785 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_181
 
-theorem hsp4_file_181 : BallData 4 181 10000000000000000000 (212260780392 / 10 ^ 12) Cells.h4_181 := by
+theorem hsp4_file_181 : BallData 4 181 100000000000000000000 (212331832785 / 10 ^ 12) Cells.h4_181 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_181
 
 theorem hsp4_182 : HasBallPackingInBall 4 182 (211891520909 / 10 ^ 12) := by
@@ -6704,16 +6704,16 @@ theorem hsp4_183 : HasBallPackingInBall 4 183 (211435195412 / 10 ^ 12) := by
 theorem hsp4_file_183 : BallData 4 183 100000000000000000000 (211435195412 / 10 ^ 12) Cells.h4_183 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_183
 
-theorem hsp4_184 : HasBallPackingInBall 4 184 (211221871723 / 10 ^ 12) := by
+theorem hsp4_184 : HasBallPackingInBall 4 184 (211246724449 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_184
 
-theorem hsp4_file_184 : BallData 4 184 100000000000000000000 (211221871723 / 10 ^ 12) Cells.h4_184 := by
+theorem hsp4_file_184 : BallData 4 184 1000000000000000000000000 (211246724449 / 10 ^ 12) Cells.h4_184 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_184
 
-theorem hsp4_185 : HasBallPackingInBall 4 185 (211100266023 / 10 ^ 12) := by
+theorem hsp4_185 : HasBallPackingInBall 4 185 (211100268158 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_185
 
-theorem hsp4_file_185 : BallData 4 185 10000000000000000000 (211100266023 / 10 ^ 12) Cells.h4_185 := by
+theorem hsp4_file_185 : BallData 4 185 100000000000000000000000000000000000 (211100268158 / 10 ^ 12) Cells.h4_185 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_185
 
 theorem hsp4_186 : HasBallPackingInBall 4 186 (210975047128 / 10 ^ 12) := by
@@ -6722,22 +6722,22 @@ theorem hsp4_186 : HasBallPackingInBall 4 186 (210975047128 / 10 ^ 12) := by
 theorem hsp4_file_186 : BallData 4 186 100000000000000000000 (210975047128 / 10 ^ 12) Cells.h4_186 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_186
 
-theorem hsp4_188 : HasBallPackingInBall 4 188 (210611032283 / 10 ^ 12) := by
+theorem hsp4_188 : HasBallPackingInBall 4 188 (210613112307 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_188
 
-theorem hsp4_file_188 : BallData 4 188 10000000000000000000 (210611032283 / 10 ^ 12) Cells.h4_188 := by
+theorem hsp4_file_188 : BallData 4 188 100000000000000000000 (210613112307 / 10 ^ 12) Cells.h4_188 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_188
 
-theorem hsp4_189 : HasBallPackingInBall 4 189 (210243891796 / 10 ^ 12) := by
+theorem hsp4_189 : HasBallPackingInBall 4 189 (210251266945 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_189
 
-theorem hsp4_file_189 : BallData 4 189 10000000000000000000 (210243891796 / 10 ^ 12) Cells.h4_189 := by
+theorem hsp4_file_189 : BallData 4 189 100000000000000000000 (210251266945 / 10 ^ 12) Cells.h4_189 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_189
 
-theorem hsp4_191 : HasBallPackingInBall 4 191 (209707252827 / 10 ^ 12) := by
+theorem hsp4_191 : HasBallPackingInBall 4 191 (209709748805 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_191
 
-theorem hsp4_file_191 : BallData 4 191 100000000000000000000 (209707252827 / 10 ^ 12) Cells.h4_191 := by
+theorem hsp4_file_191 : BallData 4 191 1000000000000000000000000 (209709748805 / 10 ^ 12) Cells.h4_191 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_191
 
 theorem hsp4_192 : HasBallPackingInBall 4 192 (209250756029 / 10 ^ 12) := by
@@ -6758,28 +6758,28 @@ theorem hsp4_195 : HasBallPackingInBall 4 195 (208205432730 / 10 ^ 12) := by
 theorem hsp4_file_195 : BallData 4 195 100000000000000000000 (208205432730 / 10 ^ 12) Cells.h4_195 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_195
 
-theorem hsp4_196 : HasBallPackingInBall 4 196 (207781688986 / 10 ^ 12) := by
+theorem hsp4_196 : HasBallPackingInBall 4 196 (208043329179 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_196
 
-theorem hsp4_file_196 : BallData 4 196 100000000000000000000 (207781688986 / 10 ^ 12) Cells.h4_196 := by
+theorem hsp4_file_196 : BallData 4 196 1000000000000000000000000 (208043329179 / 10 ^ 12) Cells.h4_196 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_196
 
-theorem hsp4_197 : HasBallPackingInBall 4 197 (207936349359 / 10 ^ 12) := by
+theorem hsp4_197 : HasBallPackingInBall 4 197 (207947307143 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_197
 
-theorem hsp4_file_197 : BallData 4 197 10000000000000000000 (207936349359 / 10 ^ 12) Cells.h4_197 := by
+theorem hsp4_file_197 : BallData 4 197 100000000000000000000 (207947307143 / 10 ^ 12) Cells.h4_197 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_197
 
-theorem hsp4_198 : HasBallPackingInBall 4 198 (207693285998 / 10 ^ 12) := by
+theorem hsp4_198 : HasBallPackingInBall 4 198 (207693298568 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_198
 
-theorem hsp4_file_198 : BallData 4 198 10000000000000000000 (207693285998 / 10 ^ 12) Cells.h4_198 := by
+theorem hsp4_file_198 : BallData 4 198 100000000000000000000000000000000000 (207693298568 / 10 ^ 12) Cells.h4_198 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_198
 
-theorem hsp4_199 : HasBallPackingInBall 4 199 (207321018101 / 10 ^ 12) := by
+theorem hsp4_199 : HasBallPackingInBall 4 199 (207351138243 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_199
 
-theorem hsp4_file_199 : BallData 4 199 100000000000000000000 (207321018101 / 10 ^ 12) Cells.h4_199 := by
+theorem hsp4_file_199 : BallData 4 199 1000000000000000000000000 (207351138243 / 10 ^ 12) Cells.h4_199 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_199
 
 theorem hsp4_202 : HasBallPackingInBall 4 202 (206951179845 / 10 ^ 12) := by
@@ -6794,16 +6794,16 @@ theorem hsp4_203 : HasBallPackingInBall 4 203 (206829783452 / 10 ^ 12) := by
 theorem hsp4_file_203 : BallData 4 203 10000000000000000000 (206829783452 / 10 ^ 12) Cells.h4_203 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_203
 
-theorem hsp4_204 : HasBallPackingInBall 4 204 (206675517941 / 10 ^ 12) := by
+theorem hsp4_204 : HasBallPackingInBall 4 204 (206676822922 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_204
 
-theorem hsp4_file_204 : BallData 4 204 100000000000000000000 (206675517941 / 10 ^ 12) Cells.h4_204 := by
+theorem hsp4_file_204 : BallData 4 204 100000000000000000000 (206676822922 / 10 ^ 12) Cells.h4_204 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_204
 
-theorem hsp4_206 : HasBallPackingInBall 4 206 (205971482636 / 10 ^ 12) := by
+theorem hsp4_206 : HasBallPackingInBall 4 206 (205976944274 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_206
 
-theorem hsp4_file_206 : BallData 4 206 100000000000000000000 (205971482636 / 10 ^ 12) Cells.h4_206 := by
+theorem hsp4_file_206 : BallData 4 206 1000000000000000000000000 (205976944274 / 10 ^ 12) Cells.h4_206 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_206
 
 theorem hsp4_208 : HasBallPackingInBall 4 208 (205330617501 / 10 ^ 12) := by
@@ -6854,28 +6854,28 @@ theorem hsp4_215 : HasBallPackingInBall 4 215 (203768549651 / 10 ^ 12) := by
 theorem hsp4_file_215 : BallData 4 215 10000000000000000000000 (203768549651 / 10 ^ 12) Cells.h4_215 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_215
 
-theorem hsp4_216 : HasBallPackingInBall 4 216 (203623330979 / 10 ^ 12) := by
+theorem hsp4_216 : HasBallPackingInBall 4 216 (203623919475 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_216
 
-theorem hsp4_file_216 : BallData 4 216 1000000000000000000000000 (203623330979 / 10 ^ 12) Cells.h4_216 := by
+theorem hsp4_file_216 : BallData 4 216 1000000000000000000000000 (203623919475 / 10 ^ 12) Cells.h4_216 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_216
 
-theorem hsp4_217 : HasBallPackingInBall 4 217 (203442478499 / 10 ^ 12) := by
+theorem hsp4_217 : HasBallPackingInBall 4 217 (203442478569 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_217
 
-theorem hsp4_file_217 : BallData 4 217 100000000000000000000000 (203442478499 / 10 ^ 12) Cells.h4_217 := by
+theorem hsp4_file_217 : BallData 4 217 100000000000000000000000000000000000 (203442478569 / 10 ^ 12) Cells.h4_217 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_217
 
-theorem hsp4_220 : HasBallPackingInBall 4 220 (202685167557 / 10 ^ 12) := by
+theorem hsp4_220 : HasBallPackingInBall 4 220 (202714231899 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_220
 
-theorem hsp4_file_220 : BallData 4 220 100000000000000000000 (202685167557 / 10 ^ 12) Cells.h4_220 := by
+theorem hsp4_file_220 : BallData 4 220 100000000000000000000 (202714231899 / 10 ^ 12) Cells.h4_220 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_220
 
-theorem hsp4_221 : HasBallPackingInBall 4 221 (202450366636 / 10 ^ 12) := by
+theorem hsp4_221 : HasBallPackingInBall 4 221 (202470147206 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_221
 
-theorem hsp4_file_221 : BallData 4 221 100000000000000000000 (202450366636 / 10 ^ 12) Cells.h4_221 := by
+theorem hsp4_file_221 : BallData 4 221 100000000000000000000 (202470147206 / 10 ^ 12) Cells.h4_221 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_221
 
 theorem hsp4_222 : HasBallPackingInBall 4 222 (202232151563 / 10 ^ 12) := by
@@ -6914,16 +6914,16 @@ theorem hsp4_230 : HasBallPackingInBall 4 230 (200704771529 / 10 ^ 12) := by
 theorem hsp4_file_230 : BallData 4 230 100000000000000000000 (200704771529 / 10 ^ 12) Cells.h4_230 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_230
 
-theorem hsp4_231 : HasBallPackingInBall 4 231 (200484100694 / 10 ^ 12) := by
+theorem hsp4_231 : HasBallPackingInBall 4 231 (200484282094 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_231
 
-theorem hsp4_file_231 : BallData 4 231 100000000000000000000 (200484100694 / 10 ^ 12) Cells.h4_231 := by
+theorem hsp4_file_231 : BallData 4 231 100000000000000000000 (200484282094 / 10 ^ 12) Cells.h4_231 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_231
 
-theorem hsp4_232 : HasBallPackingInBall 4 232 (200208360780 / 10 ^ 12) := by
+theorem hsp4_232 : HasBallPackingInBall 4 232 (200211689601 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_232
 
-theorem hsp4_file_232 : BallData 4 232 100000000000000000000 (200208360780 / 10 ^ 12) Cells.h4_232 := by
+theorem hsp4_file_232 : BallData 4 232 1000000000000000000000000 (200211689601 / 10 ^ 12) Cells.h4_232 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_232
 
 theorem hsp4_233 : HasBallPackingInBall 4 233 (199900339920 / 10 ^ 12) := by
@@ -6932,10 +6932,10 @@ theorem hsp4_233 : HasBallPackingInBall 4 233 (199900339920 / 10 ^ 12) := by
 theorem hsp4_file_233 : BallData 4 233 100000000000000000000 (199900339920 / 10 ^ 12) Cells.h4_233 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_233
 
-theorem hsp4_234 : HasBallPackingInBall 4 234 (199539737750 / 10 ^ 12) := by
+theorem hsp4_234 : HasBallPackingInBall 4 234 (199545594322 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_234
 
-theorem hsp4_file_234 : BallData 4 234 100000000000000000000 (199539737750 / 10 ^ 12) Cells.h4_234 := by
+theorem hsp4_file_234 : BallData 4 234 100000000000000000000 (199545594322 / 10 ^ 12) Cells.h4_234 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_234
 
 theorem hsp4_235 : HasBallPackingInBall 4 235 (199290310301 / 10 ^ 12) := by
@@ -6944,10 +6944,10 @@ theorem hsp4_235 : HasBallPackingInBall 4 235 (199290310301 / 10 ^ 12) := by
 theorem hsp4_file_235 : BallData 4 235 100000000000000000000 (199290310301 / 10 ^ 12) Cells.h4_235 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_235
 
-theorem hsp4_236 : HasBallPackingInBall 4 236 (199053343137 / 10 ^ 12) := by
+theorem hsp4_236 : HasBallPackingInBall 4 236 (199053674152 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_236
 
-theorem hsp4_file_236 : BallData 4 236 100000000000000000000 (199053343137 / 10 ^ 12) Cells.h4_236 := by
+theorem hsp4_file_236 : BallData 4 236 100000000000000000000 (199053674152 / 10 ^ 12) Cells.h4_236 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_236
 
 theorem hsp4_237 : HasBallPackingInBall 4 237 (198818042623 / 10 ^ 12) := by
@@ -6974,10 +6974,10 @@ theorem hsp4_243 : HasBallPackingInBall 4 243 (197945295238 / 10 ^ 12) := by
 theorem hsp4_file_243 : BallData 4 243 100000000000000000000 (197945295238 / 10 ^ 12) Cells.h4_243 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_243
 
-theorem hsp4_244 : HasBallPackingInBall 4 244 (197634027810 / 10 ^ 12) := by
+theorem hsp4_244 : HasBallPackingInBall 4 244 (197634423778 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_244
 
-theorem hsp4_file_244 : BallData 4 244 100000000000000000000 (197634027810 / 10 ^ 12) Cells.h4_244 := by
+theorem hsp4_file_244 : BallData 4 244 1000000000000000000000000 (197634423778 / 10 ^ 12) Cells.h4_244 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_244
 
 theorem hsp4_247 : HasBallPackingInBall 4 247 (197040091397 / 10 ^ 12) := by
@@ -6992,16 +6992,16 @@ theorem hsp4_248 : HasBallPackingInBall 4 248 (196957688462 / 10 ^ 12) := by
 theorem hsp4_file_248 : BallData 4 248 100000000000000000000 (196957688462 / 10 ^ 12) Cells.h4_248 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_248
 
-theorem hsp4_253 : HasBallPackingInBall 4 253 (196097940469 / 10 ^ 12) := by
+theorem hsp4_253 : HasBallPackingInBall 4 253 (196098607555 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_253
 
-theorem hsp4_file_253 : BallData 4 253 100000000000000000000 (196097940469 / 10 ^ 12) Cells.h4_253 := by
+theorem hsp4_file_253 : BallData 4 253 100000000000000000000 (196098607555 / 10 ^ 12) Cells.h4_253 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_253
 
-theorem hsp4_257 : HasBallPackingInBall 4 257 (195349087420 / 10 ^ 12) := by
+theorem hsp4_257 : HasBallPackingInBall 4 257 (195356290559 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_257
 
-theorem hsp4_file_257 : BallData 4 257 100000000000000000000 (195349087420 / 10 ^ 12) Cells.h4_257 := by
+theorem hsp4_file_257 : BallData 4 257 100000000000000000000 (195356290559 / 10 ^ 12) Cells.h4_257 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_257
 
 theorem hsp4_258 : HasBallPackingInBall 4 258 (195243503827 / 10 ^ 12) := by
@@ -7010,16 +7010,16 @@ theorem hsp4_258 : HasBallPackingInBall 4 258 (195243503827 / 10 ^ 12) := by
 theorem hsp4_file_258 : BallData 4 258 100000000000000000000 (195243503827 / 10 ^ 12) Cells.h4_258 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_258
 
-theorem hsp4_266 : HasBallPackingInBall 4 266 (193622624228 / 10 ^ 12) := by
+theorem hsp4_266 : HasBallPackingInBall 4 266 (193623686270 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_266
 
-theorem hsp4_file_266 : BallData 4 266 100000000000000000000 (193622624228 / 10 ^ 12) Cells.h4_266 := by
+theorem hsp4_file_266 : BallData 4 266 100000000000000000000 (193623686270 / 10 ^ 12) Cells.h4_266 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_266
 
-theorem hsp4_267 : HasBallPackingInBall 4 267 (193347769060 / 10 ^ 12) := by
+theorem hsp4_267 : HasBallPackingInBall 4 267 (193356887809 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_267
 
-theorem hsp4_file_267 : BallData 4 267 100000000000000000000 (193347769060 / 10 ^ 12) Cells.h4_267 := by
+theorem hsp4_file_267 : BallData 4 267 1000000000000000000000000 (193356887809 / 10 ^ 12) Cells.h4_267 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_267
 
 theorem hsp4_270 : HasBallPackingInBall 4 270 (192901594925 / 10 ^ 12) := by
@@ -7040,10 +7040,10 @@ theorem hsp4_274 : HasBallPackingInBall 4 274 (192132172620 / 10 ^ 12) := by
 theorem hsp4_file_274 : BallData 4 274 100000000000000000000 (192132172620 / 10 ^ 12) Cells.h4_274 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_274
 
-theorem hsp4_278 : HasBallPackingInBall 4 278 (191573816249 / 10 ^ 12) := by
+theorem hsp4_278 : HasBallPackingInBall 4 278 (191574588211 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_278
 
-theorem hsp4_file_278 : BallData 4 278 100000000000000000000 (191573816249 / 10 ^ 12) Cells.h4_278 := by
+theorem hsp4_file_278 : BallData 4 278 100000000000000000000 (191574588211 / 10 ^ 12) Cells.h4_278 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_278
 
 theorem hsp4_279 : HasBallPackingInBall 4 279 (191418435597 / 10 ^ 12) := by
@@ -7058,10 +7058,10 @@ theorem hsp4_281 : HasBallPackingInBall 4 281 (191164426032 / 10 ^ 12) := by
 theorem hsp4_file_281 : BallData 4 281 100000000000000000000 (191164426032 / 10 ^ 12) Cells.h4_281 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_281
 
-theorem hsp4_282 : HasBallPackingInBall 4 282 (190919530506 / 10 ^ 12) := by
+theorem hsp4_282 : HasBallPackingInBall 4 282 (190927238545 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_282
 
-theorem hsp4_file_282 : BallData 4 282 100000000000000000000 (190919530506 / 10 ^ 12) Cells.h4_282 := by
+theorem hsp4_file_282 : BallData 4 282 1000000000000000000000000 (190927238545 / 10 ^ 12) Cells.h4_282 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_282
 
 theorem hsp4_283 : HasBallPackingInBall 4 283 (190683079202 / 10 ^ 12) := by
@@ -7082,16 +7082,16 @@ theorem hsp4_286 : HasBallPackingInBall 4 286 (190029401480 / 10 ^ 12) := by
 theorem hsp4_file_286 : BallData 4 286 100000000000000000000 (190029401480 / 10 ^ 12) Cells.h4_286 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_286
 
-theorem hsp4_290 : HasBallPackingInBall 4 290 (189546118203 / 10 ^ 12) := by
+theorem hsp4_290 : HasBallPackingInBall 4 290 (189559750438 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_290
 
-theorem hsp4_file_290 : BallData 4 290 100000000000000000000 (189546118203 / 10 ^ 12) Cells.h4_290 := by
+theorem hsp4_file_290 : BallData 4 290 1000000000000000000000000 (189559750438 / 10 ^ 12) Cells.h4_290 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_290
 
-theorem hsp4_291 : HasBallPackingInBall 4 291 (189312741758 / 10 ^ 12) := by
+theorem hsp4_291 : HasBallPackingInBall 4 291 (189354568415 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_291
 
-theorem hsp4_file_291 : BallData 4 291 100000000000000000000 (189312741758 / 10 ^ 12) Cells.h4_291 := by
+theorem hsp4_file_291 : BallData 4 291 100000000000000000000 (189354568415 / 10 ^ 12) Cells.h4_291 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_291
 
 theorem hsp4_294 : HasBallPackingInBall 4 294 (188839367350 / 10 ^ 12) := by
@@ -7106,16 +7106,16 @@ theorem hsp4_295 : HasBallPackingInBall 4 295 (188587416666 / 10 ^ 12) := by
 theorem hsp4_file_295 : BallData 4 295 100000000000000000000 (188587416666 / 10 ^ 12) Cells.h4_295 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_295
 
-theorem hsp4_296 : HasBallPackingInBall 4 296 (188411624623 / 10 ^ 12) := by
+theorem hsp4_296 : HasBallPackingInBall 4 296 (188417738139 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_296
 
-theorem hsp4_file_296 : BallData 4 296 100000000000000000000 (188411624623 / 10 ^ 12) Cells.h4_296 := by
+theorem hsp4_file_296 : BallData 4 296 100000000000000000000 (188417738139 / 10 ^ 12) Cells.h4_296 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_296
 
-theorem hsp4_297 : HasBallPackingInBall 4 297 (188263626686 / 10 ^ 12) := by
+theorem hsp4_297 : HasBallPackingInBall 4 297 (188271687947 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_297
 
-theorem hsp4_file_297 : BallData 4 297 100000000000000000000 (188263626686 / 10 ^ 12) Cells.h4_297 := by
+theorem hsp4_file_297 : BallData 4 297 100000000000000000000 (188271687947 / 10 ^ 12) Cells.h4_297 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_297
 
 theorem hsp4_298 : HasBallPackingInBall 4 298 (188159008283 / 10 ^ 12) := by
@@ -7124,16 +7124,16 @@ theorem hsp4_298 : HasBallPackingInBall 4 298 (188159008283 / 10 ^ 12) := by
 theorem hsp4_file_298 : BallData 4 298 100000000000000000000 (188159008283 / 10 ^ 12) Cells.h4_298 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_298
 
-theorem hsp4_299 : HasBallPackingInBall 4 299 (188016059731 / 10 ^ 12) := by
+theorem hsp4_299 : HasBallPackingInBall 4 299 (188040626462 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_299
 
-theorem hsp4_file_299 : BallData 4 299 100000000000000000000 (188016059731 / 10 ^ 12) Cells.h4_299 := by
+theorem hsp4_file_299 : BallData 4 299 100000000000000000000 (188040626462 / 10 ^ 12) Cells.h4_299 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_299
 
-theorem hsp4_300 : HasBallPackingInBall 4 300 (187824803641 / 10 ^ 12) := by
+theorem hsp4_300 : HasBallPackingInBall 4 300 (187826695279 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInBall_of_check Cells.ok_hsp4_300
 
-theorem hsp4_file_300 : BallData 4 300 100000000000000000000 (187824803641 / 10 ^ 12) Cells.h4_300 := by
+theorem hsp4_file_300 : BallData 4 300 1000000000000000000000000 (187826695279 / 10 ^ 12) Cells.h4_300 := by
   simpa only [Nat.cast_ofNat] using ballData_of_check Cells.ok_hsp4_300
 
 theorem hsp5_39 : HasBallPackingInBall 5 39 (333339360904 / 10 ^ 12) := by
@@ -9296,10 +9296,10 @@ theorem scu_135 : HasBallPackingInCube 135 (100073715194 / 10 ^ 12) := by
 theorem scu_file_135 : CubeData 135 100000000000000000000 (100073715194 / 10 ^ 12) Cells.u_135 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_135
 
-theorem scu_137 : HasBallPackingInCube 137 (99905435714 / 10 ^ 12) := by
+theorem scu_137 : HasBallPackingInCube 137 (99905435742 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_137
 
-theorem scu_file_137 : CubeData 137 100000000000000000000 (99905435714 / 10 ^ 12) Cells.u_137 := by
+theorem scu_file_137 : CubeData 137 1000000000000000000000000000000 (99905435742 / 10 ^ 12) Cells.u_137 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_137
 
 theorem scu_149 : HasBallPackingInCube 149 (96921917626 / 10 ^ 12) := by
@@ -9308,22 +9308,22 @@ theorem scu_149 : HasBallPackingInCube 149 (96921917626 / 10 ^ 12) := by
 theorem scu_file_149 : CubeData 149 10000000000000000000 (96921917626 / 10 ^ 12) Cells.u_149 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_149
 
-theorem scu_180 : HasBallPackingInCube 180 (91677775529 / 10 ^ 12) := by
+theorem scu_180 : HasBallPackingInCube 180 (91677776134 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_180
 
-theorem scu_file_180 : CubeData 180 10000000000000000000 (91677775529 / 10 ^ 12) Cells.u_180 := by
+theorem scu_file_180 : CubeData 180 1000000000000000000000000000000 (91677776134 / 10 ^ 12) Cells.u_180 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_180
 
-theorem scu_181 : HasBallPackingInCube 181 (91532786910 / 10 ^ 12) := by
+theorem scu_181 : HasBallPackingInCube 181 (91532786917 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_181
 
-theorem scu_file_181 : CubeData 181 1000000000000000000000000000000000 (91532786910 / 10 ^ 12) Cells.u_181 := by
+theorem scu_file_181 : CubeData 181 1000000000000000000000000000000 (91532786917 / 10 ^ 12) Cells.u_181 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_181
 
-theorem scu_185 : HasBallPackingInCube 185 (91300026500 / 10 ^ 12) := by
+theorem scu_185 : HasBallPackingInCube 185 (91300028977 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_185
 
-theorem scu_file_185 : CubeData 185 10000000000000000000 (91300026500 / 10 ^ 12) Cells.u_185 := by
+theorem scu_file_185 : CubeData 185 1000000000000000000000000000000 (91300028977 / 10 ^ 12) Cells.u_185 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_185
 
 theorem scu_199 : HasBallPackingInCube 199 (89087751663 / 10 ^ 12) := by
@@ -9332,28 +9332,28 @@ theorem scu_199 : HasBallPackingInCube 199 (89087751663 / 10 ^ 12) := by
 theorem scu_file_199 : CubeData 199 100000000000000000000000000 (89087751663 / 10 ^ 12) Cells.u_199 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_199
 
-theorem scu_201 : HasBallPackingInCube 201 (88560451340 / 10 ^ 12) := by
+theorem scu_201 : HasBallPackingInCube 201 (88560452044 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_201
 
-theorem scu_file_201 : CubeData 201 100000000000000000000 (88560451340 / 10 ^ 12) Cells.u_201 := by
+theorem scu_file_201 : CubeData 201 1000000000000000000000000000000 (88560452044 / 10 ^ 12) Cells.u_201 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_201
 
-theorem scu_204 : HasBallPackingInCube 204 (88071103541 / 10 ^ 12) := by
+theorem scu_204 : HasBallPackingInCube 204 (88071207490 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_204
 
-theorem scu_file_204 : CubeData 204 100000000000000000000 (88071103541 / 10 ^ 12) Cells.u_204 := by
+theorem scu_file_204 : CubeData 204 1000000000000000000000000000000 (88071207490 / 10 ^ 12) Cells.u_204 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_204
 
-theorem scu_205 : HasBallPackingInCube 205 (87970806882 / 10 ^ 12) := by
+theorem scu_205 : HasBallPackingInCube 205 (87970807054 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_205
 
-theorem scu_file_205 : CubeData 205 100000000000000000000 (87970806882 / 10 ^ 12) Cells.u_205 := by
+theorem scu_file_205 : CubeData 205 1000000000000000000000000000000 (87970807054 / 10 ^ 12) Cells.u_205 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_205
 
-theorem scu_222 : HasBallPackingInCube 222 (85986633759 / 10 ^ 12) := by
+theorem scu_222 : HasBallPackingInCube 222 (85986639983 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_222
 
-theorem scu_file_222 : CubeData 222 1000000000000000000000 (85986633759 / 10 ^ 12) Cells.u_222 := by
+theorem scu_file_222 : CubeData 222 1000000000000000000000000000000 (85986639983 / 10 ^ 12) Cells.u_222 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_222
 
 theorem scu_223 : HasBallPackingInCube 223 (85654800176 / 10 ^ 12) := by
@@ -9362,16 +9362,16 @@ theorem scu_223 : HasBallPackingInCube 223 (85654800176 / 10 ^ 12) := by
 theorem scu_file_223 : CubeData 223 100000000000000000000 (85654800176 / 10 ^ 12) Cells.u_223 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_223
 
-theorem scu_231 : HasBallPackingInCube 231 (84716426018 / 10 ^ 12) := by
+theorem scu_231 : HasBallPackingInCube 231 (84716428377 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_231
 
-theorem scu_file_231 : CubeData 231 1000000000000000000000 (84716426018 / 10 ^ 12) Cells.u_231 := by
+theorem scu_file_231 : CubeData 231 1000000000000000000000000000000 (84716428377 / 10 ^ 12) Cells.u_231 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_231
 
-theorem scu_233 : HasBallPackingInCube 233 (84495740579 / 10 ^ 12) := by
+theorem scu_233 : HasBallPackingInCube 233 (84495753379 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_233
 
-theorem scu_file_233 : CubeData 233 10000000000000000000000 (84495740579 / 10 ^ 12) Cells.u_233 := by
+theorem scu_file_233 : CubeData 233 1000000000000000000000000000000 (84495753379 / 10 ^ 12) Cells.u_233 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_233
 
 theorem scu_257 : HasBallPackingInCube 257 (82873097017 / 10 ^ 12) := by
@@ -9380,28 +9380,28 @@ theorem scu_257 : HasBallPackingInCube 257 (82873097017 / 10 ^ 12) := by
 theorem scu_file_257 : CubeData 257 1000000000000000000 (82873097017 / 10 ^ 12) Cells.u_257 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_257
 
-theorem scu_258 : HasBallPackingInCube 258 (82522503045 / 10 ^ 12) := by
+theorem scu_258 : HasBallPackingInCube 258 (82522509533 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_258
 
-theorem scu_file_258 : CubeData 258 1000000000000000000 (82522503045 / 10 ^ 12) Cells.u_258 := by
+theorem scu_file_258 : CubeData 258 1000000000000000000000000000000 (82522509533 / 10 ^ 12) Cells.u_258 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_258
 
-theorem scu_259 : HasBallPackingInCube 259 (81718519903 / 10 ^ 12) := by
+theorem scu_259 : HasBallPackingInCube 259 (81718557879 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_259
 
-theorem scu_file_259 : CubeData 259 1000000000000000000000 (81718519903 / 10 ^ 12) Cells.u_259 := by
+theorem scu_file_259 : CubeData 259 1000000000000000000000000000000 (81718557879 / 10 ^ 12) Cells.u_259 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_259
 
-theorem scu_261 : HasBallPackingInCube 261 (81598008332 / 10 ^ 12) := by
+theorem scu_261 : HasBallPackingInCube 261 (81598017046 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_261
 
-theorem scu_file_261 : CubeData 261 10000000000000000000000 (81598008332 / 10 ^ 12) Cells.u_261 := by
+theorem scu_file_261 : CubeData 261 1000000000000000000000000000000 (81598017046 / 10 ^ 12) Cells.u_261 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_261
 
-theorem scu_262 : HasBallPackingInCube 262 (81592269579 / 10 ^ 12) := by
+theorem scu_262 : HasBallPackingInCube 262 (81592282719 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_262
 
-theorem scu_file_262 : CubeData 262 1000000000000000000000000000 (81592269579 / 10 ^ 12) Cells.u_262 := by
+theorem scu_file_262 : CubeData 262 1000000000000000000000000000000 (81592282719 / 10 ^ 12) Cells.u_262 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_262
 
 theorem scu_263 : HasBallPackingInCube 263 (81591794859 / 10 ^ 12) := by
@@ -9410,16 +9410,16 @@ theorem scu_263 : HasBallPackingInCube 263 (81591794859 / 10 ^ 12) := by
 theorem scu_file_263 : CubeData 263 100000000000000000000000000000000 (81591794859 / 10 ^ 12) Cells.u_263 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_263
 
-theorem scu_264 : HasBallPackingInCube 264 (81426305400 / 10 ^ 12) := by
+theorem scu_264 : HasBallPackingInCube 264 (81426337369 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_264
 
-theorem scu_file_264 : CubeData 264 100000000000000000000000 (81426305400 / 10 ^ 12) Cells.u_264 := by
+theorem scu_file_264 : CubeData 264 1000000000000000000000000000000 (81426337369 / 10 ^ 12) Cells.u_264 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_264
 
-theorem scu_265 : HasBallPackingInCube 265 (81426324491 / 10 ^ 12) := by
+theorem scu_265 : HasBallPackingInCube 265 (81426337369 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_265
 
-theorem scu_file_265 : CubeData 265 100000000000000000000000 (81426324491 / 10 ^ 12) Cells.u_265 := by
+theorem scu_file_265 : CubeData 265 1000000000000000000000000000000 (81426337369 / 10 ^ 12) Cells.u_265 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_265
 
 theorem scu_281 : HasBallPackingInCube 281 (80168056013 / 10 ^ 12) := by
@@ -9428,10 +9428,10 @@ theorem scu_281 : HasBallPackingInCube 281 (80168056013 / 10 ^ 12) := by
 theorem scu_file_281 : CubeData 281 10000000000000000000 (80168056013 / 10 ^ 12) Cells.u_281 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_281
 
-theorem scu_283 : HasBallPackingInCube 283 (80094836032 / 10 ^ 12) := by
+theorem scu_283 : HasBallPackingInCube 283 (80094839492 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_283
 
-theorem scu_file_283 : CubeData 283 10000000000000000000000 (80094836032 / 10 ^ 12) Cells.u_283 := by
+theorem scu_file_283 : CubeData 283 1000000000000000000000000000000 (80094839492 / 10 ^ 12) Cells.u_283 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_283
 
 theorem scu_289 : HasBallPackingInCube 289 (79394222320 / 10 ^ 12) := by
@@ -9452,10 +9452,10 @@ theorem scu_291 : HasBallPackingInCube 291 (78989087473 / 10 ^ 12) := by
 theorem scu_file_291 : CubeData 291 100000000000000000000 (78989087473 / 10 ^ 12) Cells.u_291 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_291
 
-theorem scu_292 : HasBallPackingInCube 292 (78885616324 / 10 ^ 12) := by
+theorem scu_292 : HasBallPackingInCube 292 (78885624437 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_292
 
-theorem scu_file_292 : CubeData 292 10000000000000000000 (78885616324 / 10 ^ 12) Cells.u_292 := by
+theorem scu_file_292 : CubeData 292 1000000000000000000000000000000 (78885624437 / 10 ^ 12) Cells.u_292 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_292
 
 theorem scu_293 : HasBallPackingInCube 293 (78719413381 / 10 ^ 12) := by
@@ -9464,16 +9464,16 @@ theorem scu_293 : HasBallPackingInCube 293 (78719413381 / 10 ^ 12) := by
 theorem scu_file_293 : CubeData 293 10000000000000000000 (78719413381 / 10 ^ 12) Cells.u_293 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_293
 
-theorem scu_294 : HasBallPackingInCube 294 (78555734647 / 10 ^ 12) := by
+theorem scu_294 : HasBallPackingInCube 294 (78555740262 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_294
 
-theorem scu_file_294 : CubeData 294 1000000000000000000000 (78555734647 / 10 ^ 12) Cells.u_294 := by
+theorem scu_file_294 : CubeData 294 1000000000000000000000000000000 (78555740262 / 10 ^ 12) Cells.u_294 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_294
 
-theorem scu_295 : HasBallPackingInCube 295 (78505505487 / 10 ^ 12) := by
+theorem scu_295 : HasBallPackingInCube 295 (78505595160 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_295
 
-theorem scu_file_295 : CubeData 295 100000000000000000000 (78505505487 / 10 ^ 12) Cells.u_295 := by
+theorem scu_file_295 : CubeData 295 1000000000000000000000000000000 (78505595160 / 10 ^ 12) Cells.u_295 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_295
 
 theorem scu_296 : HasBallPackingInCube 296 (78366406992 / 10 ^ 12) := by
@@ -9500,40 +9500,40 @@ theorem scu_299 : HasBallPackingInCube 299 (78233960109 / 10 ^ 12) := by
 theorem scu_file_299 : CubeData 299 10000000000000000000 (78233960109 / 10 ^ 12) Cells.u_299 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_299
 
-theorem scu_300 : HasBallPackingInCube 300 (77973429717 / 10 ^ 12) := by
+theorem scu_300 : HasBallPackingInCube 300 (77976187130 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_300
 
-theorem scu_file_300 : CubeData 300 10000000000000000000 (77973429717 / 10 ^ 12) Cells.u_300 := by
+theorem scu_file_300 : CubeData 300 1000000000000000000000000000000 (77976187130 / 10 ^ 12) Cells.u_300 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_300
 
-theorem scu_301 : HasBallPackingInCube 301 (77976106152 / 10 ^ 12) := by
+theorem scu_301 : HasBallPackingInCube 301 (77976187130 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_301
 
-theorem scu_file_301 : CubeData 301 10000000000000000000 (77976106152 / 10 ^ 12) Cells.u_301 := by
+theorem scu_file_301 : CubeData 301 1000000000000000000000000000000 (77976187130 / 10 ^ 12) Cells.u_301 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_301
 
-theorem scu_302 : HasBallPackingInCube 302 (77948392223 / 10 ^ 12) := by
+theorem scu_302 : HasBallPackingInCube 302 (77948444837 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_302
 
-theorem scu_file_302 : CubeData 302 100000000000000000000 (77948392223 / 10 ^ 12) Cells.u_302 := by
+theorem scu_file_302 : CubeData 302 1000000000000000000000000000000 (77948444837 / 10 ^ 12) Cells.u_302 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_302
 
-theorem scu_303 : HasBallPackingInCube 303 (77919970062 / 10 ^ 12) := by
+theorem scu_303 : HasBallPackingInCube 303 (77919998050 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_303
 
-theorem scu_file_303 : CubeData 303 10000000000000000000 (77919970062 / 10 ^ 12) Cells.u_303 := by
+theorem scu_file_303 : CubeData 303 1000000000000000000000000000000 (77919998050 / 10 ^ 12) Cells.u_303 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_303
 
-theorem scu_304 : HasBallPackingInCube 304 (77897076012 / 10 ^ 12) := by
+theorem scu_304 : HasBallPackingInCube 304 (77897103901 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_304
 
-theorem scu_file_304 : CubeData 304 10000000000000000000 (77897076012 / 10 ^ 12) Cells.u_304 := by
+theorem scu_file_304 : CubeData 304 1000000000000000000000000000000 (77897103901 / 10 ^ 12) Cells.u_304 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_304
 
-theorem scu_305 : HasBallPackingInCube 305 (77873810225 / 10 ^ 12) := by
+theorem scu_305 : HasBallPackingInCube 305 (77873816077 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_305
 
-theorem scu_file_305 : CubeData 305 10000000000000000000 (77873810225 / 10 ^ 12) Cells.u_305 := by
+theorem scu_file_305 : CubeData 305 1000000000000000000000000000000 (77873816077 / 10 ^ 12) Cells.u_305 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_305
 
 theorem scu_306 : HasBallPackingInCube 306 (77871316244 / 10 ^ 12) := by
@@ -9554,10 +9554,10 @@ theorem scu_322 : HasBallPackingInCube 322 (76594575635 / 10 ^ 12) := by
 theorem scu_file_322 : CubeData 322 10000000000000000000 (76594575635 / 10 ^ 12) Cells.u_322 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_322
 
-theorem scu_323 : HasBallPackingInCube 323 (76281229477 / 10 ^ 12) := by
+theorem scu_323 : HasBallPackingInCube 323 (76281304189 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_323
 
-theorem scu_file_323 : CubeData 323 100000000000000000000 (76281229477 / 10 ^ 12) Cells.u_323 := by
+theorem scu_file_323 : CubeData 323 1000000000000000000000000000000 (76281304189 / 10 ^ 12) Cells.u_323 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_323
 
 theorem scu_324 : HasBallPackingInCube 324 (76258064915 / 10 ^ 12) := by
@@ -9566,10 +9566,10 @@ theorem scu_324 : HasBallPackingInCube 324 (76258064915 / 10 ^ 12) := by
 theorem scu_file_324 : CubeData 324 100000000000000000000 (76258064915 / 10 ^ 12) Cells.u_324 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_324
 
-theorem scu_325 : HasBallPackingInCube 325 (76223044359 / 10 ^ 12) := by
+theorem scu_325 : HasBallPackingInCube 325 (76223088699 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_325
 
-theorem scu_file_325 : CubeData 325 100000000000000000000 (76223044359 / 10 ^ 12) Cells.u_325 := by
+theorem scu_file_325 : CubeData 325 1000000000000000000000000000000 (76223088699 / 10 ^ 12) Cells.u_325 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_325
 
 theorem scu_326 : HasBallPackingInCube 326 (76124794254 / 10 ^ 12) := by
@@ -9578,10 +9578,10 @@ theorem scu_326 : HasBallPackingInCube 326 (76124794254 / 10 ^ 12) := by
 theorem scu_file_326 : CubeData 326 100000000000000000000 (76124794254 / 10 ^ 12) Cells.u_326 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_326
 
-theorem scu_327 : HasBallPackingInCube 327 (75939318820 / 10 ^ 12) := by
+theorem scu_327 : HasBallPackingInCube 327 (75939355029 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_327
 
-theorem scu_file_327 : CubeData 327 10000000000000000000 (75939318820 / 10 ^ 12) Cells.u_327 := by
+theorem scu_file_327 : CubeData 327 1000000000000000000000000000000 (75939355029 / 10 ^ 12) Cells.u_327 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_327
 
 theorem scu_328 : HasBallPackingInCube 328 (75757981444 / 10 ^ 12) := by
@@ -9590,88 +9590,88 @@ theorem scu_328 : HasBallPackingInCube 328 (75757981444 / 10 ^ 12) := by
 theorem scu_file_328 : CubeData 328 10000000000000000000 (75757981444 / 10 ^ 12) Cells.u_328 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_328
 
-theorem scu_329 : HasBallPackingInCube 329 (75680121113 / 10 ^ 12) := by
+theorem scu_329 : HasBallPackingInCube 329 (75680150279 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_329
 
-theorem scu_file_329 : CubeData 329 10000000000000000000 (75680121113 / 10 ^ 12) Cells.u_329 := by
+theorem scu_file_329 : CubeData 329 1000000000000000000000000000000 (75680150279 / 10 ^ 12) Cells.u_329 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_329
 
-theorem scu_330 : HasBallPackingInCube 330 (75672713176 / 10 ^ 12) := by
+theorem scu_330 : HasBallPackingInCube 330 (75672755490 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_330
 
-theorem scu_file_330 : CubeData 330 10000000000000000000 (75672713176 / 10 ^ 12) Cells.u_330 := by
+theorem scu_file_330 : CubeData 330 1000000000000000000000000000000 (75672755490 / 10 ^ 12) Cells.u_330 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_330
 
-theorem scu_331 : HasBallPackingInCube 331 (75660816923 / 10 ^ 12) := by
+theorem scu_331 : HasBallPackingInCube 331 (75660854399 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_331
 
-theorem scu_file_331 : CubeData 331 10000000000000000000 (75660816923 / 10 ^ 12) Cells.u_331 := by
+theorem scu_file_331 : CubeData 331 1000000000000000000000000000000 (75660854399 / 10 ^ 12) Cells.u_331 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_331
 
-theorem scu_332 : HasBallPackingInCube 332 (75486148644 / 10 ^ 12) := by
+theorem scu_332 : HasBallPackingInCube 332 (75486149677 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_332
 
-theorem scu_file_332 : CubeData 332 10000000000000000000 (75486148644 / 10 ^ 12) Cells.u_332 := by
+theorem scu_file_332 : CubeData 332 1000000000000000000000000000000 (75486149677 / 10 ^ 12) Cells.u_332 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_332
 
-theorem scu_333 : HasBallPackingInCube 333 (75433047988 / 10 ^ 12) := by
+theorem scu_333 : HasBallPackingInCube 333 (75433054886 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_333
 
-theorem scu_file_333 : CubeData 333 10000000000000000000 (75433047988 / 10 ^ 12) Cells.u_333 := by
+theorem scu_file_333 : CubeData 333 1000000000000000000000000000000 (75433054886 / 10 ^ 12) Cells.u_333 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_333
 
-theorem scu_334 : HasBallPackingInCube 334 (75366728703 / 10 ^ 12) := by
+theorem scu_334 : HasBallPackingInCube 334 (75366778333 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_334
 
-theorem scu_file_334 : CubeData 334 1000000000000000000000 (75366728703 / 10 ^ 12) Cells.u_334 := by
+theorem scu_file_334 : CubeData 334 1000000000000000000000000000000 (75366778333 / 10 ^ 12) Cells.u_334 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_334
 
-theorem scu_335 : HasBallPackingInCube 335 (75219260333 / 10 ^ 12) := by
+theorem scu_335 : HasBallPackingInCube 335 (75219261948 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_335
 
-theorem scu_file_335 : CubeData 335 10000000000000000000 (75219260333 / 10 ^ 12) Cells.u_335 := by
+theorem scu_file_335 : CubeData 335 1000000000000000000000000000000 (75219261948 / 10 ^ 12) Cells.u_335 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_335
 
-theorem scu_336 : HasBallPackingInCube 336 (75186974239 / 10 ^ 12) := by
+theorem scu_336 : HasBallPackingInCube 336 (75186974266 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_336
 
-theorem scu_file_336 : CubeData 336 100000000000000000000 (75186974239 / 10 ^ 12) Cells.u_336 := by
+theorem scu_file_336 : CubeData 336 1000000000000000000000000000000 (75186974266 / 10 ^ 12) Cells.u_336 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_336
 
-theorem scu_337 : HasBallPackingInCube 337 (75154160768 / 10 ^ 12) := by
+theorem scu_337 : HasBallPackingInCube 337 (75154161117 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_337
 
-theorem scu_file_337 : CubeData 337 1000000000000000000000 (75154160768 / 10 ^ 12) Cells.u_337 := by
+theorem scu_file_337 : CubeData 337 1000000000000000000000000000000 (75154161117 / 10 ^ 12) Cells.u_337 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_337
 
-theorem scu_366 : HasBallPackingInCube 366 (74072371971 / 10 ^ 12) := by
+theorem scu_366 : HasBallPackingInCube 366 (74072382748 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_366
 
-theorem scu_file_366 : CubeData 366 1000000000000000000000 (74072371971 / 10 ^ 12) Cells.u_366 := by
+theorem scu_file_366 : CubeData 366 1000000000000000000000000000000 (74072382748 / 10 ^ 12) Cells.u_366 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_366
 
-theorem scu_367 : HasBallPackingInCube 367 (73869130213 / 10 ^ 12) := by
+theorem scu_367 : HasBallPackingInCube 367 (73869131622 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_367
 
-theorem scu_file_367 : CubeData 367 1000000000000000000000000 (73869130213 / 10 ^ 12) Cells.u_367 := by
+theorem scu_file_367 : CubeData 367 10000000000000000000000000000000000000000000000000000000000000000 (73869131622 / 10 ^ 12) Cells.u_367 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_367
 
-theorem scu_368 : HasBallPackingInCube 368 (73789033590 / 10 ^ 12) := by
+theorem scu_368 : HasBallPackingInCube 368 (73789078675 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_368
 
-theorem scu_file_368 : CubeData 368 1000000000000000000000 (73789033590 / 10 ^ 12) Cells.u_368 := by
+theorem scu_file_368 : CubeData 368 1000000000000000000000000000000 (73789078675 / 10 ^ 12) Cells.u_368 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_368
 
-theorem scu_369 : HasBallPackingInCube 369 (73582149338 / 10 ^ 12) := by
+theorem scu_369 : HasBallPackingInCube 369 (73582180353 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_369
 
-theorem scu_file_369 : CubeData 369 10000000000000000000000 (73582149338 / 10 ^ 12) Cells.u_369 := by
+theorem scu_file_369 : CubeData 369 1000000000000000000000000000000 (73582180353 / 10 ^ 12) Cells.u_369 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_369
 
-theorem scu_370 : HasBallPackingInCube 370 (73411800508 / 10 ^ 12) := by
+theorem scu_370 : HasBallPackingInCube 370 (73411803104 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_370
 
-theorem scu_file_370 : CubeData 370 100000000000000000000 (73411800508 / 10 ^ 12) Cells.u_370 := by
+theorem scu_file_370 : CubeData 370 1000000000000000000000000000000 (73411803104 / 10 ^ 12) Cells.u_370 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_370
 
 theorem scu_371 : HasBallPackingInCube 371 (73302442986 / 10 ^ 12) := by
@@ -9680,22 +9680,22 @@ theorem scu_371 : HasBallPackingInCube 371 (73302442986 / 10 ^ 12) := by
 theorem scu_file_371 : CubeData 371 1000000000000000000000 (73302442986 / 10 ^ 12) Cells.u_371 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_371
 
-theorem scu_372 : HasBallPackingInCube 372 (73115159320 / 10 ^ 12) := by
+theorem scu_372 : HasBallPackingInCube 372 (73115253211 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_372
 
-theorem scu_file_372 : CubeData 372 1000000000000000000000 (73115159320 / 10 ^ 12) Cells.u_372 := by
+theorem scu_file_372 : CubeData 372 1000000000000000000000000000000 (73115253211 / 10 ^ 12) Cells.u_372 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_372
 
-theorem scu_373 : HasBallPackingInCube 373 (72965502667 / 10 ^ 12) := by
+theorem scu_373 : HasBallPackingInCube 373 (72965507880 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_373
 
-theorem scu_file_373 : CubeData 373 100000000000000000000 (72965502667 / 10 ^ 12) Cells.u_373 := by
+theorem scu_file_373 : CubeData 373 1000000000000000000000000000000 (72965507880 / 10 ^ 12) Cells.u_373 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_373
 
-theorem scu_374 : HasBallPackingInCube 374 (72937647558 / 10 ^ 12) := by
+theorem scu_374 : HasBallPackingInCube 374 (72937667343 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_374
 
-theorem scu_file_374 : CubeData 374 1000000000000000000000 (72937647558 / 10 ^ 12) Cells.u_374 := by
+theorem scu_file_374 : CubeData 374 1000000000000000000000000000000 (72937667343 / 10 ^ 12) Cells.u_374 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_374
 
 theorem scu_375 : HasBallPackingInCube 375 (72884350359 / 10 ^ 12) := by
@@ -9704,34 +9704,34 @@ theorem scu_375 : HasBallPackingInCube 375 (72884350359 / 10 ^ 12) := by
 theorem scu_file_375 : CubeData 375 10000000000000000000 (72884350359 / 10 ^ 12) Cells.u_375 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_375
 
-theorem scu_376 : HasBallPackingInCube 376 (72813797738 / 10 ^ 12) := by
+theorem scu_376 : HasBallPackingInCube 376 (72813799503 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_376
 
-theorem scu_file_376 : CubeData 376 10000000000000000000 (72813797738 / 10 ^ 12) Cells.u_376 := by
+theorem scu_file_376 : CubeData 376 1000000000000000000000000000000 (72813799503 / 10 ^ 12) Cells.u_376 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_376
 
-theorem scu_377 : HasBallPackingInCube 377 (72767854017 / 10 ^ 12) := by
+theorem scu_377 : HasBallPackingInCube 377 (72767879718 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_377
 
-theorem scu_file_377 : CubeData 377 10000000000000000000 (72767854017 / 10 ^ 12) Cells.u_377 := by
+theorem scu_file_377 : CubeData 377 1000000000000000000000000000000 (72767879718 / 10 ^ 12) Cells.u_377 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_377
 
-theorem scu_378 : HasBallPackingInCube 378 (72646850927 / 10 ^ 12) := by
+theorem scu_378 : HasBallPackingInCube 378 (72646863934 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_378
 
-theorem scu_file_378 : CubeData 378 10000000000000000000 (72646850927 / 10 ^ 12) Cells.u_378 := by
+theorem scu_file_378 : CubeData 378 1000000000000000000000000000000 (72646863934 / 10 ^ 12) Cells.u_378 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_378
 
-theorem scu_379 : HasBallPackingInCube 379 (72640891040 / 10 ^ 12) := by
+theorem scu_379 : HasBallPackingInCube 379 (72640899654 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_379
 
-theorem scu_file_379 : CubeData 379 10000000000000000000 (72640891040 / 10 ^ 12) Cells.u_379 := by
+theorem scu_file_379 : CubeData 379 1000000000000000000000000000000 (72640899654 / 10 ^ 12) Cells.u_379 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_379
 
-theorem scu_380 : HasBallPackingInCube 380 (72625936767 / 10 ^ 12) := by
+theorem scu_380 : HasBallPackingInCube 380 (72625950160 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_380
 
-theorem scu_file_380 : CubeData 380 10000000000000000000 (72625936767 / 10 ^ 12) Cells.u_380 := by
+theorem scu_file_380 : CubeData 380 1000000000000000000000000000000 (72625950160 / 10 ^ 12) Cells.u_380 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_380
 
 theorem scu_381 : HasBallPackingInCube 381 (72610468825 / 10 ^ 12) := by
@@ -9740,10 +9740,10 @@ theorem scu_381 : HasBallPackingInCube 381 (72610468825 / 10 ^ 12) := by
 theorem scu_file_381 : CubeData 381 10000000000000000000 (72610468825 / 10 ^ 12) Cells.u_381 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_381
 
-theorem scu_382 : HasBallPackingInCube 382 (72607638335 / 10 ^ 12) := by
+theorem scu_382 : HasBallPackingInCube 382 (72607653858 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_382
 
-theorem scu_file_382 : CubeData 382 100000000000000000000 (72607638335 / 10 ^ 12) Cells.u_382 := by
+theorem scu_file_382 : CubeData 382 1000000000000000000000000000000 (72607653858 / 10 ^ 12) Cells.u_382 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_382
 
 theorem scu_383 : HasBallPackingInCube 383 (72592652801 / 10 ^ 12) := by
@@ -9752,22 +9752,22 @@ theorem scu_383 : HasBallPackingInCube 383 (72592652801 / 10 ^ 12) := by
 theorem scu_file_383 : CubeData 383 100000000000000000000 (72592652801 / 10 ^ 12) Cells.u_383 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_383
 
-theorem scu_384 : HasBallPackingInCube 384 (72575282440 / 10 ^ 12) := by
+theorem scu_384 : HasBallPackingInCube 384 (72575297466 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_384
 
-theorem scu_file_384 : CubeData 384 10000000000000000000 (72575282440 / 10 ^ 12) Cells.u_384 := by
+theorem scu_file_384 : CubeData 384 1000000000000000000000000000000 (72575297466 / 10 ^ 12) Cells.u_384 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_384
 
-theorem scu_396 : HasBallPackingInCube 396 (71947948061 / 10 ^ 12) := by
+theorem scu_396 : HasBallPackingInCube 396 (71947957563 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_396
 
-theorem scu_file_396 : CubeData 396 1000000000000000000000 (71947948061 / 10 ^ 12) Cells.u_396 := by
+theorem scu_file_396 : CubeData 396 1000000000000000000000000000000 (71947957563 / 10 ^ 12) Cells.u_396 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_396
 
-theorem scu_406 : HasBallPackingInCube 406 (71543304075 / 10 ^ 12) := by
+theorem scu_406 : HasBallPackingInCube 406 (71543314919 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_406
 
-theorem scu_file_406 : CubeData 406 1000000000000000000000 (71543304075 / 10 ^ 12) Cells.u_406 := by
+theorem scu_file_406 : CubeData 406 1000000000000000000000000000000 (71543314919 / 10 ^ 12) Cells.u_406 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_406
 
 theorem scu_407 : HasBallPackingInCube 407 (71246516008 / 10 ^ 12) := by
@@ -9782,16 +9782,16 @@ theorem scu_408 : HasBallPackingInCube 408 (70999134789 / 10 ^ 12) := by
 theorem scu_file_408 : CubeData 408 100000000000000000000 (70999134789 / 10 ^ 12) Cells.u_408 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_408
 
-theorem scu_409 : HasBallPackingInCube 409 (70992822050 / 10 ^ 12) := by
+theorem scu_409 : HasBallPackingInCube 409 (70992824006 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_409
 
-theorem scu_file_409 : CubeData 409 100000000000000000000 (70992822050 / 10 ^ 12) Cells.u_409 := by
+theorem scu_file_409 : CubeData 409 1000000000000000000000000000000 (70992824006 / 10 ^ 12) Cells.u_409 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_409
 
-theorem scu_417 : HasBallPackingInCube 417 (70236138588 / 10 ^ 12) := by
+theorem scu_417 : HasBallPackingInCube 417 (70236142684 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_417
 
-theorem scu_file_417 : CubeData 417 1000000000000000000000000000000000 (70236138588 / 10 ^ 12) Cells.u_417 := by
+theorem scu_file_417 : CubeData 417 1000000000000000000000000000000 (70236142684 / 10 ^ 12) Cells.u_417 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_417
 
 theorem scu_418 : HasBallPackingInCube 418 (70227032749 / 10 ^ 12) := by
@@ -9800,22 +9800,22 @@ theorem scu_418 : HasBallPackingInCube 418 (70227032749 / 10 ^ 12) := by
 theorem scu_file_418 : CubeData 418 1000000000000000000000000 (70227032749 / 10 ^ 12) Cells.u_418 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_418
 
-theorem scu_419 : HasBallPackingInCube 419 (70201910797 / 10 ^ 12) := by
+theorem scu_419 : HasBallPackingInCube 419 (70201914770 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_419
 
-theorem scu_file_419 : CubeData 419 100000000000000000000000000000000 (70201910797 / 10 ^ 12) Cells.u_419 := by
+theorem scu_file_419 : CubeData 419 1000000000000000000000000000000 (70201914770 / 10 ^ 12) Cells.u_419 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_419
 
-theorem scu_420 : HasBallPackingInCube 420 (70179766857 / 10 ^ 12) := by
+theorem scu_420 : HasBallPackingInCube 420 (70181577602 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_420
 
-theorem scu_file_420 : CubeData 420 10000000000000000000000000000000 (70179766857 / 10 ^ 12) Cells.u_420 := by
+theorem scu_file_420 : CubeData 420 1000000000000000000000000000000 (70181577602 / 10 ^ 12) Cells.u_420 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_420
 
-theorem scu_421 : HasBallPackingInCube 421 (70181558432 / 10 ^ 12) := by
+theorem scu_421 : HasBallPackingInCube 421 (70181577602 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_421
 
-theorem scu_file_421 : CubeData 421 10000000000000000000000000 (70181558432 / 10 ^ 12) Cells.u_421 := by
+theorem scu_file_421 : CubeData 421 1000000000000000000000000000000 (70181577602 / 10 ^ 12) Cells.u_421 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_421
 
 theorem scu_422 : HasBallPackingInCube 422 (70166609790 / 10 ^ 12) := by
@@ -9842,10 +9842,10 @@ theorem scu_425 : HasBallPackingInCube 425 (70145213265 / 10 ^ 12) := by
 theorem scu_file_425 : CubeData 425 10000000000000000000000 (70145213265 / 10 ^ 12) Cells.u_425 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_425
 
-theorem scu_426 : HasBallPackingInCube 426 (70145007206 / 10 ^ 12) := by
+theorem scu_426 : HasBallPackingInCube 426 (70145013428 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_426
 
-theorem scu_file_426 : CubeData 426 100000000000000000000000 (70145007206 / 10 ^ 12) Cells.u_426 := by
+theorem scu_file_426 : CubeData 426 1000000000000000000000000000000 (70145013428 / 10 ^ 12) Cells.u_426 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_426
 
 theorem scu_427 : HasBallPackingInCube 427 (70144151715 / 10 ^ 12) := by
@@ -9854,28 +9854,28 @@ theorem scu_427 : HasBallPackingInCube 427 (70144151715 / 10 ^ 12) := by
 theorem scu_file_427 : CubeData 427 100000000000000000000000 (70144151715 / 10 ^ 12) Cells.u_427 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_427
 
-theorem scu_446 : HasBallPackingInCube 446 (69283715726 / 10 ^ 12) := by
+theorem scu_446 : HasBallPackingInCube 446 (69283738197 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_446
 
-theorem scu_file_446 : CubeData 446 100000000000000000000 (69283715726 / 10 ^ 12) Cells.u_446 := by
+theorem scu_file_446 : CubeData 446 1000000000000000000000000000000 (69283738197 / 10 ^ 12) Cells.u_446 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_446
 
-theorem scu_447 : HasBallPackingInCube 447 (69165552515 / 10 ^ 12) := by
+theorem scu_447 : HasBallPackingInCube 447 (69165553830 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_447
 
-theorem scu_file_447 : CubeData 447 100000000000000000000 (69165552515 / 10 ^ 12) Cells.u_447 := by
+theorem scu_file_447 : CubeData 447 1000000000000000000000000000000 (69165553830 / 10 ^ 12) Cells.u_447 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_447
 
-theorem scu_448 : HasBallPackingInCube 448 (68924866009 / 10 ^ 12) := by
+theorem scu_448 : HasBallPackingInCube 448 (68924889240 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_448
 
-theorem scu_file_448 : CubeData 448 1000000000000000000000 (68924866009 / 10 ^ 12) Cells.u_448 := by
+theorem scu_file_448 : CubeData 448 1000000000000000000000000000000 (68924889240 / 10 ^ 12) Cells.u_448 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_448
 
-theorem scu_449 : HasBallPackingInCube 449 (68757559217 / 10 ^ 12) := by
+theorem scu_449 : HasBallPackingInCube 449 (68757603430 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_449
 
-theorem scu_file_449 : CubeData 449 100000000000000000000 (68757559217 / 10 ^ 12) Cells.u_449 := by
+theorem scu_file_449 : CubeData 449 1000000000000000000000000000000 (68757603430 / 10 ^ 12) Cells.u_449 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_449
 
 theorem scu_450 : HasBallPackingInCube 450 (68655626864 / 10 ^ 12) := by
@@ -9902,22 +9902,22 @@ theorem scu_453 : HasBallPackingInCube 453 (68491360363 / 10 ^ 12) := by
 theorem scu_file_453 : CubeData 453 10000000000000000000 (68491360363 / 10 ^ 12) Cells.u_453 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_453
 
-theorem scu_454 : HasBallPackingInCube 454 (68485838453 / 10 ^ 12) := by
+theorem scu_454 : HasBallPackingInCube 454 (68485898785 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_454
 
-theorem scu_file_454 : CubeData 454 1000000000000000000000 (68485838453 / 10 ^ 12) Cells.u_454 := by
+theorem scu_file_454 : CubeData 454 1000000000000000000000000000000 (68485898785 / 10 ^ 12) Cells.u_454 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_454
 
-theorem scu_455 : HasBallPackingInCube 455 (68202662103 / 10 ^ 12) := by
+theorem scu_455 : HasBallPackingInCube 455 (68202662843 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_455
 
-theorem scu_file_455 : CubeData 455 10000000000000000000 (68202662103 / 10 ^ 12) Cells.u_455 := by
+theorem scu_file_455 : CubeData 455 1000000000000000000000000000000 (68202662843 / 10 ^ 12) Cells.u_455 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_455
 
-theorem scu_456 : HasBallPackingInCube 456 (68175596187 / 10 ^ 12) := by
+theorem scu_456 : HasBallPackingInCube 456 (68175608200 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_456
 
-theorem scu_file_456 : CubeData 456 10000000000000000000 (68175596187 / 10 ^ 12) Cells.u_456 := by
+theorem scu_file_456 : CubeData 456 1000000000000000000000000000000 (68175608200 / 10 ^ 12) Cells.u_456 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_456
 
 theorem scu_457 : HasBallPackingInCube 457 (68041389848 / 10 ^ 12) := by
@@ -9926,22 +9926,22 @@ theorem scu_457 : HasBallPackingInCube 457 (68041389848 / 10 ^ 12) := by
 theorem scu_file_457 : CubeData 457 100000000000000000000 (68041389848 / 10 ^ 12) Cells.u_457 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_457
 
-theorem scu_458 : HasBallPackingInCube 458 (67901135446 / 10 ^ 12) := by
+theorem scu_458 : HasBallPackingInCube 458 (67904338238 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_458
 
-theorem scu_file_458 : CubeData 458 1000000000000000000 (67901135446 / 10 ^ 12) Cells.u_458 := by
+theorem scu_file_458 : CubeData 458 1000000000000000000000000000000 (67904338238 / 10 ^ 12) Cells.u_458 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_458
 
-theorem scu_459 : HasBallPackingInCube 459 (67900929692 / 10 ^ 12) := by
+theorem scu_459 : HasBallPackingInCube 459 (67904338238 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_459
 
-theorem scu_file_459 : CubeData 459 1000000000000000000 (67900929692 / 10 ^ 12) Cells.u_459 := by
+theorem scu_file_459 : CubeData 459 1000000000000000000000000000000 (67904338238 / 10 ^ 12) Cells.u_459 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_459
 
-theorem scu_460 : HasBallPackingInCube 460 (67901237806 / 10 ^ 12) := by
+theorem scu_460 : HasBallPackingInCube 460 (67904338238 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_460
 
-theorem scu_file_460 : CubeData 460 1000000000000000000 (67901237806 / 10 ^ 12) Cells.u_460 := by
+theorem scu_file_460 : CubeData 460 1000000000000000000000000000000 (67904338238 / 10 ^ 12) Cells.u_460 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_460
 
 theorem scu_461 : HasBallPackingInCube 461 (67904323771 / 10 ^ 12) := by
@@ -9950,16 +9950,16 @@ theorem scu_461 : HasBallPackingInCube 461 (67904323771 / 10 ^ 12) := by
 theorem scu_file_461 : CubeData 461 1000000000000000000 (67904323771 / 10 ^ 12) Cells.u_461 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_461
 
-theorem scu_462 : HasBallPackingInCube 462 (67900744744 / 10 ^ 12) := by
+theorem scu_462 : HasBallPackingInCube 462 (67900747378 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_462
 
-theorem scu_file_462 : CubeData 462 1000000000000000000 (67900744744 / 10 ^ 12) Cells.u_462 := by
+theorem scu_file_462 : CubeData 462 1000000000000000000000000000000 (67900747378 / 10 ^ 12) Cells.u_462 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_462
 
-theorem scu_501 : HasBallPackingInCube 501 (66066638399 / 10 ^ 12) := by
+theorem scu_501 : HasBallPackingInCube 501 (66079060772 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_501
 
-theorem scu_file_501 : CubeData 501 1000000000000000000000 (66066638399 / 10 ^ 12) Cells.u_501 := by
+theorem scu_file_501 : CubeData 501 1000000000000000000000000000000 (66079060772 / 10 ^ 12) Cells.u_501 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_501
 
 theorem scu_502 : HasBallPackingInCube 502 (66031243560 / 10 ^ 12) := by
@@ -9968,16 +9968,16 @@ theorem scu_502 : HasBallPackingInCube 502 (66031243560 / 10 ^ 12) := by
 theorem scu_file_502 : CubeData 502 10000000000000000000 (66031243560 / 10 ^ 12) Cells.u_502 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_502
 
-theorem scu_503 : HasBallPackingInCube 503 (66078996236 / 10 ^ 12) := by
+theorem scu_503 : HasBallPackingInCube 503 (66079060772 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_503
 
-theorem scu_file_503 : CubeData 503 10000000000000000000 (66078996236 / 10 ^ 12) Cells.u_503 := by
+theorem scu_file_503 : CubeData 503 1000000000000000000000000000000 (66079060772 / 10 ^ 12) Cells.u_503 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_503
 
-theorem scu_504 : HasBallPackingInCube 504 (65973477654 / 10 ^ 12) := by
+theorem scu_504 : HasBallPackingInCube 504 (65973557916 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_504
 
-theorem scu_file_504 : CubeData 504 10000000000000000000 (65973477654 / 10 ^ 12) Cells.u_504 := by
+theorem scu_file_504 : CubeData 504 1000000000000000000000000000000 (65973557916 / 10 ^ 12) Cells.u_504 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_504
 
 theorem scu_505 : HasBallPackingInCube 505 (65969618673 / 10 ^ 12) := by
@@ -9986,16 +9986,16 @@ theorem scu_505 : HasBallPackingInCube 505 (65969618673 / 10 ^ 12) := by
 theorem scu_file_505 : CubeData 505 10000000000000000000 (65969618673 / 10 ^ 12) Cells.u_505 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_505
 
-theorem scu_506 : HasBallPackingInCube 506 (65968074964 / 10 ^ 12) := by
+theorem scu_506 : HasBallPackingInCube 506 (65968123502 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_506
 
-theorem scu_file_506 : CubeData 506 10000000000000000000 (65968074964 / 10 ^ 12) Cells.u_506 := by
+theorem scu_file_506 : CubeData 506 1000000000000000000000000000000 (65968123502 / 10 ^ 12) Cells.u_506 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_506
 
-theorem scu_507 : HasBallPackingInCube 507 (65945970535 / 10 ^ 12) := by
+theorem scu_507 : HasBallPackingInCube 507 (65953109692 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_507
 
-theorem scu_file_507 : CubeData 507 10000000000000000000 (65945970535 / 10 ^ 12) Cells.u_507 := by
+theorem scu_file_507 : CubeData 507 1000000000000000000000000000000 (65953109692 / 10 ^ 12) Cells.u_507 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_507
 
 theorem scu_508 : HasBallPackingInCube 508 (65953080282 / 10 ^ 12) := by
@@ -10004,16 +10004,16 @@ theorem scu_508 : HasBallPackingInCube 508 (65953080282 / 10 ^ 12) := by
 theorem scu_file_508 : CubeData 508 1000000000000000000000 (65953080282 / 10 ^ 12) Cells.u_508 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_508
 
-theorem scu_509 : HasBallPackingInCube 509 (65938752708 / 10 ^ 12) := by
+theorem scu_509 : HasBallPackingInCube 509 (65938765847 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_509
 
-theorem scu_file_509 : CubeData 509 10000000000000000000 (65938752708 / 10 ^ 12) Cells.u_509 := by
+theorem scu_file_509 : CubeData 509 1000000000000000000000000000000 (65938765847 / 10 ^ 12) Cells.u_509 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_509
 
-theorem scu_510 : HasBallPackingInCube 510 (65917987249 / 10 ^ 12) := by
+theorem scu_510 : HasBallPackingInCube 510 (65917999512 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_510
 
-theorem scu_file_510 : CubeData 510 100000000000000000000 (65917987249 / 10 ^ 12) Cells.u_510 := by
+theorem scu_file_510 : CubeData 510 1000000000000000000000000000000 (65917999512 / 10 ^ 12) Cells.u_510 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_510
 
 theorem scu_511 : HasBallPackingInCube 511 (65892400793 / 10 ^ 12) := by
@@ -10034,10 +10034,10 @@ theorem scu_513 : HasBallPackingInCube 513 (65883993048 / 10 ^ 12) := by
 theorem scu_file_513 : CubeData 513 1000000000000000000 (65883993048 / 10 ^ 12) Cells.u_513 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_513
 
-theorem scu_514 : HasBallPackingInCube 514 (65881501874 / 10 ^ 12) := by
+theorem scu_514 : HasBallPackingInCube 514 (65881509229 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_514
 
-theorem scu_file_514 : CubeData 514 1000000000000000000 (65881501874 / 10 ^ 12) Cells.u_514 := by
+theorem scu_file_514 : CubeData 514 1000000000000000000000000000000 (65881509229 / 10 ^ 12) Cells.u_514 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_514
 
 theorem scu_515 : HasBallPackingInCube 515 (65867767317 / 10 ^ 12) := by
@@ -10046,52 +10046,52 @@ theorem scu_515 : HasBallPackingInCube 515 (65867767317 / 10 ^ 12) := by
 theorem scu_file_515 : CubeData 515 1000000000000000000 (65867767317 / 10 ^ 12) Cells.u_515 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_515
 
-theorem scu_516 : HasBallPackingInCube 516 (65873508260 / 10 ^ 12) := by
+theorem scu_516 : HasBallPackingInCube 516 (65873524737 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_516
 
-theorem scu_file_516 : CubeData 516 1000000000000000000 (65873508260 / 10 ^ 12) Cells.u_516 := by
+theorem scu_file_516 : CubeData 516 1000000000000000000000000000000 (65873524737 / 10 ^ 12) Cells.u_516 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_516
 
-theorem scu_517 : HasBallPackingInCube 517 (65860034552 / 10 ^ 12) := by
+theorem scu_517 : HasBallPackingInCube 517 (65860051493 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_517
 
-theorem scu_file_517 : CubeData 517 1000000000000000000 (65860034552 / 10 ^ 12) Cells.u_517 := by
+theorem scu_file_517 : CubeData 517 1000000000000000000000000000000 (65860051493 / 10 ^ 12) Cells.u_517 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_517
 
-theorem scu_518 : HasBallPackingInCube 518 (65859904579 / 10 ^ 12) := by
+theorem scu_518 : HasBallPackingInCube 518 (65859912670 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_518
 
-theorem scu_file_518 : CubeData 518 1000000000000000000 (65859904579 / 10 ^ 12) Cells.u_518 := by
+theorem scu_file_518 : CubeData 518 1000000000000000000000000000000 (65859912670 / 10 ^ 12) Cells.u_518 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_518
 
-theorem scu_519 : HasBallPackingInCube 519 (65855375218 / 10 ^ 12) := by
+theorem scu_519 : HasBallPackingInCube 519 (65855378642 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_519
 
-theorem scu_file_519 : CubeData 519 1000000000000000000 (65855375218 / 10 ^ 12) Cells.u_519 := by
+theorem scu_file_519 : CubeData 519 1000000000000000000000000000000 (65855378642 / 10 ^ 12) Cells.u_519 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_519
 
-theorem scu_520 : HasBallPackingInCube 520 (65853699253 / 10 ^ 12) := by
+theorem scu_520 : HasBallPackingInCube 520 (65853702359 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_520
 
-theorem scu_file_520 : CubeData 520 1000000000000000000 (65853699253 / 10 ^ 12) Cells.u_520 := by
+theorem scu_file_520 : CubeData 520 1000000000000000000000000000000 (65853702359 / 10 ^ 12) Cells.u_520 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_520
 
-theorem scu_521 : HasBallPackingInCube 521 (65853656997 / 10 ^ 12) := by
+theorem scu_521 : HasBallPackingInCube 521 (65853666745 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_521
 
-theorem scu_file_521 : CubeData 521 1000000000000000000 (65853656997 / 10 ^ 12) Cells.u_521 := by
+theorem scu_file_521 : CubeData 521 1000000000000000000000000000000 (65853666745 / 10 ^ 12) Cells.u_521 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_521
 
-theorem scu_522 : HasBallPackingInCube 522 (65851936544 / 10 ^ 12) := by
+theorem scu_522 : HasBallPackingInCube 522 (65851938617 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_522
 
-theorem scu_file_522 : CubeData 522 1000000000000000000 (65851936544 / 10 ^ 12) Cells.u_522 := by
+theorem scu_file_522 : CubeData 522 1000000000000000000000000000000 (65851938617 / 10 ^ 12) Cells.u_522 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_522
 
-theorem scu_523 : HasBallPackingInCube 523 (65842059336 / 10 ^ 12) := by
+theorem scu_523 : HasBallPackingInCube 523 (65842059810 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_523
 
-theorem scu_file_523 : CubeData 523 1000000000000000000 (65842059336 / 10 ^ 12) Cells.u_523 := by
+theorem scu_file_523 : CubeData 523 1000000000000000000000000000000 (65842059810 / 10 ^ 12) Cells.u_523 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_523
 
 theorem scu_524 : HasBallPackingInCube 524 (65841204436 / 10 ^ 12) := by
@@ -10130,16 +10130,16 @@ theorem scu_529 : HasBallPackingInCube 529 (65802174979 / 10 ^ 12) := by
 theorem scu_file_529 : CubeData 529 1000000000000000000 (65802174979 / 10 ^ 12) Cells.u_529 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_529
 
-theorem scu_551 : HasBallPackingInCube 551 (64848646557 / 10 ^ 12) := by
+theorem scu_551 : HasBallPackingInCube 551 (64848670106 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_551
 
-theorem scu_file_551 : CubeData 551 1000000000000000000000 (64848646557 / 10 ^ 12) Cells.u_551 := by
+theorem scu_file_551 : CubeData 551 1000000000000000000000000000000 (64848670106 / 10 ^ 12) Cells.u_551 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_551
 
-theorem scu_552 : HasBallPackingInCube 552 (64771396099 / 10 ^ 12) := by
+theorem scu_552 : HasBallPackingInCube 552 (64771401445 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_552
 
-theorem scu_file_552 : CubeData 552 10000000000000000000 (64771396099 / 10 ^ 12) Cells.u_552 := by
+theorem scu_file_552 : CubeData 552 1000000000000000000000000000000 (64771401445 / 10 ^ 12) Cells.u_552 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_552
 
 theorem scu_553 : HasBallPackingInCube 553 (64679329363 / 10 ^ 12) := by
@@ -10160,10 +10160,10 @@ theorem scu_555 : HasBallPackingInCube 555 (64268381545 / 10 ^ 12) := by
 theorem scu_file_555 : CubeData 555 100000000000000000000 (64268381545 / 10 ^ 12) Cells.u_555 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_555
 
-theorem scu_556 : HasBallPackingInCube 556 (64357120187 / 10 ^ 12) := by
+theorem scu_556 : HasBallPackingInCube 556 (64357120938 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_556
 
-theorem scu_file_556 : CubeData 556 10000000000000000000 (64357120187 / 10 ^ 12) Cells.u_556 := by
+theorem scu_file_556 : CubeData 556 1000000000000000000000000000000 (64357120938 / 10 ^ 12) Cells.u_556 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_556
 
 theorem scu_557 : HasBallPackingInCube 557 (64236779391 / 10 ^ 12) := by
@@ -10238,22 +10238,22 @@ theorem scu_573 : HasBallPackingInCube 573 (63863612000 / 10 ^ 12) := by
 theorem scu_file_573 : CubeData 573 10000000000000000000 (63863612000 / 10 ^ 12) Cells.u_573 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_573
 
-theorem scu_574 : HasBallPackingInCube 574 (63839006672 / 10 ^ 12) := by
+theorem scu_574 : HasBallPackingInCube 574 (63839038628 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_574
 
-theorem scu_file_574 : CubeData 574 10000000000000000000 (63839006672 / 10 ^ 12) Cells.u_574 := by
+theorem scu_file_574 : CubeData 574 1000000000000000000000000000000 (63839038628 / 10 ^ 12) Cells.u_574 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_574
 
-theorem scu_602 : HasBallPackingInCube 602 (62855670603 / 10 ^ 12) := by
+theorem scu_602 : HasBallPackingInCube 602 (62855759159 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_602
 
-theorem scu_file_602 : CubeData 602 100000000000000000000 (62855670603 / 10 ^ 12) Cells.u_602 := by
+theorem scu_file_602 : CubeData 602 1000000000000000000000000000000 (62855759159 / 10 ^ 12) Cells.u_602 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_602
 
-theorem scu_603 : HasBallPackingInCube 603 (62818749737 / 10 ^ 12) := by
+theorem scu_603 : HasBallPackingInCube 603 (62818763357 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_603
 
-theorem scu_file_603 : CubeData 603 10000000000000000000 (62818749737 / 10 ^ 12) Cells.u_603 := by
+theorem scu_file_603 : CubeData 603 1000000000000000000000000000000 (62818763357 / 10 ^ 12) Cells.u_603 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_603
 
 theorem scu_604 : HasBallPackingInCube 604 (62817951949 / 10 ^ 12) := by
@@ -10262,52 +10262,52 @@ theorem scu_604 : HasBallPackingInCube 604 (62817951949 / 10 ^ 12) := by
 theorem scu_file_604 : CubeData 604 10000000000000000000 (62817951949 / 10 ^ 12) Cells.u_604 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_604
 
-theorem scu_606 : HasBallPackingInCube 606 (62698471422 / 10 ^ 12) := by
+theorem scu_606 : HasBallPackingInCube 606 (62698491841 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_606
 
-theorem scu_file_606 : CubeData 606 100000000000000000000 (62698471422 / 10 ^ 12) Cells.u_606 := by
+theorem scu_file_606 : CubeData 606 1000000000000000000000000000000 (62698491841 / 10 ^ 12) Cells.u_606 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_606
 
-theorem scu_610 : HasBallPackingInCube 610 (62469435665 / 10 ^ 12) := by
+theorem scu_610 : HasBallPackingInCube 610 (62469448545 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_610
 
-theorem scu_file_610 : CubeData 610 100000000000000000000 (62469435665 / 10 ^ 12) Cells.u_610 := by
+theorem scu_file_610 : CubeData 610 1000000000000000000000000000000 (62469448545 / 10 ^ 12) Cells.u_610 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_610
 
-theorem scu_611 : HasBallPackingInCube 611 (62440379465 / 10 ^ 12) := by
+theorem scu_611 : HasBallPackingInCube 611 (62440406091 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_611
 
-theorem scu_file_611 : CubeData 611 100000000000000000000 (62440379465 / 10 ^ 12) Cells.u_611 := by
+theorem scu_file_611 : CubeData 611 1000000000000000000000000000000 (62440406091 / 10 ^ 12) Cells.u_611 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_611
 
-theorem scu_613 : HasBallPackingInCube 613 (62266274645 / 10 ^ 12) := by
+theorem scu_613 : HasBallPackingInCube 613 (62266305112 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_613
 
-theorem scu_file_613 : CubeData 613 100000000000000000000 (62266274645 / 10 ^ 12) Cells.u_613 := by
+theorem scu_file_613 : CubeData 613 1000000000000000000000000000000 (62266305112 / 10 ^ 12) Cells.u_613 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_613
 
-theorem scu_614 : HasBallPackingInCube 614 (62254017535 / 10 ^ 12) := by
+theorem scu_614 : HasBallPackingInCube 614 (62254042707 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_614
 
-theorem scu_file_614 : CubeData 614 100000000000000000000 (62254017535 / 10 ^ 12) Cells.u_614 := by
+theorem scu_file_614 : CubeData 614 1000000000000000000000000000000 (62254042707 / 10 ^ 12) Cells.u_614 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_614
 
-theorem scu_615 : HasBallPackingInCube 615 (62184070310 / 10 ^ 12) := by
+theorem scu_615 : HasBallPackingInCube 615 (62184127491 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_615
 
-theorem scu_file_615 : CubeData 615 100000000000000000000 (62184070310 / 10 ^ 12) Cells.u_615 := by
+theorem scu_file_615 : CubeData 615 1000000000000000000000000000000 (62184127491 / 10 ^ 12) Cells.u_615 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_615
 
-theorem scu_617 : HasBallPackingInCube 617 (62070724334 / 10 ^ 12) := by
+theorem scu_617 : HasBallPackingInCube 617 (62070762426 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_617
 
-theorem scu_file_617 : CubeData 617 100000000000000000000 (62070724334 / 10 ^ 12) Cells.u_617 := by
+theorem scu_file_617 : CubeData 617 1000000000000000000000000000000 (62070762426 / 10 ^ 12) Cells.u_617 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_617
 
-theorem scu_618 : HasBallPackingInCube 618 (62031519214 / 10 ^ 12) := by
+theorem scu_618 : HasBallPackingInCube 618 (62031553314 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_618
 
-theorem scu_file_618 : CubeData 618 100000000000000000000 (62031519214 / 10 ^ 12) Cells.u_618 := by
+theorem scu_file_618 : CubeData 618 1000000000000000000000000000000 (62031553314 / 10 ^ 12) Cells.u_618 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_618
 
 theorem scu_619 : HasBallPackingInCube 619 (62010444599 / 10 ^ 12) := by
@@ -10316,34 +10316,34 @@ theorem scu_619 : HasBallPackingInCube 619 (62010444599 / 10 ^ 12) := by
 theorem scu_file_619 : CubeData 619 1000000000000000000000 (62010444599 / 10 ^ 12) Cells.u_619 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_619
 
-theorem scu_620 : HasBallPackingInCube 620 (61966763050 / 10 ^ 12) := by
+theorem scu_620 : HasBallPackingInCube 620 (61966782089 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_620
 
-theorem scu_file_620 : CubeData 620 1000000000000000000000 (61966763050 / 10 ^ 12) Cells.u_620 := by
+theorem scu_file_620 : CubeData 620 1000000000000000000000000000000 (61966782089 / 10 ^ 12) Cells.u_620 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_620
 
-theorem scu_621 : HasBallPackingInCube 621 (61951692573 / 10 ^ 12) := by
+theorem scu_621 : HasBallPackingInCube 621 (61951736511 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_621
 
-theorem scu_file_621 : CubeData 621 1000000000000000000000000 (61951692573 / 10 ^ 12) Cells.u_621 := by
+theorem scu_file_621 : CubeData 621 1000000000000000000000000000000 (61951736511 / 10 ^ 12) Cells.u_621 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_621
 
-theorem scu_622 : HasBallPackingInCube 622 (61951696747 / 10 ^ 12) := by
+theorem scu_622 : HasBallPackingInCube 622 (61951707756 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_622
 
-theorem scu_file_622 : CubeData 622 100000000000000000000000 (61951696747 / 10 ^ 12) Cells.u_622 := by
+theorem scu_file_622 : CubeData 622 1000000000000000000000000000000 (61951707756 / 10 ^ 12) Cells.u_622 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_622
 
-theorem scu_623 : HasBallPackingInCube 623 (61950725807 / 10 ^ 12) := by
+theorem scu_623 : HasBallPackingInCube 623 (61950753893 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_623
 
-theorem scu_file_623 : CubeData 623 1000000000000000000000000 (61950725807 / 10 ^ 12) Cells.u_623 := by
+theorem scu_file_623 : CubeData 623 1000000000000000000000000000000 (61950753893 / 10 ^ 12) Cells.u_623 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_623
 
-theorem scu_625 : HasBallPackingInCube 625 (61949949425 / 10 ^ 12) := by
+theorem scu_625 : HasBallPackingInCube 625 (61949955934 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_625
 
-theorem scu_file_625 : CubeData 625 1000000000000000000000000 (61949949425 / 10 ^ 12) Cells.u_625 := by
+theorem scu_file_625 : CubeData 625 1000000000000000000000000000000 (61949955934 / 10 ^ 12) Cells.u_625 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_625
 
 theorem scu_668 : HasBallPackingInCube 668 (60666407814 / 10 ^ 12) := by
@@ -10352,28 +10352,28 @@ theorem scu_668 : HasBallPackingInCube 668 (60666407814 / 10 ^ 12) := by
 theorem scu_file_668 : CubeData 668 100000000000000000000 (60666407814 / 10 ^ 12) Cells.u_668 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_668
 
-theorem scu_669 : HasBallPackingInCube 669 (60646560309 / 10 ^ 12) := by
+theorem scu_669 : HasBallPackingInCube 669 (60646560477 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_669
 
-theorem scu_file_669 : CubeData 669 10000000000000000000 (60646560309 / 10 ^ 12) Cells.u_669 := by
+theorem scu_file_669 : CubeData 669 1000000000000000000000000000000 (60646560477 / 10 ^ 12) Cells.u_669 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_669
 
-theorem scu_670 : HasBallPackingInCube 670 (60646315502 / 10 ^ 12) := by
+theorem scu_670 : HasBallPackingInCube 670 (60646316853 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_670
 
-theorem scu_file_670 : CubeData 670 10000000000000000000 (60646315502 / 10 ^ 12) Cells.u_670 := by
+theorem scu_file_670 : CubeData 670 1000000000000000000000000000000 (60646316853 / 10 ^ 12) Cells.u_670 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_670
 
-theorem scu_671 : HasBallPackingInCube 671 (60591159807 / 10 ^ 12) := by
+theorem scu_671 : HasBallPackingInCube 671 (60591172263 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_671
 
-theorem scu_file_671 : CubeData 671 100000000000000000000 (60591159807 / 10 ^ 12) Cells.u_671 := by
+theorem scu_file_671 : CubeData 671 1000000000000000000000000000000 (60591172263 / 10 ^ 12) Cells.u_671 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_671
 
-theorem scu_672 : HasBallPackingInCube 672 (60589503756 / 10 ^ 12) := by
+theorem scu_672 : HasBallPackingInCube 672 (60589512955 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_672
 
-theorem scu_file_672 : CubeData 672 100000000000000000000 (60589503756 / 10 ^ 12) Cells.u_672 := by
+theorem scu_file_672 : CubeData 672 1000000000000000000000000000000 (60589512955 / 10 ^ 12) Cells.u_672 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_672
 
 theorem scu_673 : HasBallPackingInCube 673 (60564190671 / 10 ^ 12) := by
@@ -10388,16 +10388,16 @@ theorem scu_675 : HasBallPackingInCube 675 (60522889000 / 10 ^ 12) := by
 theorem scu_file_675 : CubeData 675 100000000000000000000 (60522889000 / 10 ^ 12) Cells.u_675 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_675
 
-theorem scu_676 : HasBallPackingInCube 676 (60518698011 / 10 ^ 12) := by
+theorem scu_676 : HasBallPackingInCube 676 (60518708128 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_676
 
-theorem scu_file_676 : CubeData 676 100000000000000000000 (60518698011 / 10 ^ 12) Cells.u_676 := by
+theorem scu_file_676 : CubeData 676 1000000000000000000000000000000 (60518708128 / 10 ^ 12) Cells.u_676 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_676
 
-theorem scu_683 : HasBallPackingInCube 683 (60314960620 / 10 ^ 12) := by
+theorem scu_683 : HasBallPackingInCube 683 (60315012575 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_683
 
-theorem scu_file_683 : CubeData 683 1000000000000000000000 (60314960620 / 10 ^ 12) Cells.u_683 := by
+theorem scu_file_683 : CubeData 683 1000000000000000000000000000000 (60315012575 / 10 ^ 12) Cells.u_683 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_683
 
 theorem scu_685 : HasBallPackingInCube 685 (60258935957 / 10 ^ 12) := by
@@ -10412,40 +10412,40 @@ theorem scu_731 : HasBallPackingInCube 731 (58967981838 / 10 ^ 12) := by
 theorem scu_file_731 : CubeData 731 1000000000000000000000000 (58967981838 / 10 ^ 12) Cells.u_731 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_731
 
-theorem scu_734 : HasBallPackingInCube 734 (58945343677 / 10 ^ 12) := by
+theorem scu_734 : HasBallPackingInCube 734 (58945354314 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_734
 
-theorem scu_file_734 : CubeData 734 1000000000000000000000 (58945343677 / 10 ^ 12) Cells.u_734 := by
+theorem scu_file_734 : CubeData 734 1000000000000000000000000000000 (58945354314 / 10 ^ 12) Cells.u_734 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_734
 
-theorem scu_740 : HasBallPackingInCube 740 (58650362763 / 10 ^ 12) := by
+theorem scu_740 : HasBallPackingInCube 740 (58650367914 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_740
 
-theorem scu_file_740 : CubeData 740 100000000000000000000 (58650362763 / 10 ^ 12) Cells.u_740 := by
+theorem scu_file_740 : CubeData 740 1000000000000000000000000000000 (58650367914 / 10 ^ 12) Cells.u_740 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_740
 
-theorem scu_741 : HasBallPackingInCube 741 (58649768745 / 10 ^ 12) := by
+theorem scu_741 : HasBallPackingInCube 741 (58649771246 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_741
 
-theorem scu_file_741 : CubeData 741 100000000000000000000 (58649768745 / 10 ^ 12) Cells.u_741 := by
+theorem scu_file_741 : CubeData 741 1000000000000000000000000000000 (58649771246 / 10 ^ 12) Cells.u_741 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_741
 
-theorem scu_742 : HasBallPackingInCube 742 (58649456712 / 10 ^ 12) := by
+theorem scu_742 : HasBallPackingInCube 742 (58649458161 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_742
 
-theorem scu_file_742 : CubeData 742 100000000000000000000 (58649456712 / 10 ^ 12) Cells.u_742 := by
+theorem scu_file_742 : CubeData 742 1000000000000000000000000000000 (58649458161 / 10 ^ 12) Cells.u_742 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_742
 
-theorem scu_747 : HasBallPackingInCube 747 (58589265590 / 10 ^ 12) := by
+theorem scu_747 : HasBallPackingInCube 747 (58589271344 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_747
 
-theorem scu_file_747 : CubeData 747 100000000000000000000 (58589265590 / 10 ^ 12) Cells.u_747 := by
+theorem scu_file_747 : CubeData 747 1000000000000000000000000000000 (58589271344 / 10 ^ 12) Cells.u_747 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_747
 
-theorem scu_787 : HasBallPackingInCube 787 (58056977990 / 10 ^ 12) := by
+theorem scu_787 : HasBallPackingInCube 787 (58056978017 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_787
 
-theorem scu_file_787 : CubeData 787 100000000000000000000 (58056977990 / 10 ^ 12) Cells.u_787 := by
+theorem scu_file_787 : CubeData 787 1000000000000000000000000000000 (58056978017 / 10 ^ 12) Cells.u_787 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_787
 
 theorem scu_789 : HasBallPackingInCube 789 (57540273798 / 10 ^ 12) := by
@@ -10484,22 +10484,22 @@ theorem scu_800 : HasBallPackingInCube 800 (57362542176 / 10 ^ 12) := by
 theorem scu_file_800 : CubeData 800 1000000000000000000 (57362542176 / 10 ^ 12) Cells.u_800 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_800
 
-theorem scu_805 : HasBallPackingInCube 805 (57032736252 / 10 ^ 12) := by
+theorem scu_805 : HasBallPackingInCube 805 (57032812595 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_805
 
-theorem scu_file_805 : CubeData 805 100000000000000000000 (57032736252 / 10 ^ 12) Cells.u_805 := by
+theorem scu_file_805 : CubeData 805 1000000000000000000000000000000 (57032812595 / 10 ^ 12) Cells.u_805 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_805
 
-theorem scu_807 : HasBallPackingInCube 807 (57012279671 / 10 ^ 12) := by
+theorem scu_807 : HasBallPackingInCube 807 (57012290908 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_807
 
-theorem scu_file_807 : CubeData 807 10000000000000000000 (57012279671 / 10 ^ 12) Cells.u_807 := by
+theorem scu_file_807 : CubeData 807 1000000000000000000000000000000 (57012290908 / 10 ^ 12) Cells.u_807 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_807
 
-theorem scu_808 : HasBallPackingInCube 808 (57007907496 / 10 ^ 12) := by
+theorem scu_808 : HasBallPackingInCube 808 (57007925531 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_808
 
-theorem scu_file_808 : CubeData 808 10000000000000000000 (57007907496 / 10 ^ 12) Cells.u_808 := by
+theorem scu_file_808 : CubeData 808 1000000000000000000000000000000 (57007925531 / 10 ^ 12) Cells.u_808 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_808
 
 theorem scu_866 : HasBallPackingInCube 866 (56166968286 / 10 ^ 12) := by
@@ -10532,10 +10532,10 @@ theorem scu_880 : HasBallPackingInCube 880 (55645807589 / 10 ^ 12) := by
 theorem scu_file_880 : CubeData 880 100000000000000000000 (55645807589 / 10 ^ 12) Cells.u_880 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_880
 
-theorem scu_947 : HasBallPackingInCube 947 (54264524445 / 10 ^ 12) := by
+theorem scu_947 : HasBallPackingInCube 947 (54264552347 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_947
 
-theorem scu_file_947 : CubeData 947 10000000000000000000 (54264524445 / 10 ^ 12) Cells.u_947 := by
+theorem scu_file_947 : CubeData 947 1000000000000000000000000000000 (54264552347 / 10 ^ 12) Cells.u_947 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_947
 
 theorem scu_950 : HasBallPackingInCube 950 (54250524497 / 10 ^ 12) := by
@@ -10550,58 +10550,58 @@ theorem scu_952 : HasBallPackingInCube 952 (54216242194 / 10 ^ 12) := by
 theorem scu_file_952 : CubeData 952 100000000000000000000 (54216242194 / 10 ^ 12) Cells.u_952 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_952
 
-theorem scu_953 : HasBallPackingInCube 953 (54198167779 / 10 ^ 12) := by
+theorem scu_953 : HasBallPackingInCube 953 (54198167806 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_953
 
-theorem scu_file_953 : CubeData 953 100000000000000000000 (54198167779 / 10 ^ 12) Cells.u_953 := by
+theorem scu_file_953 : CubeData 953 1000000000000000000000000000000 (54198167806 / 10 ^ 12) Cells.u_953 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_953
 
-theorem scu_954 : HasBallPackingInCube 954 (54188568817 / 10 ^ 12) := by
+theorem scu_954 : HasBallPackingInCube 954 (54188568828 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_954
 
-theorem scu_file_954 : CubeData 954 100000000000000000000 (54188568817 / 10 ^ 12) Cells.u_954 := by
+theorem scu_file_954 : CubeData 954 1000000000000000000000000000000 (54188568828 / 10 ^ 12) Cells.u_954 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_954
 
-theorem scu_955 : HasBallPackingInCube 955 (54185624424 / 10 ^ 12) := by
+theorem scu_955 : HasBallPackingInCube 955 (54185624722 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_955
 
-theorem scu_file_955 : CubeData 955 100000000000000000000 (54185624424 / 10 ^ 12) Cells.u_955 := by
+theorem scu_file_955 : CubeData 955 1000000000000000000000000000000 (54185624722 / 10 ^ 12) Cells.u_955 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_955
 
-theorem scu_956 : HasBallPackingInCube 956 (54173881015 / 10 ^ 12) := by
+theorem scu_956 : HasBallPackingInCube 956 (54173881023 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_956
 
-theorem scu_file_956 : CubeData 956 100000000000000000000 (54173881015 / 10 ^ 12) Cells.u_956 := by
+theorem scu_file_956 : CubeData 956 1000000000000000000000000000000 (54173881023 / 10 ^ 12) Cells.u_956 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_956
 
-theorem scu_957 : HasBallPackingInCube 957 (54154160297 / 10 ^ 12) := by
+theorem scu_957 : HasBallPackingInCube 957 (54154160365 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_957
 
-theorem scu_file_957 : CubeData 957 100000000000000000000 (54154160297 / 10 ^ 12) Cells.u_957 := by
+theorem scu_file_957 : CubeData 957 1000000000000000000000000000000 (54154160365 / 10 ^ 12) Cells.u_957 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_957
 
-theorem scu_958 : HasBallPackingInCube 958 (54146796298 / 10 ^ 12) := by
+theorem scu_958 : HasBallPackingInCube 958 (54146835601 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_958
 
-theorem scu_file_958 : CubeData 958 10000000000000000000 (54146796298 / 10 ^ 12) Cells.u_958 := by
+theorem scu_file_958 : CubeData 958 1000000000000000000000000000000 (54146835601 / 10 ^ 12) Cells.u_958 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_958
 
-theorem scu_959 : HasBallPackingInCube 959 (54146103237 / 10 ^ 12) := by
+theorem scu_959 : HasBallPackingInCube 959 (54146128343 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_959
 
-theorem scu_file_959 : CubeData 959 10000000000000000000 (54146103237 / 10 ^ 12) Cells.u_959 := by
+theorem scu_file_959 : CubeData 959 1000000000000000000000000000000 (54146128343 / 10 ^ 12) Cells.u_959 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_959
 
-theorem scu_960 : HasBallPackingInCube 960 (54145415590 / 10 ^ 12) := by
+theorem scu_960 : HasBallPackingInCube 960 (54145426546 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_960
 
-theorem scu_file_960 : CubeData 960 10000000000000000000 (54145415590 / 10 ^ 12) Cells.u_960 := by
+theorem scu_file_960 : CubeData 960 1000000000000000000000000000000 (54145426546 / 10 ^ 12) Cells.u_960 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_960
 
-theorem scu_961 : HasBallPackingInCube 961 (54136860148 / 10 ^ 12) := by
+theorem scu_961 : HasBallPackingInCube 961 (54142037409 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_961
 
-theorem scu_file_961 : CubeData 961 100000000000000000000 (54136860148 / 10 ^ 12) Cells.u_961 := by
+theorem scu_file_961 : CubeData 961 1000000000000000000000000000000 (54142037409 / 10 ^ 12) Cells.u_961 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_961
 
 theorem scu_962 : HasBallPackingInCube 962 (54128236380 / 10 ^ 12) := by
@@ -10610,10 +10610,10 @@ theorem scu_962 : HasBallPackingInCube 962 (54128236380 / 10 ^ 12) := by
 theorem scu_file_962 : CubeData 962 100000000000000000000 (54128236380 / 10 ^ 12) Cells.u_962 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_962
 
-theorem scu_963 : HasBallPackingInCube 963 (54142037408 / 10 ^ 12) := by
+theorem scu_963 : HasBallPackingInCube 963 (54142037409 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_963
 
-theorem scu_file_963 : CubeData 963 100000000000000000000 (54142037408 / 10 ^ 12) Cells.u_963 := by
+theorem scu_file_963 : CubeData 963 1000000000000000000000000000000 (54142037409 / 10 ^ 12) Cells.u_963 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_963
 
 theorem scu_964 : HasBallPackingInCube 964 (54128880763 / 10 ^ 12) := by
@@ -10622,16 +10622,16 @@ theorem scu_964 : HasBallPackingInCube 964 (54128880763 / 10 ^ 12) := by
 theorem scu_file_964 : CubeData 964 100000000000000000000 (54128880763 / 10 ^ 12) Cells.u_964 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_964
 
-theorem scu_965 : HasBallPackingInCube 965 (54125800266 / 10 ^ 12) := by
+theorem scu_965 : HasBallPackingInCube 965 (54125800352 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_965
 
-theorem scu_file_965 : CubeData 965 100000000000000000000 (54125800266 / 10 ^ 12) Cells.u_965 := by
+theorem scu_file_965 : CubeData 965 1000000000000000000000000000000 (54125800352 / 10 ^ 12) Cells.u_965 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_965
 
-theorem scu_966 : HasBallPackingInCube 966 (54109569596 / 10 ^ 12) := by
+theorem scu_966 : HasBallPackingInCube 966 (54109572014 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_966
 
-theorem scu_file_966 : CubeData 966 100000000000000000000 (54109569596 / 10 ^ 12) Cells.u_966 := by
+theorem scu_file_966 : CubeData 966 1000000000000000000000000000000 (54109572014 / 10 ^ 12) Cells.u_966 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_966
 
 theorem scu_967 : HasBallPackingInCube 967 (54103616003 / 10 ^ 12) := by
@@ -10652,28 +10652,28 @@ theorem scu_969 : HasBallPackingInCube 969 (54095894777 / 10 ^ 12) := by
 theorem scu_file_969 : CubeData 969 100000000000000000000 (54095894777 / 10 ^ 12) Cells.u_969 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_969
 
-theorem scu_970 : HasBallPackingInCube 970 (54087762886 / 10 ^ 12) := by
+theorem scu_970 : HasBallPackingInCube 970 (54087762899 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_970
 
-theorem scu_file_970 : CubeData 970 100000000000000000000 (54087762886 / 10 ^ 12) Cells.u_970 := by
+theorem scu_file_970 : CubeData 970 1000000000000000000000000000000 (54087762899 / 10 ^ 12) Cells.u_970 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_970
 
-theorem scu_971 : HasBallPackingInCube 971 (54079923195 / 10 ^ 12) := by
+theorem scu_971 : HasBallPackingInCube 971 (54086243056 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_971
 
-theorem scu_file_971 : CubeData 971 100000000000000000000 (54079923195 / 10 ^ 12) Cells.u_971 := by
+theorem scu_file_971 : CubeData 971 1000000000000000000000000000000 (54086243056 / 10 ^ 12) Cells.u_971 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_971
 
-theorem scu_972 : HasBallPackingInCube 972 (54086242991 / 10 ^ 12) := by
+theorem scu_972 : HasBallPackingInCube 972 (54086243056 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_972
 
-theorem scu_file_972 : CubeData 972 100000000000000000000 (54086242991 / 10 ^ 12) Cells.u_972 := by
+theorem scu_file_972 : CubeData 972 1000000000000000000000000000000 (54086243056 / 10 ^ 12) Cells.u_972 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_972
 
-theorem scu_973 : HasBallPackingInCube 973 (54076217721 / 10 ^ 12) := by
+theorem scu_973 : HasBallPackingInCube 973 (54076217805 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_973
 
-theorem scu_file_973 : CubeData 973 100000000000000000000 (54076217721 / 10 ^ 12) Cells.u_973 := by
+theorem scu_file_973 : CubeData 973 1000000000000000000000000000000 (54076217805 / 10 ^ 12) Cells.u_973 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_973
 
 theorem scu_974 : HasBallPackingInCube 974 (54075424170 / 10 ^ 12) := by
@@ -10682,46 +10682,46 @@ theorem scu_974 : HasBallPackingInCube 974 (54075424170 / 10 ^ 12) := by
 theorem scu_file_974 : CubeData 974 100000000000000000000 (54075424170 / 10 ^ 12) Cells.u_974 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_974
 
-theorem scu_975 : HasBallPackingInCube 975 (54058573262 / 10 ^ 12) := by
+theorem scu_975 : HasBallPackingInCube 975 (54058936614 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_975
 
-theorem scu_file_975 : CubeData 975 10000000000000000000 (54058573262 / 10 ^ 12) Cells.u_975 := by
+theorem scu_file_975 : CubeData 975 1000000000000000000000000000000 (54058936614 / 10 ^ 12) Cells.u_975 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_975
 
-theorem scu_976 : HasBallPackingInCube 976 (54058919235 / 10 ^ 12) := by
+theorem scu_976 : HasBallPackingInCube 976 (54058936614 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_976
 
-theorem scu_file_976 : CubeData 976 1000000000000000000000 (54058919235 / 10 ^ 12) Cells.u_976 := by
+theorem scu_file_976 : CubeData 976 1000000000000000000000000000000 (54058936614 / 10 ^ 12) Cells.u_976 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_976
 
-theorem scu_977 : HasBallPackingInCube 977 (54058232695 / 10 ^ 12) := by
+theorem scu_977 : HasBallPackingInCube 977 (54058587368 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_977
 
-theorem scu_file_977 : CubeData 977 10000000000000000000 (54058232695 / 10 ^ 12) Cells.u_977 := by
+theorem scu_file_977 : CubeData 977 1000000000000000000000000000000 (54058587368 / 10 ^ 12) Cells.u_977 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_977
 
-theorem scu_978 : HasBallPackingInCube 978 (54058578666 / 10 ^ 12) := by
+theorem scu_978 : HasBallPackingInCube 978 (54058580379 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_978
 
-theorem scu_file_978 : CubeData 978 10000000000000000000 (54058578666 / 10 ^ 12) Cells.u_978 := by
+theorem scu_file_978 : CubeData 978 1000000000000000000000000000000 (54058580379 / 10 ^ 12) Cells.u_978 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_978
 
-theorem scu_979 : HasBallPackingInCube 979 (54058578666 / 10 ^ 12) := by
+theorem scu_979 : HasBallPackingInCube 979 (54058586519 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_979
 
-theorem scu_file_979 : CubeData 979 10000000000000000000 (54058578666 / 10 ^ 12) Cells.u_979 := by
+theorem scu_file_979 : CubeData 979 1000000000000000000000000000000 (54058586519 / 10 ^ 12) Cells.u_979 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_979
 
-theorem scu_980 : HasBallPackingInCube 980 (54058578666 / 10 ^ 12) := by
+theorem scu_980 : HasBallPackingInCube 980 (54058579137 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_980
 
-theorem scu_file_980 : CubeData 980 10000000000000000000 (54058578666 / 10 ^ 12) Cells.u_980 := by
+theorem scu_file_980 : CubeData 980 1000000000000000000000000000000 (54058579137 / 10 ^ 12) Cells.u_980 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_980
 
-theorem scu_981 : HasBallPackingInCube 981 (54057892131 / 10 ^ 12) := by
+theorem scu_981 : HasBallPackingInCube 981 (54057902130 / 10 ^ 12) := by
   simpa only [Nat.cast_ofNat] using hasBallPackingInCube_of_check Cells.ok_scu_981
 
-theorem scu_file_981 : CubeData 981 10000000000000000000 (54057892131 / 10 ^ 12) Cells.u_981 := by
+theorem scu_file_981 : CubeData 981 1000000000000000000000000000000 (54057902130 / 10 ^ 12) Cells.u_981 := by
   simpa only [Nat.cast_ofNat] using cubeData_of_check Cells.ok_scu_981
 
 theorem sph_3_324 : HasSphericalCode 3 324 (978979285916 / 10 ^ 12) := by
