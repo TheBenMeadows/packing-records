@@ -10,8 +10,9 @@ the keep rules hold on exact rationals:
                    up); every stored basis is orthonormal to within 1e-20
   game-of-sloanes  row not provably optimal; mu <= table - 1e-7; mu >= lower
                    bound; every stored vector has unit norm to within 1e-15
-  packomania-hsp4, packomania-hsp5, packomania-hsp6
-                   (balls in the unit ball of dimension 4, 5, 6)
+  packomania-hsp4, packomania-hsp5, packomania-hsp6, packomania-cci
+                   (balls in the unit ball of dimension 4, 5, 6; cci: circles
+                   in the unit circle, dimension 2)
                    r* >= max over listed N' >= N of r(N') + 1e-7, and
                    r* >= recorded floor + 1e-7. A row with a table_read date is
                    checked against tables/packomania_<shelf>_radius_<date>.txt,
@@ -64,14 +65,14 @@ TOL = Decimal('1e-35')
 HSAFE = Decimal('1e-40')
 EXPECTED = {'grassmannian': 1675, 'game-of-sloanes': 53, 'packomania-hsp4': 152, 'packomania-hsp5': 198,
             'packomania-hsp6': 161, 'packomania-scu': 239, 'cohn-harmonic': 44, 'spherical-codes': 5107, 'thomson': 1,
-            'brouwer-codes': 16, 'brouwer-cw': 27}
+            'brouwer-codes': 16, 'brouwer-cw': 27, 'packomania-cci': 5}
 FOLDERS = ('grassmannian', 'game-of-sloanes', 'packomania-hsp4', 'packomania-hsp5', 'packomania-hsp6',
-           'packomania-scu', 'cohn-harmonic',
+           'packomania-scu', 'packomania-cci', 'cohn-harmonic',
            'spherical-codes', 'thomson', 'brouwer-codes', 'brouwer-cw')
 CODE_TABLES = ('brouwer-codes', 'brouwer-cw')
 E11, E6 = Fraction(1, 10 ** 11), Fraction(1, 10 ** 6)
-BALL_DIM = {'hsp4': 4, 'hsp5': 5, 'hsp6': 6}
-PACKOMANIA = ('packomania-hsp4', 'packomania-hsp5', 'packomania-hsp6', 'packomania-scu')
+BALL_DIM = {'hsp4': 4, 'hsp5': 5, 'hsp6': 6, 'cci': 2}
+PACKOMANIA = ('packomania-hsp4', 'packomania-hsp5', 'packomania-hsp6', 'packomania-scu', 'packomania-cci')
 STATUSES = ('accepted', 'pending', 'not listed')
 
 
