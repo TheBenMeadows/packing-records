@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/packing-records/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/packing-records)
+
 # packing-records
 
 Explicit configurations that improve entries in twelve public record tables: eight for packing problems (including spherical codes), two for error-correcting codes, one for the harmonic energy of points on a sphere, and one for the Thomson problem. Every file in this repository gives coordinates (for the codes, the codewords) that a reader can check with the included standard-library checker.
