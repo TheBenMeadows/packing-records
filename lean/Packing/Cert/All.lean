@@ -2305,8 +2305,8 @@ theorem packing_5_1_98 : HasPacking 5 1 98 (3957038339 / 10 ^ 10) := by
 theorem packing_5_1_99 : HasPacking 5 1 99 (3937900199 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_5_1_99
 
-/-- 100 subspaces of dimension 1 in `ℝ^5` at pairwise squared chordal distance at least `3918460259 / 10^10`. -/
-theorem packing_5_1_100 : HasPacking 5 1 100 (3918460259 / 10 ^ 10) := by
+/-- 100 subspaces of dimension 1 in `ℝ^5` at pairwise squared chordal distance at least `3919720604 / 10^10`. -/
+theorem packing_5_1_100 : HasPacking 5 1 100 (3919720604 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_5_1_100
 
 /-- 18 subspaces of dimension 2 in `ℝ^5` at pairwise squared chordal distance at least `11908530134 / 10^10`. -/
@@ -2849,8 +2849,8 @@ theorem packing_6_2_31 : HasPacking 6 2 31 (12684005755 / 10 ^ 10) := by
 theorem packing_6_2_32 : HasPacking 6 2 32 (12590160718 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_6_2_32
 
-/-- 33 subspaces of dimension 2 in `ℝ^6` at pairwise squared chordal distance at least `12525728359 / 10^10`. -/
-theorem packing_6_2_33 : HasPacking 6 2 33 (12525728359 / 10 ^ 10) := by
+/-- 33 subspaces of dimension 2 in `ℝ^6` at pairwise squared chordal distance at least `12550654170 / 10^10`. -/
+theorem packing_6_2_33 : HasPacking 6 2 33 (12550654170 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_6_2_33
 
 /-- 34 subspaces of dimension 2 in `ℝ^6` at pairwise squared chordal distance at least `12447134439 / 10^10`. -/
@@ -3577,8 +3577,8 @@ theorem packing_7_2_35 : HasPacking 7 2 35 (13915141112 / 10 ^ 10) := by
 theorem packing_7_2_36 : HasPacking 7 2 36 (13866200770 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_36
 
-/-- 37 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13788013406 / 10^10`. -/
-theorem packing_7_2_37 : HasPacking 7 2 37 (13788013406 / 10 ^ 10) := by
+/-- 37 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13828555612 / 10^10`. -/
+theorem packing_7_2_37 : HasPacking 7 2 37 (13828555612 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_37
 
 /-- 38 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13731223716 / 10^10`. -/
@@ -3589,8 +3589,8 @@ theorem packing_7_2_38 : HasPacking 7 2 38 (13731223716 / 10 ^ 10) := by
 theorem packing_7_2_39 : HasPacking 7 2 39 (13666825041 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_39
 
-/-- 40 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13606152260 / 10^10`. -/
-theorem packing_7_2_40 : HasPacking 7 2 40 (13606152260 / 10 ^ 10) := by
+/-- 40 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13632780926 / 10^10`. -/
+theorem packing_7_2_40 : HasPacking 7 2 40 (13632780926 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_40
 
 /-- 41 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13576463364 / 10^10`. -/
@@ -3605,8 +3605,8 @@ theorem packing_7_2_42 : HasPacking 7 2 42 (13563931629 / 10 ^ 10) := by
 theorem packing_7_2_43 : HasPacking 7 2 43 (13455297566 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_43
 
-/-- 44 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13407246663 / 10^10`. -/
-theorem packing_7_2_44 : HasPacking 7 2 44 (13407246663 / 10 ^ 10) := by
+/-- 44 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13409413118 / 10^10`. -/
+theorem packing_7_2_44 : HasPacking 7 2 44 (13409413118 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_44
 
 /-- 45 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `13368290501 / 10^10`. -/
@@ -3685,8 +3685,8 @@ theorem packing_7_2_62 : HasPacking 7 2 62 (12762528804 / 10 ^ 10) := by
 theorem packing_7_2_63 : HasPacking 7 2 63 (12741941529 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_63
 
-/-- 64 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `12710103051 / 10^10`. -/
-theorem packing_7_2_64 : HasPacking 7 2 64 (12710103051 / 10 ^ 10) := by
+/-- 64 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `12710524388 / 10^10`. -/
+theorem packing_7_2_64 : HasPacking 7 2 64 (12710524388 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_2_64
 
 /-- 65 subspaces of dimension 2 in `ℝ^7` at pairwise squared chordal distance at least `12686928641 / 10^10`. -/
@@ -3861,8 +3861,8 @@ theorem packing_7_3_33 : HasPacking 7 3 33 (17090902898 / 10 ^ 10) := by
 theorem packing_7_3_34 : HasPacking 7 3 34 (17045794045 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_34
 
-/-- 35 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `16994065708 / 10^10`. -/
-theorem packing_7_3_35 : HasPacking 7 3 35 (16994065708 / 10 ^ 10) := by
+/-- 35 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `17004465410 / 10^10`. -/
+theorem packing_7_3_35 : HasPacking 7 3 35 (17004465410 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_35
 
 /-- 36 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `16941614946 / 10^10`. -/
@@ -3933,8 +3933,8 @@ theorem packing_7_3_51 : HasPacking 7 3 51 (16205763358 / 10 ^ 10) := by
 theorem packing_7_3_52 : HasPacking 7 3 52 (16173740621 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_52
 
-/-- 53 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `16128283328 / 10^10`. -/
-theorem packing_7_3_53 : HasPacking 7 3 53 (16128283328 / 10 ^ 10) := by
+/-- 53 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `16128371490 / 10^10`. -/
+theorem packing_7_3_53 : HasPacking 7 3 53 (16128371490 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_53
 
 /-- 54 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `16091313661 / 10^10`. -/
@@ -4001,8 +4001,8 @@ theorem packing_7_3_68 : HasPacking 7 3 68 (15646937045 / 10 ^ 10) := by
 theorem packing_7_3_69 : HasPacking 7 3 69 (15613618481 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_69
 
-/-- 70 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `15585098933 / 10^10`. -/
-theorem packing_7_3_70 : HasPacking 7 3 70 (15585098933 / 10 ^ 10) := by
+/-- 70 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `15587365843 / 10^10`. -/
+theorem packing_7_3_70 : HasPacking 7 3 70 (15587365843 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_70
 
 /-- 71 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `15556077597 / 10^10`. -/
@@ -4109,8 +4109,8 @@ theorem packing_7_3_95 : HasPacking 7 3 95 (14966207852 / 10 ^ 10) := by
 theorem packing_7_3_96 : HasPacking 7 3 96 (14947713483 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_96
 
-/-- 97 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `14926466403 / 10^10`. -/
-theorem packing_7_3_97 : HasPacking 7 3 97 (14926466403 / 10 ^ 10) := by
+/-- 97 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `14927690993 / 10^10`. -/
+theorem packing_7_3_97 : HasPacking 7 3 97 (14927690993 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_7_3_97
 
 /-- 98 subspaces of dimension 3 in `ℝ^7` at pairwise squared chordal distance at least `14908172454 / 10^10`. -/
@@ -4393,8 +4393,8 @@ theorem packing_8_2_65 : HasPacking 8 2 65 (13830441514 / 10 ^ 10) := by
 theorem packing_8_2_66 : HasPacking 8 2 66 (13808041195 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_66
 
-/-- 67 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13780598355 / 10^10`. -/
-theorem packing_8_2_67 : HasPacking 8 2 67 (13780598355 / 10 ^ 10) := by
+/-- 67 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13780768683 / 10^10`. -/
+theorem packing_8_2_67 : HasPacking 8 2 67 (13780768683 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_67
 
 /-- 68 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13753418426 / 10^10`. -/
@@ -4405,8 +4405,8 @@ theorem packing_8_2_68 : HasPacking 8 2 68 (13753418426 / 10 ^ 10) := by
 theorem packing_8_2_69 : HasPacking 8 2 69 (13725403159 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_69
 
-/-- 70 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13702079469 / 10^10`. -/
-theorem packing_8_2_70 : HasPacking 8 2 70 (13702079469 / 10 ^ 10) := by
+/-- 70 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13708043731 / 10^10`. -/
+theorem packing_8_2_70 : HasPacking 8 2 70 (13708043731 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_70
 
 /-- 71 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13676114424 / 10^10`. -/
@@ -4501,8 +4501,8 @@ theorem packing_8_2_92 : HasPacking 8 2 92 (13251037131 / 10 ^ 10) := by
 theorem packing_8_2_93 : HasPacking 8 2 93 (13239538133 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_93
 
-/-- 94 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13225087633 / 10^10`. -/
-theorem packing_8_2_94 : HasPacking 8 2 94 (13225087633 / 10 ^ 10) := by
+/-- 94 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13228266105 / 10^10`. -/
+theorem packing_8_2_94 : HasPacking 8 2 94 (13228266105 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_94
 
 /-- 95 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13203835987 / 10^10`. -/
@@ -4517,8 +4517,8 @@ theorem packing_8_2_96 : HasPacking 8 2 96 (13189482960 / 10 ^ 10) := by
 theorem packing_8_2_97 : HasPacking 8 2 97 (13171758064 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_97
 
-/-- 98 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13157312044 / 10^10`. -/
-theorem packing_8_2_98 : HasPacking 8 2 98 (13157312044 / 10 ^ 10) := by
+/-- 98 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13161168960 / 10^10`. -/
+theorem packing_8_2_98 : HasPacking 8 2 98 (13161168960 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_2_98
 
 /-- 99 subspaces of dimension 2 in `ℝ^8` at pairwise squared chordal distance at least `13140005426 / 10^10`. -/
@@ -4569,8 +4569,8 @@ theorem packing_8_3_41 : HasPacking 8 3 41 (18696387869 / 10 ^ 10) := by
 theorem packing_8_3_42 : HasPacking 8 3 42 (18672237814 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_42
 
-/-- 43 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18619759252 / 10^10`. -/
-theorem packing_8_3_43 : HasPacking 8 3 43 (18619759252 / 10 ^ 10) := by
+/-- 43 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18626969828 / 10^10`. -/
+theorem packing_8_3_43 : HasPacking 8 3 43 (18626969828 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_43
 
 /-- 44 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18573743045 / 10^10`. -/
@@ -4597,16 +4597,16 @@ theorem packing_8_3_48 : HasPacking 8 3 48 (18404651478 / 10 ^ 10) := by
 theorem packing_8_3_49 : HasPacking 8 3 49 (18376341507 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_49
 
-/-- 50 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18326836800 / 10^10`. -/
-theorem packing_8_3_50 : HasPacking 8 3 50 (18326836800 / 10 ^ 10) := by
+/-- 50 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18332807302 / 10^10`. -/
+theorem packing_8_3_50 : HasPacking 8 3 50 (18332807302 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_50
 
-/-- 51 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18283098600 / 10^10`. -/
-theorem packing_8_3_51 : HasPacking 8 3 51 (18283098600 / 10 ^ 10) := by
+/-- 51 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18287761973 / 10^10`. -/
+theorem packing_8_3_51 : HasPacking 8 3 51 (18287761973 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_51
 
-/-- 52 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18244723812 / 10^10`. -/
-theorem packing_8_3_52 : HasPacking 8 3 52 (18244723812 / 10 ^ 10) := by
+/-- 52 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18245100501 / 10^10`. -/
+theorem packing_8_3_52 : HasPacking 8 3 52 (18245100501 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_52
 
 /-- 53 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `18186355393 / 10^10`. -/
@@ -4661,16 +4661,16 @@ theorem packing_8_3_64 : HasPacking 8 3 64 (17826485911 / 10 ^ 10) := by
 theorem packing_8_3_65 : HasPacking 8 3 65 (17797078157 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_65
 
-/-- 66 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17767603777 / 10^10`. -/
-theorem packing_8_3_66 : HasPacking 8 3 66 (17767603777 / 10 ^ 10) := by
+/-- 66 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17776220314 / 10^10`. -/
+theorem packing_8_3_66 : HasPacking 8 3 66 (17776220314 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_66
 
 /-- 67 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17743965047 / 10^10`. -/
 theorem packing_8_3_67 : HasPacking 8 3 67 (17743965047 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_67
 
-/-- 68 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17718050953 / 10^10`. -/
-theorem packing_8_3_68 : HasPacking 8 3 68 (17718050953 / 10 ^ 10) := by
+/-- 68 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17726300104 / 10^10`. -/
+theorem packing_8_3_68 : HasPacking 8 3 68 (17726300104 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_68
 
 /-- 69 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17692524658 / 10^10`. -/
@@ -4681,8 +4681,8 @@ theorem packing_8_3_69 : HasPacking 8 3 69 (17692524658 / 10 ^ 10) := by
 theorem packing_8_3_70 : HasPacking 8 3 70 (17671689593 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_70
 
-/-- 71 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17632271456 / 10^10`. -/
-theorem packing_8_3_71 : HasPacking 8 3 71 (17632271456 / 10 ^ 10) := by
+/-- 71 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17642870352 / 10^10`. -/
+theorem packing_8_3_71 : HasPacking 8 3 71 (17642870352 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_71
 
 /-- 72 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17614430131 / 10^10`. -/
@@ -4693,8 +4693,8 @@ theorem packing_8_3_72 : HasPacking 8 3 72 (17614430131 / 10 ^ 10) := by
 theorem packing_8_3_73 : HasPacking 8 3 73 (17586064306 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_73
 
-/-- 74 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17560850240 / 10^10`. -/
-theorem packing_8_3_74 : HasPacking 8 3 74 (17560850240 / 10 ^ 10) := by
+/-- 74 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17564809089 / 10^10`. -/
+theorem packing_8_3_74 : HasPacking 8 3 74 (17564809089 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_74
 
 /-- 75 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17541370613 / 10^10`. -/
@@ -4721,8 +4721,8 @@ theorem packing_8_3_79 : HasPacking 8 3 79 (17448746324 / 10 ^ 10) := by
 theorem packing_8_3_80 : HasPacking 8 3 80 (17420088288 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_80
 
-/-- 81 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17400947796 / 10^10`. -/
-theorem packing_8_3_81 : HasPacking 8 3 81 (17400947796 / 10 ^ 10) := by
+/-- 81 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17401245802 / 10^10`. -/
+theorem packing_8_3_81 : HasPacking 8 3 81 (17401245802 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_81
 
 /-- 82 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17378155516 / 10^10`. -/
@@ -4797,8 +4797,8 @@ theorem packing_8_3_98 : HasPacking 8 3 98 (17044466059 / 10 ^ 10) := by
 theorem packing_8_3_99 : HasPacking 8 3 99 (17027205879 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_99
 
-/-- 100 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17007428054 / 10^10`. -/
-theorem packing_8_3_100 : HasPacking 8 3 100 (17007428054 / 10 ^ 10) := by
+/-- 100 subspaces of dimension 3 in `ℝ^8` at pairwise squared chordal distance at least `17009387169 / 10^10`. -/
+theorem packing_8_3_100 : HasPacking 8 3 100 (17009387169 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_3_100
 
 /-- 31 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `20666662978 / 10^10`. -/
@@ -4837,8 +4837,8 @@ theorem packing_8_4_72 : HasPacking 8 4 72 (19405513636 / 10 ^ 10) := by
 theorem packing_8_4_73 : HasPacking 8 4 73 (19177548303 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_73
 
-/-- 74 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `19131394007 / 10^10`. -/
-theorem packing_8_4_74 : HasPacking 8 4 74 (19131394007 / 10 ^ 10) := by
+/-- 74 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `19134871576 / 10^10`. -/
+theorem packing_8_4_74 : HasPacking 8 4 74 (19134871576 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_74
 
 /-- 75 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18997435713 / 10^10`. -/
@@ -4865,8 +4865,8 @@ theorem packing_8_4_79 : HasPacking 8 4 79 (18757363684 / 10 ^ 10) := by
 theorem packing_8_4_80 : HasPacking 8 4 80 (18713715284 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_80
 
-/-- 81 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18673066467 / 10^10`. -/
-theorem packing_8_4_81 : HasPacking 8 4 81 (18673066467 / 10 ^ 10) := by
+/-- 81 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18678340712 / 10^10`. -/
+theorem packing_8_4_81 : HasPacking 8 4 81 (18678340712 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_81
 
 /-- 82 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18641945602 / 10^10`. -/
@@ -4885,8 +4885,8 @@ theorem packing_8_4_84 : HasPacking 8 4 84 (18579321021 / 10 ^ 10) := by
 theorem packing_8_4_85 : HasPacking 8 4 85 (18554260669 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_85
 
-/-- 86 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18527242285 / 10^10`. -/
-theorem packing_8_4_86 : HasPacking 8 4 86 (18527242285 / 10 ^ 10) := by
+/-- 86 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18528162647 / 10^10`. -/
+theorem packing_8_4_86 : HasPacking 8 4 86 (18528162647 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_86
 
 /-- 87 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18504152010 / 10^10`. -/
@@ -4905,8 +4905,8 @@ theorem packing_8_4_89 : HasPacking 8 4 89 (18448508736 / 10 ^ 10) := by
 theorem packing_8_4_90 : HasPacking 8 4 90 (18429890024 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_90
 
-/-- 91 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18408754116 / 10^10`. -/
-theorem packing_8_4_91 : HasPacking 8 4 91 (18408754116 / 10 ^ 10) := by
+/-- 91 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18413357056 / 10^10`. -/
+theorem packing_8_4_91 : HasPacking 8 4 91 (18413357056 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_8_4_91
 
 /-- 92 subspaces of dimension 4 in `ℝ^8` at pairwise squared chordal distance at least `18383324791 / 10^10`. -/
@@ -5161,16 +5161,16 @@ theorem packing_9_1_99 : HasPacking 9 1 99 (7513703299 / 10 ^ 10) := by
 theorem packing_9_1_100 : HasPacking 9 1 100 (7511780309 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_1_100
 
-/-- 26 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `16177256030 / 10^10`. -/
-theorem packing_9_2_26 : HasPacking 9 2 26 (16177256030 / 10 ^ 10) := by
+/-- 26 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `16177572185 / 10^10`. -/
+theorem packing_9_2_26 : HasPacking 9 2 26 (16177572185 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_26
 
 /-- 28 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `16118405395 / 10^10`. -/
 theorem packing_9_2_28 : HasPacking 9 2 28 (16118405395 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_28
 
-/-- 29 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `16083449713 / 10^10`. -/
-theorem packing_9_2_29 : HasPacking 9 2 29 (16083449713 / 10 ^ 10) := by
+/-- 29 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `16099298233 / 10^10`. -/
+theorem packing_9_2_29 : HasPacking 9 2 29 (16099298233 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_29
 
 /-- 30 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `16064366994 / 10^10`. -/
@@ -5217,8 +5217,8 @@ theorem packing_9_2_39 : HasPacking 9 2 39 (15738039604 / 10 ^ 10) := by
 theorem packing_9_2_40 : HasPacking 9 2 40 (15704657004 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_40
 
-/-- 41 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `15664808792 / 10^10`. -/
-theorem packing_9_2_41 : HasPacking 9 2 41 (15664808792 / 10 ^ 10) := by
+/-- 41 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `15666804542 / 10^10`. -/
+theorem packing_9_2_41 : HasPacking 9 2 41 (15666804542 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_41
 
 /-- 42 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `15641368780 / 10^10`. -/
@@ -5353,8 +5353,8 @@ theorem packing_9_2_73 : HasPacking 9 2 73 (14576291405 / 10 ^ 10) := by
 theorem packing_9_2_74 : HasPacking 9 2 74 (14551217862 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_74
 
-/-- 75 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14524910469 / 10^10`. -/
-theorem packing_9_2_75 : HasPacking 9 2 75 (14524910469 / 10 ^ 10) := by
+/-- 75 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14531329861 / 10^10`. -/
+theorem packing_9_2_75 : HasPacking 9 2 75 (14531329861 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_75
 
 /-- 76 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14510529646 / 10^10`. -/
@@ -5365,8 +5365,8 @@ theorem packing_9_2_76 : HasPacking 9 2 76 (14510529646 / 10 ^ 10) := by
 theorem packing_9_2_77 : HasPacking 9 2 77 (14485348848 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_77
 
-/-- 78 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14460411872 / 10^10`. -/
-theorem packing_9_2_78 : HasPacking 9 2 78 (14460411872 / 10 ^ 10) := by
+/-- 78 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14468903066 / 10^10`. -/
+theorem packing_9_2_78 : HasPacking 9 2 78 (14468903066 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_78
 
 /-- 79 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14445123240 / 10^10`. -/
@@ -5449,8 +5449,8 @@ theorem packing_9_2_97 : HasPacking 9 2 97 (14109355958 / 10 ^ 10) := by
 theorem packing_9_2_98 : HasPacking 9 2 98 (14093814789 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_98
 
-/-- 99 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14076173581 / 10^10`. -/
-theorem packing_9_2_99 : HasPacking 9 2 99 (14076173581 / 10 ^ 10) := by
+/-- 99 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14079508036 / 10^10`. -/
+theorem packing_9_2_99 : HasPacking 9 2 99 (14079508036 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_2_99
 
 /-- 100 subspaces of dimension 2 in `ℝ^9` at pairwise squared chordal distance at least `14057733671 / 10^10`. -/
@@ -5477,8 +5477,8 @@ theorem packing_9_3_38 : HasPacking 9 3 38 (20519979753 / 10 ^ 10) := by
 theorem packing_9_3_39 : HasPacking 9 3 39 (20494684409 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_39
 
-/-- 40 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `20469805866 / 10^10`. -/
-theorem packing_9_3_40 : HasPacking 9 3 40 (20469805866 / 10 ^ 10) := by
+/-- 40 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `20470910142 / 10^10`. -/
+theorem packing_9_3_40 : HasPacking 9 3 40 (20470910142 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_40
 
 /-- 41 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `20442205444 / 10^10`. -/
@@ -5501,12 +5501,12 @@ theorem packing_9_3_44 : HasPacking 9 3 44 (20365303484 / 10 ^ 10) := by
 theorem packing_9_3_45 : HasPacking 9 3 45 (20340423504 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_45
 
-/-- 52 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19992792088 / 10^10`. -/
-theorem packing_9_3_52 : HasPacking 9 3 52 (19992792088 / 10 ^ 10) := by
+/-- 52 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19992804213 / 10^10`. -/
+theorem packing_9_3_52 : HasPacking 9 3 52 (19992804213 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_52
 
-/-- 53 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19958375980 / 10^10`. -/
-theorem packing_9_3_53 : HasPacking 9 3 53 (19958375980 / 10 ^ 10) := by
+/-- 53 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19961395898 / 10^10`. -/
+theorem packing_9_3_53 : HasPacking 9 3 53 (19961395898 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_53
 
 /-- 54 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19934069348 / 10^10`. -/
@@ -5517,8 +5517,8 @@ theorem packing_9_3_54 : HasPacking 9 3 54 (19934069348 / 10 ^ 10) := by
 theorem packing_9_3_55 : HasPacking 9 3 55 (19902355687 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_55
 
-/-- 56 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19878533012 / 10^10`. -/
-theorem packing_9_3_56 : HasPacking 9 3 56 (19878533012 / 10 ^ 10) := by
+/-- 56 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19882229134 / 10^10`. -/
+theorem packing_9_3_56 : HasPacking 9 3 56 (19882229134 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_56
 
 /-- 57 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19849735378 / 10^10`. -/
@@ -5609,8 +5609,8 @@ theorem packing_9_3_77 : HasPacking 9 3 77 (19110253414 / 10 ^ 10) := by
 theorem packing_9_3_78 : HasPacking 9 3 78 (19091687387 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_78
 
-/-- 79 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19067379899 / 10^10`. -/
-theorem packing_9_3_79 : HasPacking 9 3 79 (19067379899 / 10 ^ 10) := by
+/-- 79 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19074486600 / 10^10`. -/
+theorem packing_9_3_79 : HasPacking 9 3 79 (19074486600 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_79
 
 /-- 80 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `19044864595 / 10^10`. -/
@@ -5629,8 +5629,8 @@ theorem packing_9_3_82 : HasPacking 9 3 82 (19001279013 / 10 ^ 10) := by
 theorem packing_9_3_83 : HasPacking 9 3 83 (18984489000 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_83
 
-/-- 84 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `18966112679 / 10^10`. -/
-theorem packing_9_3_84 : HasPacking 9 3 84 (18966112679 / 10 ^ 10) := by
+/-- 84 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `18969646929 / 10^10`. -/
+theorem packing_9_3_84 : HasPacking 9 3 84 (18969646929 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_84
 
 /-- 85 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `18945333612 / 10^10`. -/
@@ -5653,8 +5653,8 @@ theorem packing_9_3_88 : HasPacking 9 3 88 (18884782805 / 10 ^ 10) := by
 theorem packing_9_3_89 : HasPacking 9 3 89 (18862581888 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_89
 
-/-- 90 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `18843513785 / 10^10`. -/
-theorem packing_9_3_90 : HasPacking 9 3 90 (18843513785 / 10 ^ 10) := by
+/-- 90 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `18850719584 / 10^10`. -/
+theorem packing_9_3_90 : HasPacking 9 3 90 (18850719584 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_3_90
 
 /-- 91 subspaces of dimension 3 in `ℝ^9` at pairwise squared chordal distance at least `18824670817 / 10^10`. -/
@@ -5769,20 +5769,20 @@ theorem packing_9_4_65 : HasPacking 9 4 65 (21756774940 / 10 ^ 10) := by
 theorem packing_9_4_66 : HasPacking 9 4 66 (21737341194 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_66
 
-/-- 67 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21705907828 / 10^10`. -/
-theorem packing_9_4_67 : HasPacking 9 4 67 (21705907828 / 10 ^ 10) := by
+/-- 67 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21707567938 / 10^10`. -/
+theorem packing_9_4_67 : HasPacking 9 4 67 (21707567938 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_67
 
-/-- 68 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21677627060 / 10^10`. -/
-theorem packing_9_4_68 : HasPacking 9 4 68 (21677627060 / 10 ^ 10) := by
+/-- 68 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21681805944 / 10^10`. -/
+theorem packing_9_4_68 : HasPacking 9 4 68 (21681805944 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_68
 
-/-- 69 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21649943170 / 10^10`. -/
-theorem packing_9_4_69 : HasPacking 9 4 69 (21649943170 / 10 ^ 10) := by
+/-- 69 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21656229699 / 10^10`. -/
+theorem packing_9_4_69 : HasPacking 9 4 69 (21656229699 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_69
 
-/-- 70 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21628414779 / 10^10`. -/
-theorem packing_9_4_70 : HasPacking 9 4 70 (21628414779 / 10 ^ 10) := by
+/-- 70 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21629615742 / 10^10`. -/
+theorem packing_9_4_70 : HasPacking 9 4 70 (21629615742 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_70
 
 /-- 71 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21600345139 / 10^10`. -/
@@ -5793,8 +5793,8 @@ theorem packing_9_4_71 : HasPacking 9 4 71 (21600345139 / 10 ^ 10) := by
 theorem packing_9_4_72 : HasPacking 9 4 72 (21573722667 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_72
 
-/-- 73 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21550764399 / 10^10`. -/
-theorem packing_9_4_73 : HasPacking 9 4 73 (21550764399 / 10 ^ 10) := by
+/-- 73 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21558418844 / 10^10`. -/
+theorem packing_9_4_73 : HasPacking 9 4 73 (21558418844 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_73
 
 /-- 74 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21524861250 / 10^10`. -/
@@ -5805,8 +5805,8 @@ theorem packing_9_4_74 : HasPacking 9 4 74 (21524861250 / 10 ^ 10) := by
 theorem packing_9_4_75 : HasPacking 9 4 75 (21498986838 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_75
 
-/-- 76 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21473118387 / 10^10`. -/
-theorem packing_9_4_76 : HasPacking 9 4 76 (21473118387 / 10 ^ 10) := by
+/-- 76 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21480512809 / 10^10`. -/
+theorem packing_9_4_76 : HasPacking 9 4 76 (21480512809 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_76
 
 /-- 77 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21451321902 / 10^10`. -/
@@ -5817,16 +5817,16 @@ theorem packing_9_4_77 : HasPacking 9 4 77 (21451321902 / 10 ^ 10) := by
 theorem packing_9_4_78 : HasPacking 9 4 78 (21428676442 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_78
 
-/-- 79 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21401075707 / 10^10`. -/
-theorem packing_9_4_79 : HasPacking 9 4 79 (21401075707 / 10 ^ 10) := by
+/-- 79 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21406842490 / 10^10`. -/
+theorem packing_9_4_79 : HasPacking 9 4 79 (21406842490 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_79
 
 /-- 80 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21375824500 / 10^10`. -/
 theorem packing_9_4_80 : HasPacking 9 4 80 (21375824500 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_80
 
-/-- 81 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21353104562 / 10^10`. -/
-theorem packing_9_4_81 : HasPacking 9 4 81 (21353104562 / 10 ^ 10) := by
+/-- 81 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21359101702 / 10^10`. -/
+theorem packing_9_4_81 : HasPacking 9 4 81 (21359101702 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_81
 
 /-- 82 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21330358416 / 10^10`. -/
@@ -5841,8 +5841,8 @@ theorem packing_9_4_83 : HasPacking 9 4 83 (21308903300 / 10 ^ 10) := by
 theorem packing_9_4_84 : HasPacking 9 4 84 (21284459334 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_84
 
-/-- 85 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21256457858 / 10^10`. -/
-theorem packing_9_4_85 : HasPacking 9 4 85 (21256457858 / 10 ^ 10) := by
+/-- 85 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21259562927 / 10^10`. -/
+theorem packing_9_4_85 : HasPacking 9 4 85 (21259562927 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_85
 
 /-- 86 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21232776697 / 10^10`. -/
@@ -5853,44 +5853,44 @@ theorem packing_9_4_86 : HasPacking 9 4 86 (21232776697 / 10 ^ 10) := by
 theorem packing_9_4_87 : HasPacking 9 4 87 (21208368357 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_87
 
-/-- 88 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21182160157 / 10^10`. -/
-theorem packing_9_4_88 : HasPacking 9 4 88 (21182160157 / 10 ^ 10) := by
+/-- 88 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21183665176 / 10^10`. -/
+theorem packing_9_4_88 : HasPacking 9 4 88 (21183665176 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_88
 
-/-- 89 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21157723699 / 10^10`. -/
-theorem packing_9_4_89 : HasPacking 9 4 89 (21157723699 / 10 ^ 10) := by
+/-- 89 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21162807481 / 10^10`. -/
+theorem packing_9_4_89 : HasPacking 9 4 89 (21162807481 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_89
 
 /-- 90 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21130706327 / 10^10`. -/
 theorem packing_9_4_90 : HasPacking 9 4 90 (21130706327 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_90
 
-/-- 91 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21107828356 / 10^10`. -/
-theorem packing_9_4_91 : HasPacking 9 4 91 (21107828356 / 10 ^ 10) := by
+/-- 91 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21112670779 / 10^10`. -/
+theorem packing_9_4_91 : HasPacking 9 4 91 (21112670779 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_91
 
-/-- 92 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21086042789 / 10^10`. -/
-theorem packing_9_4_92 : HasPacking 9 4 92 (21086042789 / 10 ^ 10) := by
+/-- 92 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21091341617 / 10^10`. -/
+theorem packing_9_4_92 : HasPacking 9 4 92 (21091341617 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_92
 
-/-- 93 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21063516543 / 10^10`. -/
-theorem packing_9_4_93 : HasPacking 9 4 93 (21063516543 / 10 ^ 10) := by
+/-- 93 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21067539842 / 10^10`. -/
+theorem packing_9_4_93 : HasPacking 9 4 93 (21067539842 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_93
 
-/-- 94 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21040026413 / 10^10`. -/
-theorem packing_9_4_94 : HasPacking 9 4 94 (21040026413 / 10 ^ 10) := by
+/-- 94 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21042452114 / 10^10`. -/
+theorem packing_9_4_94 : HasPacking 9 4 94 (21042452114 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_94
 
-/-- 95 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21016764995 / 10^10`. -/
-theorem packing_9_4_95 : HasPacking 9 4 95 (21016764995 / 10 ^ 10) := by
+/-- 95 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `21017550199 / 10^10`. -/
+theorem packing_9_4_95 : HasPacking 9 4 95 (21017550199 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_95
 
 /-- 96 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `20998557109 / 10^10`. -/
 theorem packing_9_4_96 : HasPacking 9 4 96 (20998557109 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_96
 
-/-- 97 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `20973807447 / 10^10`. -/
-theorem packing_9_4_97 : HasPacking 9 4 97 (20973807447 / 10 ^ 10) := by
+/-- 97 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `20976681743 / 10^10`. -/
+theorem packing_9_4_97 : HasPacking 9 4 97 (20976681743 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_9_4_97
 
 /-- 98 subspaces of dimension 4 in `ℝ^9` at pairwise squared chordal distance at least `20948866940 / 10^10`. -/
@@ -6125,8 +6125,8 @@ theorem packing_10_2_32 : HasPacking 10 2 32 (16501214923 / 10 ^ 10) := by
 theorem packing_10_2_33 : HasPacking 10 2 33 (16476071676 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_33
 
-/-- 34 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `16448288695 / 10^10`. -/
-theorem packing_10_2_34 : HasPacking 10 2 34 (16448288695 / 10 ^ 10) := by
+/-- 34 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `16448844515 / 10^10`. -/
+theorem packing_10_2_34 : HasPacking 10 2 34 (16448844515 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_34
 
 /-- 35 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `16431501349 / 10^10`. -/
@@ -6217,12 +6217,12 @@ theorem packing_10_2_55 : HasPacking 10 2 55 (15859361988 / 10 ^ 10) := by
 theorem packing_10_2_56 : HasPacking 10 2 56 (15815976009 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_56
 
-/-- 57 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15766089218 / 10^10`. -/
-theorem packing_10_2_57 : HasPacking 10 2 57 (15766089218 / 10 ^ 10) := by
+/-- 57 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15770728216 / 10^10`. -/
+theorem packing_10_2_57 : HasPacking 10 2 57 (15770728216 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_57
 
-/-- 58 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15729840759 / 10^10`. -/
-theorem packing_10_2_58 : HasPacking 10 2 58 (15729840759 / 10 ^ 10) := by
+/-- 58 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15733450011 / 10^10`. -/
+theorem packing_10_2_58 : HasPacking 10 2 58 (15733450011 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_58
 
 /-- 59 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15703773459 / 10^10`. -/
@@ -6233,8 +6233,8 @@ theorem packing_10_2_59 : HasPacking 10 2 59 (15703773459 / 10 ^ 10) := by
 theorem packing_10_2_60 : HasPacking 10 2 60 (15669695037 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_60
 
-/-- 61 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15635206822 / 10^10`. -/
-theorem packing_10_2_61 : HasPacking 10 2 61 (15635206822 / 10 ^ 10) := by
+/-- 61 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15639807131 / 10^10`. -/
+theorem packing_10_2_61 : HasPacking 10 2 61 (15639807131 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_61
 
 /-- 62 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15610976294 / 10^10`. -/
@@ -6277,12 +6277,12 @@ theorem packing_10_2_70 : HasPacking 10 2 70 (15399797401 / 10 ^ 10) := by
 theorem packing_10_2_71 : HasPacking 10 2 71 (15380745926 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_71
 
-/-- 72 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15351678569 / 10^10`. -/
-theorem packing_10_2_72 : HasPacking 10 2 72 (15351678569 / 10 ^ 10) := by
+/-- 72 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15357784446 / 10^10`. -/
+theorem packing_10_2_72 : HasPacking 10 2 72 (15357784446 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_72
 
-/-- 73 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15328484314 / 10^10`. -/
-theorem packing_10_2_73 : HasPacking 10 2 73 (15328484314 / 10 ^ 10) := by
+/-- 73 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15333429629 / 10^10`. -/
+theorem packing_10_2_73 : HasPacking 10 2 73 (15333429629 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_73
 
 /-- 74 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15306337751 / 10^10`. -/
@@ -6325,8 +6325,8 @@ theorem packing_10_2_82 : HasPacking 10 2 82 (15135074146 / 10 ^ 10) := by
 theorem packing_10_2_83 : HasPacking 10 2 83 (15119549398 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_83
 
-/-- 84 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15107716319 / 10^10`. -/
-theorem packing_10_2_84 : HasPacking 10 2 84 (15107716319 / 10 ^ 10) := by
+/-- 84 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15113414937 / 10^10`. -/
+theorem packing_10_2_84 : HasPacking 10 2 84 (15113414937 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_2_84
 
 /-- 85 subspaces of dimension 2 in `ℝ^10` at pairwise squared chordal distance at least `15085522031 / 10^10`. -/
@@ -6481,16 +6481,16 @@ theorem packing_10_3_63 : HasPacking 10 3 63 (20830962521 / 10 ^ 10) := by
 theorem packing_10_3_64 : HasPacking 10 3 64 (20804437229 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_64
 
-/-- 65 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20776077692 / 10^10`. -/
-theorem packing_10_3_65 : HasPacking 10 3 65 (20776077692 / 10 ^ 10) := by
+/-- 65 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20779729788 / 10^10`. -/
+theorem packing_10_3_65 : HasPacking 10 3 65 (20779729788 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_65
 
 /-- 66 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20749033427 / 10^10`. -/
 theorem packing_10_3_66 : HasPacking 10 3 66 (20749033427 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_66
 
-/-- 67 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20719601581 / 10^10`. -/
-theorem packing_10_3_67 : HasPacking 10 3 67 (20719601581 / 10 ^ 10) := by
+/-- 67 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20728339835 / 10^10`. -/
+theorem packing_10_3_67 : HasPacking 10 3 67 (20728339835 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_67
 
 /-- 68 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20695262277 / 10^10`. -/
@@ -6501,36 +6501,36 @@ theorem packing_10_3_68 : HasPacking 10 3 68 (20695262277 / 10 ^ 10) := by
 theorem packing_10_3_69 : HasPacking 10 3 69 (20670889195 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_69
 
-/-- 70 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20641842253 / 10^10`. -/
-theorem packing_10_3_70 : HasPacking 10 3 70 (20641842253 / 10 ^ 10) := by
+/-- 70 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20648688205 / 10^10`. -/
+theorem packing_10_3_70 : HasPacking 10 3 70 (20648688205 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_70
 
 /-- 71 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20613863093 / 10^10`. -/
 theorem packing_10_3_71 : HasPacking 10 3 71 (20613863093 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_71
 
-/-- 72 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20587957968 / 10^10`. -/
-theorem packing_10_3_72 : HasPacking 10 3 72 (20587957968 / 10 ^ 10) := by
+/-- 72 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20592038740 / 10^10`. -/
+theorem packing_10_3_72 : HasPacking 10 3 72 (20592038740 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_72
 
 /-- 73 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20559964230 / 10^10`. -/
 theorem packing_10_3_73 : HasPacking 10 3 73 (20559964230 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_73
 
-/-- 74 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20534982209 / 10^10`. -/
-theorem packing_10_3_74 : HasPacking 10 3 74 (20534982209 / 10 ^ 10) := by
+/-- 74 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20541696364 / 10^10`. -/
+theorem packing_10_3_74 : HasPacking 10 3 74 (20541696364 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_74
 
-/-- 75 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20511135149 / 10^10`. -/
-theorem packing_10_3_75 : HasPacking 10 3 75 (20511135149 / 10 ^ 10) := by
+/-- 75 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20513769365 / 10^10`. -/
+theorem packing_10_3_75 : HasPacking 10 3 75 (20513769365 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_75
 
 /-- 76 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20487599717 / 10^10`. -/
 theorem packing_10_3_76 : HasPacking 10 3 76 (20487599717 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_76
 
-/-- 77 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20460295149 / 10^10`. -/
-theorem packing_10_3_77 : HasPacking 10 3 77 (20460295149 / 10 ^ 10) := by
+/-- 77 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20465947926 / 10^10`. -/
+theorem packing_10_3_77 : HasPacking 10 3 77 (20465947926 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_77
 
 /-- 78 subspaces of dimension 3 in `ℝ^10` at pairwise squared chordal distance at least `20441876272 / 10^10`. -/
@@ -6625,12 +6625,12 @@ theorem packing_10_3_99 : HasPacking 10 3 99 (19990755557 / 10 ^ 10) := by
 theorem packing_10_3_100 : HasPacking 10 3 100 (19978787730 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_3_100
 
-/-- 50 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `24476536240 / 10^10`. -/
-theorem packing_10_4_50 : HasPacking 10 4 50 (24476536240 / 10 ^ 10) := by
+/-- 50 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `24476881014 / 10^10`. -/
+theorem packing_10_4_50 : HasPacking 10 4 50 (24476881014 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_50
 
-/-- 51 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `24459020781 / 10^10`. -/
-theorem packing_10_4_51 : HasPacking 10 4 51 (24459020781 / 10 ^ 10) := by
+/-- 51 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `24460078737 / 10^10`. -/
+theorem packing_10_4_51 : HasPacking 10 4 51 (24460078737 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_51
 
 /-- 52 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `24437266297 / 10^10`. -/
@@ -6713,12 +6713,12 @@ theorem packing_10_4_74 : HasPacking 10 4 74 (23668651797 / 10 ^ 10) := by
 theorem packing_10_4_75 : HasPacking 10 4 75 (23638541116 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_75
 
-/-- 76 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23605713455 / 10^10`. -/
-theorem packing_10_4_76 : HasPacking 10 4 76 (23605713455 / 10 ^ 10) := by
+/-- 76 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23614380951 / 10^10`. -/
+theorem packing_10_4_76 : HasPacking 10 4 76 (23614380951 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_76
 
-/-- 77 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23578450808 / 10^10`. -/
-theorem packing_10_4_77 : HasPacking 10 4 77 (23578450808 / 10 ^ 10) := by
+/-- 77 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23584262015 / 10^10`. -/
+theorem packing_10_4_77 : HasPacking 10 4 77 (23584262015 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_77
 
 /-- 78 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23552403066 / 10^10`. -/
@@ -6729,20 +6729,20 @@ theorem packing_10_4_78 : HasPacking 10 4 78 (23552403066 / 10 ^ 10) := by
 theorem packing_10_4_79 : HasPacking 10 4 79 (23527980890 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_79
 
-/-- 80 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23498287887 / 10^10`. -/
-theorem packing_10_4_80 : HasPacking 10 4 80 (23498287887 / 10 ^ 10) := by
+/-- 80 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23500326326 / 10^10`. -/
+theorem packing_10_4_80 : HasPacking 10 4 80 (23500326326 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_80
 
 /-- 81 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23477290770 / 10^10`. -/
 theorem packing_10_4_81 : HasPacking 10 4 81 (23477290770 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_81
 
-/-- 82 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23434149445 / 10^10`. -/
-theorem packing_10_4_82 : HasPacking 10 4 82 (23434149445 / 10 ^ 10) := by
+/-- 82 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23441638238 / 10^10`. -/
+theorem packing_10_4_82 : HasPacking 10 4 82 (23441638238 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_82
 
-/-- 83 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23421934881 / 10^10`. -/
-theorem packing_10_4_83 : HasPacking 10 4 83 (23421934881 / 10 ^ 10) := by
+/-- 83 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23428716477 / 10^10`. -/
+theorem packing_10_4_83 : HasPacking 10 4 83 (23428716477 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_83
 
 /-- 84 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23401015764 / 10^10`. -/
@@ -6781,36 +6781,36 @@ theorem packing_10_4_91 : HasPacking 10 4 91 (23253530289 / 10 ^ 10) := by
 theorem packing_10_4_92 : HasPacking 10 4 92 (23234885416 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_92
 
-/-- 93 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23215050321 / 10^10`. -/
-theorem packing_10_4_93 : HasPacking 10 4 93 (23215050321 / 10 ^ 10) := by
+/-- 93 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23220195817 / 10^10`. -/
+theorem packing_10_4_93 : HasPacking 10 4 93 (23220195817 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_93
 
 /-- 94 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23191689888 / 10^10`. -/
 theorem packing_10_4_94 : HasPacking 10 4 94 (23191689888 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_94
 
-/-- 95 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23175663921 / 10^10`. -/
-theorem packing_10_4_95 : HasPacking 10 4 95 (23175663921 / 10 ^ 10) := by
+/-- 95 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23177497728 / 10^10`. -/
+theorem packing_10_4_95 : HasPacking 10 4 95 (23177497728 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_95
 
 /-- 96 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23156021736 / 10^10`. -/
 theorem packing_10_4_96 : HasPacking 10 4 96 (23156021736 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_96
 
-/-- 97 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23132731407 / 10^10`. -/
-theorem packing_10_4_97 : HasPacking 10 4 97 (23132731407 / 10 ^ 10) := by
+/-- 97 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23138483154 / 10^10`. -/
+theorem packing_10_4_97 : HasPacking 10 4 97 (23138483154 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_97
 
-/-- 98 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23113279254 / 10^10`. -/
-theorem packing_10_4_98 : HasPacking 10 4 98 (23113279254 / 10 ^ 10) := by
+/-- 98 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23118287673 / 10^10`. -/
+theorem packing_10_4_98 : HasPacking 10 4 98 (23118287673 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_98
 
 /-- 99 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23100339630 / 10^10`. -/
 theorem packing_10_4_99 : HasPacking 10 4 99 (23100339630 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_99
 
-/-- 100 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23076044163 / 10^10`. -/
-theorem packing_10_4_100 : HasPacking 10 4 100 (23076044163 / 10 ^ 10) := by
+/-- 100 subspaces of dimension 4 in `ℝ^10` at pairwise squared chordal distance at least `23080316323 / 10^10`. -/
+theorem packing_10_4_100 : HasPacking 10 4 100 (23080316323 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_10_4_100
 
 /-- 50 subspaces of dimension 5 in `ℝ^10` at pairwise squared chordal distance at least `25508483673 / 10^10`. -/
@@ -7093,12 +7093,12 @@ theorem packing_11_2_76 : HasPacking 11 2 76 (15892444188 / 10 ^ 10) := by
 theorem packing_11_2_77 : HasPacking 11 2 77 (15869619980 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_2_77
 
-/-- 78 subspaces of dimension 2 in `ℝ^11` at pairwise squared chordal distance at least `15848501667 / 10^10`. -/
-theorem packing_11_2_78 : HasPacking 11 2 78 (15848501667 / 10 ^ 10) := by
+/-- 78 subspaces of dimension 2 in `ℝ^11` at pairwise squared chordal distance at least `15853495643 / 10^10`. -/
+theorem packing_11_2_78 : HasPacking 11 2 78 (15853495643 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_2_78
 
-/-- 79 subspaces of dimension 2 in `ℝ^11` at pairwise squared chordal distance at least `15828329914 / 10^10`. -/
-theorem packing_11_2_79 : HasPacking 11 2 79 (15828329914 / 10 ^ 10) := by
+/-- 79 subspaces of dimension 2 in `ℝ^11` at pairwise squared chordal distance at least `15832613759 / 10^10`. -/
+theorem packing_11_2_79 : HasPacking 11 2 79 (15832613759 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_2_79
 
 /-- 80 subspaces of dimension 2 in `ℝ^11` at pairwise squared chordal distance at least `15808335192 / 10^10`. -/
@@ -7213,24 +7213,24 @@ theorem packing_11_3_69 : HasPacking 11 3 69 (21770013139 / 10 ^ 10) := by
 theorem packing_11_3_70 : HasPacking 11 3 70 (21738152022 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_70
 
-/-- 71 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21709896183 / 10^10`. -/
-theorem packing_11_3_71 : HasPacking 11 3 71 (21709896183 / 10 ^ 10) := by
+/-- 71 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21713493001 / 10^10`. -/
+theorem packing_11_3_71 : HasPacking 11 3 71 (21713493001 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_71
 
 /-- 72 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21685265360 / 10^10`. -/
 theorem packing_11_3_72 : HasPacking 11 3 72 (21685265360 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_72
 
-/-- 73 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21658033336 / 10^10`. -/
-theorem packing_11_3_73 : HasPacking 11 3 73 (21658033336 / 10 ^ 10) := by
+/-- 73 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21664621039 / 10^10`. -/
+theorem packing_11_3_73 : HasPacking 11 3 73 (21664621039 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_73
 
 /-- 74 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21635574462 / 10^10`. -/
 theorem packing_11_3_74 : HasPacking 11 3 74 (21635574462 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_74
 
-/-- 75 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21611249315 / 10^10`. -/
-theorem packing_11_3_75 : HasPacking 11 3 75 (21611249315 / 10 ^ 10) := by
+/-- 75 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21615837117 / 10^10`. -/
+theorem packing_11_3_75 : HasPacking 11 3 75 (21615837117 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_75
 
 /-- 76 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21586800072 / 10^10`. -/
@@ -7241,16 +7241,16 @@ theorem packing_11_3_76 : HasPacking 11 3 76 (21586800072 / 10 ^ 10) := by
 theorem packing_11_3_77 : HasPacking 11 3 77 (21565311465 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_77
 
-/-- 78 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21547271278 / 10^10`. -/
-theorem packing_11_3_78 : HasPacking 11 3 78 (21547271278 / 10 ^ 10) := by
+/-- 78 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21549198714 / 10^10`. -/
+theorem packing_11_3_78 : HasPacking 11 3 78 (21549198714 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_78
 
 /-- 79 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21521122068 / 10^10`. -/
 theorem packing_11_3_79 : HasPacking 11 3 79 (21521122068 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_79
 
-/-- 80 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21499153786 / 10^10`. -/
-theorem packing_11_3_80 : HasPacking 11 3 80 (21499153786 / 10 ^ 10) := by
+/-- 80 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21503697723 / 10^10`. -/
+theorem packing_11_3_80 : HasPacking 11 3 80 (21503697723 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_3_80
 
 /-- 81 subspaces of dimension 3 in `ℝ^11` at pairwise squared chordal distance at least `21477340453 / 10^10`. -/
@@ -7269,8 +7269,8 @@ theorem packing_11_3_83 : HasPacking 11 3 83 (21438747720 / 10 ^ 10) := by
 theorem packing_11_4_55 : HasPacking 11 4 55 (25925557084 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_55
 
-/-- 56 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25914751274 / 10^10`. -/
-theorem packing_11_4_56 : HasPacking 11 4 56 (25914751274 / 10 ^ 10) := by
+/-- 56 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25915382540 / 10^10`. -/
+theorem packing_11_4_56 : HasPacking 11 4 56 (25915382540 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_56
 
 /-- 57 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25901900548 / 10^10`. -/
@@ -7289,8 +7289,8 @@ theorem packing_11_4_59 : HasPacking 11 4 59 (25874604020 / 10 ^ 10) := by
 theorem packing_11_4_60 : HasPacking 11 4 60 (25858213926 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_60
 
-/-- 61 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25846405716 / 10^10`. -/
-theorem packing_11_4_61 : HasPacking 11 4 61 (25846405716 / 10 ^ 10) := by
+/-- 61 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25846582803 / 10^10`. -/
+theorem packing_11_4_61 : HasPacking 11 4 61 (25846582803 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_61
 
 /-- 62 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25827345009 / 10^10`. -/
@@ -7329,12 +7329,12 @@ theorem packing_11_4_71 : HasPacking 11 4 71 (25447722482 / 10 ^ 10) := by
 theorem packing_11_4_72 : HasPacking 11 4 72 (25427000045 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_72
 
-/-- 73 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25406466272 / 10^10`. -/
-theorem packing_11_4_73 : HasPacking 11 4 73 (25406466272 / 10 ^ 10) := by
+/-- 73 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25412446861 / 10^10`. -/
+theorem packing_11_4_73 : HasPacking 11 4 73 (25412446861 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_73
 
-/-- 74 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25391055892 / 10^10`. -/
-theorem packing_11_4_74 : HasPacking 11 4 74 (25391055892 / 10 ^ 10) := by
+/-- 74 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25393407145 / 10^10`. -/
+theorem packing_11_4_74 : HasPacking 11 4 74 (25393407145 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_74
 
 /-- 75 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25371703643 / 10^10`. -/
@@ -7349,8 +7349,8 @@ theorem packing_11_4_76 : HasPacking 11 4 76 (25351125335 / 10 ^ 10) := by
 theorem packing_11_4_77 : HasPacking 11 4 77 (25330408690 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_77
 
-/-- 78 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25306033078 / 10^10`. -/
-theorem packing_11_4_78 : HasPacking 11 4 78 (25306033078 / 10 ^ 10) := by
+/-- 78 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25316775985 / 10^10`. -/
+theorem packing_11_4_78 : HasPacking 11 4 78 (25316775985 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_78
 
 /-- 79 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25291057754 / 10^10`. -/
@@ -7365,8 +7365,8 @@ theorem packing_11_4_80 : HasPacking 11 4 80 (25272509942 / 10 ^ 10) := by
 theorem packing_11_4_81 : HasPacking 11 4 81 (25256029361 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_81
 
-/-- 82 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25236132517 / 10^10`. -/
-theorem packing_11_4_82 : HasPacking 11 4 82 (25236132517 / 10 ^ 10) := by
+/-- 82 subspaces of dimension 4 in `ℝ^11` at pairwise squared chordal distance at least `25237622138 / 10^10`. -/
+theorem packing_11_4_82 : HasPacking 11 4 82 (25237622138 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_11_4_82
 
 /-- 66 subspaces of dimension 5 in `ℝ^11` at pairwise squared chordal distance at least `27674217741 / 10^10`. -/
@@ -7857,16 +7857,16 @@ theorem packing_12_3_67 : HasPacking 12 3 67 (22736012694 / 10 ^ 10) := by
 theorem packing_12_3_68 : HasPacking 12 3 68 (22718326468 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_3_68
 
-/-- 69 subspaces of dimension 3 in `ℝ^12` at pairwise squared chordal distance at least `22703476038 / 10^10`. -/
-theorem packing_12_3_69 : HasPacking 12 3 69 (22703476038 / 10 ^ 10) := by
+/-- 69 subspaces of dimension 3 in `ℝ^12` at pairwise squared chordal distance at least `22706541899 / 10^10`. -/
+theorem packing_12_3_69 : HasPacking 12 3 69 (22706541899 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_3_69
 
 /-- 70 subspaces of dimension 3 in `ℝ^12` at pairwise squared chordal distance at least `22686049080 / 10^10`. -/
 theorem packing_12_3_70 : HasPacking 12 3 70 (22686049080 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_3_70
 
-/-- 71 subspaces of dimension 3 in `ℝ^12` at pairwise squared chordal distance at least `22670025328 / 10^10`. -/
-theorem packing_12_3_71 : HasPacking 12 3 71 (22670025328 / 10 ^ 10) := by
+/-- 71 subspaces of dimension 3 in `ℝ^12` at pairwise squared chordal distance at least `22673077620 / 10^10`. -/
+theorem packing_12_3_71 : HasPacking 12 3 71 (22673077620 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_3_71
 
 /-- 72 subspaces of dimension 3 in `ℝ^12` at pairwise squared chordal distance at least `22656577601 / 10^10`. -/
@@ -7977,8 +7977,8 @@ theorem packing_12_4_65 : HasPacking 12 4 65 (27078383544 / 10 ^ 10) := by
 theorem packing_12_4_66 : HasPacking 12 4 66 (27065918448 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_66
 
-/-- 67 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `27056362654 / 10^10`. -/
-theorem packing_12_4_67 : HasPacking 12 4 67 (27056362654 / 10 ^ 10) := by
+/-- 67 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `27056490996 / 10^10`. -/
+theorem packing_12_4_67 : HasPacking 12 4 67 (27056490996 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_67
 
 /-- 68 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `27045051421 / 10^10`. -/
@@ -8025,24 +8025,24 @@ theorem packing_12_4_77 : HasPacking 12 4 77 (26923283247 / 10 ^ 10) := by
 theorem packing_12_4_78 : HasPacking 12 4 78 (26908049158 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_78
 
-/-- 89 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26651850165 / 10^10`. -/
-theorem packing_12_4_89 : HasPacking 12 4 89 (26651850165 / 10 ^ 10) := by
+/-- 89 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26659147118 / 10^10`. -/
+theorem packing_12_4_89 : HasPacking 12 4 89 (26659147118 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_89
 
-/-- 90 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26643891498 / 10^10`. -/
-theorem packing_12_4_90 : HasPacking 12 4 90 (26643891498 / 10 ^ 10) := by
+/-- 90 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26644926300 / 10^10`. -/
+theorem packing_12_4_90 : HasPacking 12 4 90 (26644926300 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_90
 
-/-- 91 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26628264335 / 10^10`. -/
-theorem packing_12_4_91 : HasPacking 12 4 91 (26628264335 / 10 ^ 10) := by
+/-- 91 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26629286185 / 10^10`. -/
+theorem packing_12_4_91 : HasPacking 12 4 91 (26629286185 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_91
 
-/-- 92 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26612958379 / 10^10`. -/
-theorem packing_12_4_92 : HasPacking 12 4 92 (26612958379 / 10 ^ 10) := by
+/-- 92 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26616173312 / 10^10`. -/
+theorem packing_12_4_92 : HasPacking 12 4 92 (26616173312 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_92
 
-/-- 93 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26591972668 / 10^10`. -/
-theorem packing_12_4_93 : HasPacking 12 4 93 (26591972668 / 10 ^ 10) := by
+/-- 93 subspaces of dimension 4 in `ℝ^12` at pairwise squared chordal distance at least `26599990028 / 10^10`. -/
+theorem packing_12_4_93 : HasPacking 12 4 93 (26599990028 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_12_4_93
 
 /-- 78 subspaces of dimension 5 in `ℝ^12` at pairwise squared chordal distance at least `29504800328 / 10^10`. -/
@@ -8101,8 +8101,8 @@ theorem packing_13_2_45 : HasPacking 13 2 45 (17290510475 / 10 ^ 10) := by
 theorem packing_13_2_46 : HasPacking 13 2 46 (17277129033 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_13_2_46
 
-/-- 47 subspaces of dimension 2 in `ℝ^13` at pairwise squared chordal distance at least `17262785121 / 10^10`. -/
-theorem packing_13_2_47 : HasPacking 13 2 47 (17262785121 / 10 ^ 10) := by
+/-- 47 subspaces of dimension 2 in `ℝ^13` at pairwise squared chordal distance at least `17263686893 / 10^10`. -/
+theorem packing_13_2_47 : HasPacking 13 2 47 (17263686893 / 10 ^ 10) := by
   simpa only [Nat.cast_ofNat] using hasPacking_of_check Cells.ok_13_2_47
 
 /-- 48 subspaces of dimension 2 in `ℝ^13` at pairwise squared chordal distance at least `17252779024 / 10^10`. -/
