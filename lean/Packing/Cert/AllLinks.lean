@@ -4381,9 +4381,9 @@ theorem packing_file_7_1_87 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_7_1_87 Cells.link_7_1_87
 
-/-- The 89 subspaces spanned by the vectors of `grassmannian/7-1-89.txt` have dimension 1 and are pairwise at squared chordal distance at least `6680057860 / 10^10`. -/
+/-- The 89 subspaces spanned by the vectors of `grassmannian/7-1-89.txt` have dimension 1 and are pairwise at squared chordal distance at least `6680058120 / 10^10`. -/
 theorem packing_file_7_1_89 :
-    SpansPack 7 1 89 (6680057860 / 10 ^ 10) Cells.r_7_1_89 := by
+    SpansPack 7 1 89 (6680058120 / 10 ^ 10) Cells.r_7_1_89 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_7_1_89 Cells.link_7_1_89
 
@@ -4699,9 +4699,9 @@ theorem packing_file_7_2_64 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_7_2_64 Cells.link_7_2_64
 
-/-- The 65 subspaces spanned by the vectors of `grassmannian/7-2-65.txt` have dimension 2 and are pairwise at squared chordal distance at least `12686928641 / 10^10`. -/
+/-- The 65 subspaces spanned by the vectors of `grassmannian/7-2-65.txt` have dimension 2 and are pairwise at squared chordal distance at least `12688991247 / 10^10`. -/
 theorem packing_file_7_2_65 :
-    SpansPack 7 2 65 (12686928641 / 10 ^ 10) Cells.r_7_2_65 := by
+    SpansPack 7 2 65 (12688991247 / 10 ^ 10) Cells.r_7_2_65 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_7_2_65 Cells.link_7_2_65
 
@@ -6145,9 +6145,9 @@ theorem packing_file_8_3_63 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_8_3_63 Cells.link_8_3_63
 
-/-- The 64 subspaces spanned by the vectors of `grassmannian/8-3-64.txt` have dimension 3 and are pairwise at squared chordal distance at least `17826485911 / 10^10`. -/
+/-- The 64 subspaces spanned by the vectors of `grassmannian/8-3-64.txt` have dimension 3 and are pairwise at squared chordal distance at least `17836947897 / 10^10`. -/
 theorem packing_file_8_3_64 :
-    SpansPack 8 3 64 (17826485911 / 10 ^ 10) Cells.r_8_3_64 := by
+    SpansPack 8 3 64 (17836947897 / 10 ^ 10) Cells.r_8_3_64 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_8_3_64 Cells.link_8_3_64
 
@@ -6163,9 +6163,9 @@ theorem packing_file_8_3_66 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_8_3_66 Cells.link_8_3_66
 
-/-- The 67 subspaces spanned by the vectors of `grassmannian/8-3-67.txt` have dimension 3 and are pairwise at squared chordal distance at least `17743965047 / 10^10`. -/
+/-- The 67 subspaces spanned by the vectors of `grassmannian/8-3-67.txt` have dimension 3 and are pairwise at squared chordal distance at least `17750849250 / 10^10`. -/
 theorem packing_file_8_3_67 :
-    SpansPack 8 3 67 (17743965047 / 10 ^ 10) Cells.r_8_3_67 := by
+    SpansPack 8 3 67 (17750849250 / 10 ^ 10) Cells.r_8_3_67 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_8_3_67 Cells.link_8_3_67
 
@@ -6241,9 +6241,9 @@ theorem packing_file_8_3_79 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_8_3_79 Cells.link_8_3_79
 
-/-- The 80 subspaces spanned by the vectors of `grassmannian/8-3-80.txt` have dimension 3 and are pairwise at squared chordal distance at least `17420088288 / 10^10`. -/
+/-- The 80 subspaces spanned by the vectors of `grassmannian/8-3-80.txt` have dimension 3 and are pairwise at squared chordal distance at least `17431614223 / 10^10`. -/
 theorem packing_file_8_3_80 :
-    SpansPack 8 3 80 (17420088288 / 10 ^ 10) Cells.r_8_3_80 := by
+    SpansPack 8 3 80 (17431614223 / 10 ^ 10) Cells.r_8_3_80 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_8_3_80 Cells.link_8_3_80
 
@@ -7945,9 +7945,9 @@ theorem packing_file_9_4_87 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_9_4_87 Cells.link_9_4_87
 
-/-- The 88 subspaces spanned by the vectors of `grassmannian/9-4-88.txt` have dimension 4 and are pairwise at squared chordal distance at least `21183665176 / 10^10`. -/
+/-- The 88 subspaces spanned by the vectors of `grassmannian/9-4-88.txt` have dimension 4 and are pairwise at squared chordal distance at least `21184524553 / 10^10`. -/
 theorem packing_file_9_4_88 :
-    SpansPack 9 4 88 (21183665176 / 10 ^ 10) Cells.r_9_4_88 := by
+    SpansPack 9 4 88 (21184524553 / 10 ^ 10) Cells.r_9_4_88 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_9_4_88 Cells.link_9_4_88
 
@@ -8593,9 +8593,9 @@ theorem packing_file_10_2_73 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_2_73 Cells.link_10_2_73
 
-/-- The 74 subspaces spanned by the vectors of `grassmannian/10-2-74.txt` have dimension 2 and are pairwise at squared chordal distance at least `15306337751 / 10^10`. -/
+/-- The 74 subspaces spanned by the vectors of `grassmannian/10-2-74.txt` have dimension 2 and are pairwise at squared chordal distance at least `15313238917 / 10^10`. -/
 theorem packing_file_10_2_74 :
-    SpansPack 10 2 74 (15306337751 / 10 ^ 10) Cells.r_10_2_74 := by
+    SpansPack 10 2 74 (15313238917 / 10 ^ 10) Cells.r_10_2_74 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_2_74 Cells.link_10_2_74
 
@@ -8917,9 +8917,9 @@ theorem packing_file_10_3_69 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_3_69 Cells.link_10_3_69
 
-/-- The 70 subspaces spanned by the vectors of `grassmannian/10-3-70.txt` have dimension 3 and are pairwise at squared chordal distance at least `20648688205 / 10^10`. -/
+/-- The 70 subspaces spanned by the vectors of `grassmannian/10-3-70.txt` have dimension 3 and are pairwise at squared chordal distance at least `20648689463 / 10^10`. -/
 theorem packing_file_10_3_70 :
-    SpansPack 10 3 70 (20648688205 / 10 ^ 10) Cells.r_10_3_70 := by
+    SpansPack 10 3 70 (20648689463 / 10 ^ 10) Cells.r_10_3_70 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_3_70 Cells.link_10_3_70
 
@@ -8941,9 +8941,9 @@ theorem packing_file_10_3_73 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_3_73 Cells.link_10_3_73
 
-/-- The 74 subspaces spanned by the vectors of `grassmannian/10-3-74.txt` have dimension 3 and are pairwise at squared chordal distance at least `20541696364 / 10^10`. -/
+/-- The 74 subspaces spanned by the vectors of `grassmannian/10-3-74.txt` have dimension 3 and are pairwise at squared chordal distance at least `20541699853 / 10^10`. -/
 theorem packing_file_10_3_74 :
-    SpansPack 10 3 74 (20541696364 / 10 ^ 10) Cells.r_10_3_74 := by
+    SpansPack 10 3 74 (20541699853 / 10 ^ 10) Cells.r_10_3_74 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_3_74 Cells.link_10_3_74
 
@@ -9109,9 +9109,9 @@ theorem packing_file_10_4_50 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_4_50 Cells.link_10_4_50
 
-/-- The 51 subspaces spanned by the vectors of `grassmannian/10-4-51.txt` have dimension 4 and are pairwise at squared chordal distance at least `24460078737 / 10^10`. -/
+/-- The 51 subspaces spanned by the vectors of `grassmannian/10-4-51.txt` have dimension 4 and are pairwise at squared chordal distance at least `24460082684 / 10^10`. -/
 theorem packing_file_10_4_51 :
-    SpansPack 10 4 51 (24460078737 / 10 ^ 10) Cells.r_10_4_51 := by
+    SpansPack 10 4 51 (24460082684 / 10 ^ 10) Cells.r_10_4_51 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_4_51 Cells.link_10_4_51
 
@@ -9253,15 +9253,15 @@ theorem packing_file_10_4_78 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_4_78 Cells.link_10_4_78
 
-/-- The 79 subspaces spanned by the vectors of `grassmannian/10-4-79.txt` have dimension 4 and are pairwise at squared chordal distance at least `23527980890 / 10^10`. -/
+/-- The 79 subspaces spanned by the vectors of `grassmannian/10-4-79.txt` have dimension 4 and are pairwise at squared chordal distance at least `23528766844 / 10^10`. -/
 theorem packing_file_10_4_79 :
-    SpansPack 10 4 79 (23527980890 / 10 ^ 10) Cells.r_10_4_79 := by
+    SpansPack 10 4 79 (23528766844 / 10 ^ 10) Cells.r_10_4_79 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_4_79 Cells.link_10_4_79
 
-/-- The 80 subspaces spanned by the vectors of `grassmannian/10-4-80.txt` have dimension 4 and are pairwise at squared chordal distance at least `23500326326 / 10^10`. -/
+/-- The 80 subspaces spanned by the vectors of `grassmannian/10-4-80.txt` have dimension 4 and are pairwise at squared chordal distance at least `23501395950 / 10^10`. -/
 theorem packing_file_10_4_80 :
-    SpansPack 10 4 80 (23500326326 / 10 ^ 10) Cells.r_10_4_80 := by
+    SpansPack 10 4 80 (23501395950 / 10 ^ 10) Cells.r_10_4_80 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_4_80 Cells.link_10_4_80
 
@@ -9361,9 +9361,9 @@ theorem packing_file_10_4_96 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_4_96 Cells.link_10_4_96
 
-/-- The 97 subspaces spanned by the vectors of `grassmannian/10-4-97.txt` have dimension 4 and are pairwise at squared chordal distance at least `23138483154 / 10^10`. -/
+/-- The 97 subspaces spanned by the vectors of `grassmannian/10-4-97.txt` have dimension 4 and are pairwise at squared chordal distance at least `23139609205 / 10^10`. -/
 theorem packing_file_10_4_97 :
-    SpansPack 10 4 97 (23138483154 / 10 ^ 10) Cells.r_10_4_97 := by
+    SpansPack 10 4 97 (23139609205 / 10 ^ 10) Cells.r_10_4_97 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_10_4_97 Cells.link_10_4_97
 
@@ -11131,9 +11131,9 @@ theorem packing_file_12_4_66 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_12_4_66 Cells.link_12_4_66
 
-/-- The 67 subspaces spanned by the vectors of `grassmannian/12-4-67.txt` have dimension 4 and are pairwise at squared chordal distance at least `27056490996 / 10^10`. -/
+/-- The 67 subspaces spanned by the vectors of `grassmannian/12-4-67.txt` have dimension 4 and are pairwise at squared chordal distance at least `27056506048 / 10^10`. -/
 theorem packing_file_12_4_67 :
-    SpansPack 12 4 67 (27056490996 / 10 ^ 10) Cells.r_12_4_67 := by
+    SpansPack 12 4 67 (27056506048 / 10 ^ 10) Cells.r_12_4_67 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_12_4_67 Cells.link_12_4_67
 
@@ -11161,9 +11161,9 @@ theorem packing_file_12_4_71 :
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_12_4_71 Cells.link_12_4_71
 
-/-- The 72 subspaces spanned by the vectors of `grassmannian/12-4-72.txt` have dimension 4 and are pairwise at squared chordal distance at least `26993925313 / 10^10`. -/
+/-- The 72 subspaces spanned by the vectors of `grassmannian/12-4-72.txt` have dimension 4 and are pairwise at squared chordal distance at least `26994786184 / 10^10`. -/
 theorem packing_file_12_4_72 :
-    SpansPack 12 4 72 (26993925313 / 10 ^ 10) Cells.r_12_4_72 := by
+    SpansPack 12 4 72 (26994786184 / 10 ^ 10) Cells.r_12_4_72 := by
   simpa only [Nat.cast_ofNat] using
     spansPack_of_link Cells.ok_12_4_72 Cells.link_12_4_72
 
